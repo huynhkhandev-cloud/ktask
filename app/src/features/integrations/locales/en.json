@@ -1,0 +1,152 @@
+{
+  "events": {
+    "TaskCreated": "Task created",
+    "TaskMoved": "Task moved",
+    "TaskAssigned": "Task assigned",
+    "TaskOverdue": "Task overdue",
+    "SprintStarted": "Sprint started",
+    "SprintClosed": "Sprint closed",
+    "BlockerExceeded": "Blocker exceeded",
+    "CommentAdded": "Comment added"
+  },
+  "automation": {
+    "title": "Automation Rules",
+    "description": "Trigger webhooks, notifications, or manager escalations when work items match conditions.",
+    "empty": "No automation rules yet.",
+    "optionUnavailable": "{{label}} (Unavailable)",
+    "runsCount": "Runs: {{count}}",
+    "summaryWhen": "When <strong>{{trigger}}</strong> → <strong>{{action}}</strong>",
+    "summaryWhenIf": "When <strong>{{trigger}}</strong> if {{conditions}} → <strong>{{action}}</strong>",
+    "status": {
+      "active": "Active",
+      "paused": "Paused"
+    },
+    "form": {
+      "nameLabel": "Rule Name",
+      "namePlaceholder": "Escalate high-priority bugs",
+      "triggerLabel": "When (Trigger)",
+      "actionLabel": "Then (Action)",
+      "addCondition": "Add condition",
+      "conditionFieldAria": "Condition field",
+      "conditionOpAria": "Condition operator",
+      "conditionValueAria": "Condition value",
+      "conditionValuePlaceholder": "Value",
+      "webhookUrlLabel": "Webhook URL",
+      "webhookUrlPlaceholder": "https://hooks.example.com/automation",
+      "customMessageLabel": "Custom Message (optional)",
+      "customMessagePlaceholder": "Needs immediate attention",
+      "createButton": "Create Rule"
+    },
+    "actions": {
+      "enable": "Enable",
+      "disable": "Disable",
+      "delete": "Delete rule",
+      "deleteAria": "Delete rule {{name}}"
+    },
+    "notices": {
+      "created": "Automation rule created."
+    },
+    "errors": {
+      "saveFailed": "Failed to save rule."
+    },
+    "actionLabels": {
+      "SendWebhook": "Send webhook",
+      "SendNotification": "Send notification",
+      "EscalateToManager": "Escalate to manager",
+      "CreateTask": "Create task",
+      "ChangeStatus": "Change status",
+      "AssignToUser": "Assign to user",
+      "AddLabel": "Add label"
+    },
+    "conditionFields": {
+      "priority": "Priority",
+      "type": "Type",
+      "title": "Title",
+      "toStatusName": "Target status",
+      "assigneeId": "Assignee"
+    },
+    "conditionOps": {
+      "eq": "equals",
+      "neq": "does not equal",
+      "contains": "contains",
+      "exists": "exists",
+      "notexists": "does not exist"
+    }
+  },
+  "inbound": {
+    "title": "Git & CI Integrations (GitLab / Jenkins)",
+    "description": "Mention issue keys (e.g. <code>{{example}}</code>) in commits, MRs, or Jenkins builds to link external refs and auto-update statuses.",
+    "empty": "No inbound integrations configured yet.",
+    "form": {
+      "providerLabel": "Provider",
+      "nameLabel": "Name",
+      "namePlaceholder": "Main repository",
+      "repoUrlLabel": "Repository URL (optional)",
+      "repoUrlPlaceholder": "https://gitlab.example.com/org/repo",
+      "addButton": "Add Integration"
+    },
+    "credentials": {
+      "title": "Webhook Setup Credentials",
+      "webhookUrlLabel": "Webhook URL:",
+      "webhookUrlName": "Webhook URL",
+      "copyUrl": "Copy URL",
+      "secretLabel": "Secret token:",
+      "secretName": "Secret",
+      "copySecret": "Copy Secret"
+    },
+    "actions": {
+      "secretAndUrl": "Secret & URL",
+      "deleteAria": "Delete integration {{name}}"
+    },
+    "notices": {
+      "added": "{{provider}} integration added.",
+      "copied": "{{label}} copied to clipboard."
+    },
+    "errors": {
+      "createFailed": "Failed to create integration.",
+      "loadSecretFailed": "Could not load secret."
+    }
+  },
+  "webhooks": {
+    "title": "Outbound Webhooks",
+    "description": "Signed with HMAC-SHA256 (<code>X-Ktask-Signature</code>), retried up to 5 times with exponential backoff, SSRF-protected.",
+    "empty": "No outbound webhooks yet.",
+    "signingSecretLabel": "Signing Secret:",
+    "copy": "Copy",
+    "httpStatus": "HTTP {{code}}",
+    "form": {
+      "nameLabel": "Webhook Name",
+      "namePlaceholder": "Release pipeline listener",
+      "targetUrlLabel": "Target URL (public HTTPS)",
+      "targetUrlPlaceholder": "https://hooks.example.com/ktask",
+      "addButton": "Add Webhook"
+    },
+    "actions": {
+      "deleteAria": "Delete webhook {{name}}"
+    },
+    "notices": {
+      "created": "Webhook created. Copy the signing secret now — it will not be shown again."
+    },
+    "errors": {
+      "createFailed": "Failed to create webhook."
+    }
+  },
+  "externalRefs": {
+    "title": "Linked Git & CI Activity ({{count}})",
+    "byAuthor": "by {{author}}",
+    "open": "Open",
+    "kinds": {
+      "Commit": "Commit",
+      "MergeRequest": "Merge Request",
+      "Note": "Note",
+      "Build": "Build"
+    },
+    "buildStatuses": {
+      "Started": "Started",
+      "Success": "Success",
+      "Failed": "Failed",
+      "Aborted": "Aborted",
+      "Unstable": "Unstable"
+    }
+  }
+}

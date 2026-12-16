@@ -1,0 +1,93 @@
+{
+  "quota": {
+    "upgradeLink": "Nâng cấp gói trong Thanh toán →"
+  },
+  "workItemTypes": {
+    "Epic": "Epic",
+    "Story": "Story",
+    "Task": "Nhiệm vụ",
+    "Bug": "Lỗi"
+  },
+  "priorities": {
+    "Critical": "Khẩn cấp",
+    "High": "Cao",
+    "Medium": "Trung bình",
+    "Low": "Thấp"
+  },
+  "severities": {
+    "Critical": "Nghiêm trọng",
+    "High": "Cao",
+    "Medium": "Trung bình",
+    "Low": "Thấp"
+  },
+  "agent": {
+    "proposeOnly": "Chỉ đề xuất",
+    "streaming": "Đang truyền đề xuất…",
+    "acceptanceCriteriaHeading": "Tiêu chí chấp nhận",
+    "storyPoints": "{{points}} điểm",
+    "storyPointsParen": "({{points}} điểm)",
+    "actions": {
+      "cancel": "Hủy",
+      "run": "Chạy tác tử"
+    },
+    "placeholders": {
+      "prompt": "Mô tả điều bạn muốn Ktask AI đề xuất…",
+      "guidance": "Hướng dẫn hoặc mục tiêu (không bắt buộc)…"
+    },
+    "logs": {
+      "readingTool": "Đang đọc {{toolName}}…",
+      "cancelled": "Đã hủy."
+    },
+    "errors": {
+      "failed": "Tác tử xử lý thất bại.",
+      "requestFailed": "Yêu cầu tác tử thất bại."
+    },
+    "draft": {
+      "created": "Đã tạo",
+      "accept": "Chấp nhận & Tạo"
+    },
+    "epic": {
+      "added": "Đã thêm",
+      "accept": "Chấp nhận"
+    },
+    "sprint": {
+      "added": "Đã trong Sprint",
+      "accept": "Thêm vào Sprint"
+    },
+    "risk": {
+      "suggestion": "Gợi ý: {{suggestion}}"
+    },
+    "query": {
+      "saved": "Đã lưu",
+      "accept": "Lưu truy vấn"
+    }
+  },
+  "assists": {
+    "title": "Trợ lý viết AI",
+    "defaultWorkItemTitle": "Hạng mục công việc",
+    "actions": {
+      "summarize": "Tóm tắt",
+      "enhance": "Cải thiện mô tả",
+      "generateAc": "Tạo tiêu chí AC",
+      "applied": "Đã áp dụng",
+      "applyToDescription": "Áp dụng vào mô tả"
+    },
+    "results": {
+      "summarize": "Tóm tắt AI",
+      "enhance": "Mô tả đã cải thiện",
+      "ac": "Tiêu chí chấp nhận được tạo"
+    },
+    "errors": {
+      "failed": "Trợ lý AI gặp lỗi."
+    }
+  },
+  "chat": {
+    "open": "Mở trợ lý Ktask AI",
+    "close": "Đóng trợ lý",
+    "title": "Ktask AI",
+    "greeting": "Chào bạn! Mình có thể soạn công việc mới hoặc quét rủi ro tiến độ. Mọi thứ chỉ là đề xuất, bạn duyệt rồi mới tạo.",
+    "send": "Gửi",
+    "queryGreeting": "Bạn muốn tìm gì? Mô tả bằng lời, mình sẽ dựng truy vấn để bạn duyệt rồi lưu.",
+    "definition": "Xem định nghĩa truy vấn"
+  }
+}

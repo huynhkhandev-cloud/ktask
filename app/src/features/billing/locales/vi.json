@@ -1,0 +1,302 @@
+{
+  "title": "Thanh toán & Gói dịch vụ",
+  "description": "Quản lý gói không gian làm việc, hạn mức sử dụng, thanh toán VietQR và hóa đơn.",
+  "adminOnly": "Thanh toán chỉ dành cho chủ sở hữu hoặc quản trị viên không gian làm việc.",
+  "planHeading": "Gói {{name}} ({{seats}} người dùng)",
+  "cancelAtPeriodEnd": "Hủy vào cuối chu kỳ",
+  "resumeSubscription": "Tiếp tục gia hạn",
+  "choosePlan": "Chọn gói dịch vụ",
+  "monthly": "Hàng tháng",
+  "yearly": "Hàng năm (tặng 2 tháng)",
+  "seatsLabel": "Số người dùng tối đa",
+  "serverTotal": "Tổng tiền do hệ thống tính",
+  "createInvoice": "Tạo hóa đơn & Thanh toán",
+  "askOwner": "Vui lòng liên hệ chủ sở hữu không gian làm việc để nâng cấp.",
+  "checkoutTitle": "Thanh toán — Hóa đơn {{number}}",
+  "doNotEditNote": "Không chỉnh sửa nội dung chuyển khoản. Trạng thái thanh toán được kiểm tra tự động mỗi 5 giây.",
+  "invoiceHistory": "Lịch sử hóa đơn",
+  "noInvoices": "Chưa có hóa đơn nào.",
+  "enums": {
+    "subscriptionStatuses": {
+      "Trialing": "Dùng thử",
+      "Active": "Đang hoạt động",
+      "PastDue": "Quá hạn thanh toán",
+      "Canceled": "Đã hủy",
+      "Expired": "Hết hạn"
+    },
+    "intervals": {
+      "None": "Không có",
+      "Month": "Hàng tháng",
+      "Year": "Hàng năm"
+    },
+    "providers": {
+      "None": "Không có",
+      "Manual": "Thủ công",
+      "SePay": "SePay"
+    },
+    "invoiceStatuses": {
+      "Open": "Chờ thanh toán",
+      "Paid": "Đã thanh toán",
+      "Expired": "Hết hạn",
+      "Void": "Đã hủy"
+    },
+    "planFamilies": {
+      "Free": "Free",
+      "Team": "Team",
+      "Business": "Business",
+      "Enterprise": "Enterprise"
+    },
+    "pricingModels": {
+      "Free": "Miễn phí",
+      "PerSeat": "Theo người dùng",
+      "Custom": "Tùy chỉnh"
+    },
+    "features": {
+      "Webhooks": "Webhooks",
+      "Integrations": "Tích hợp",
+      "Mcp": "MCP",
+      "Automation": "Tự động hóa",
+      "Testing": "Kiểm thử",
+      "PerformanceKpis": "Hiệu suất & KPI"
+    },
+    "limits": {
+      "Stakeholders": "Bên liên quan",
+      "Projects": "Dự án",
+      "StorageMb": "Dung lượng (MB)",
+      "AiRequests": "Lượt gọi AI",
+      "AuditLogDays": "Nhật ký kiểm tra (ngày)",
+      "Seats": "Người dùng tối đa"
+    },
+    "paymentStatuses": {
+      "Received": "Đã nhận",
+      "Matched": "Đã khớp",
+      "Partial": "Thanh toán một phần",
+      "Overpaid": "Thanh toán dư",
+      "Late": "Thanh toán trễ",
+      "Unmatched": "Chưa khớp",
+      "Ignored": "Đã bỏ qua"
+    },
+    "paymentSources": {
+      "Webhook": "Webhook",
+      "Reconcile": "Đối soát",
+      "Manual": "Thủ công"
+    }
+  },
+  "workspace": {
+    "effectivePlan": "Gói hiệu lực: <code>{{code}}</code> · Chu kỳ: {{interval}}",
+    "unlimited": "Không giới hạn",
+    "banners": {
+      "trialing": "Thời gian dùng thử gói Business 14 ngày sẽ kết thúc vào {{date}}. Nâng cấp bất cứ lúc nào để duy trì đầy đủ tính năng.",
+      "pastDue": "Thanh toán đã quá hạn. Thời gian gia hạn kết thúc vào {{date}}.",
+      "expired": "Gói trả phí đã hết hạn. Không gian làm việc đang chạy theo hạn mức gói Miễn phí; dữ liệu hiện có vẫn được giữ nguyên.",
+      "canceled": "Gói trả phí đã bị hủy. Không gian làm việc đang chạy theo hạn mức gói Miễn phí; dữ liệu hiện có vẫn được giữ nguyên."
+    },
+    "notices": {
+      "invoiceCreated": "Đã tạo hóa đơn {{number}}. Quét mã VietQR hoặc chuyển khoản theo mã thanh toán {{paymentCode}}.",
+      "canceledAtPeriodEnd": "Gói đăng ký sẽ được hủy vào cuối chu kỳ thanh toán hiện tại.",
+      "resumed": "Đã khôi phục gia hạn gói đăng ký.",
+      "copied": "Đã sao chép {{label}}."
+    },
+    "errors": {
+      "createInvoiceFailed": "Không thể tạo hóa đơn.",
+      "cancelFailed": "Hủy gói thất bại."
+    },
+    "checkout": {
+      "paidBanner": "Thanh toán đã được xác nhận! Gói {{planName}} ({{seats}} người dùng) của bạn đã được kích hoạt.",
+      "expiredBanner": "Hóa đơn này đã hết hạn. Vui lòng chọn một gói bên dưới để tạo hóa đơn mới.",
+      "qrAlt": "Mã VietQR cho {{paymentCode}}",
+      "scanPrompt": "Quét bằng bất kỳ ứng dụng ngân hàng Việt Nam nào",
+      "sepayDisabled": "Thanh toán SePay VietQR đang bị tắt trong cấu hình máy chủ.",
+      "partiallyPaid": "Đã thanh toán một phần: đã nhận {{paid}}. Còn lại phải thanh toán: <strong>{{remaining}}</strong>.",
+      "bank": "Ngân hàng",
+      "accountNumber": "Số tài khoản",
+      "accountHolder": "Chủ tài khoản",
+      "amountDue": "Số tiền cần thanh toán",
+      "amountLabel": "Số tiền",
+      "transferNote": "Nội dung chuyển khoản (mã chính xác)",
+      "paymentCodeLabel": "Mã thanh toán",
+      "expiresAt": "Hết hạn lúc",
+      "voidInvoice": "Hủy hóa đơn đang mở",
+      "copyAria": "Sao chép {{label}}"
+    },
+    "picker": {
+      "description": "Giá được hệ thống tính bằng VND. Chuyển khoản ngân hàng qua VietQR sẽ kích hoạt gói ngay khi nhận tiền.",
+      "perSeatPerMonth": "/ người / tháng",
+      "perSeatPerYear": "/ người / năm",
+      "prorated": "Tính theo tỷ lệ số ngày còn lại trong chu kỳ"
+    },
+    "invoices": {
+      "payNow": "Thanh toán ngay",
+      "paidTotal": "Đã thanh toán",
+      "waiting": "Đang chờ trả",
+      "count": "Tổng hóa đơn",
+      "emptyTitle": "Chưa có hóa đơn nào",
+      "emptyHint": "Khi bạn nâng cấp gói, hóa đơn và trạng thái chuyển khoản sẽ hiện ở đây.",
+      "browse": "Xem các gói",
+      "code": "Mã chuyển khoản",
+      "copyCode": "Sao chép mã {{code}}",
+      "stepPick": "Chọn gói",
+      "stepPay": "Quét VietQR",
+      "stepDone": "Gói tự kích hoạt"
+    },
+    "tabs": {
+      "overview": "Gói hiện tại",
+      "upgrade": "Nâng cấp",
+      "invoices": "Hóa đơn",
+      "perUser": "{{count}} người dùng"
+    }
+  },
+  "platform": {
+    "common": {
+      "refresh": "Làm mới",
+      "edit": "Chỉnh sửa",
+      "close": "Đóng",
+      "versionTag": "v{{version}}"
+    },
+    "subscriptions": {
+      "pageTitle": "Quản lý gói đăng ký nền tảng",
+      "pageDescription": "Xem và quản lý gói đăng ký của mọi không gian làm việc với kiểm soát đồng thời lạc quan.",
+      "filterAria": "Lọc theo trạng thái gói đăng ký",
+      "editHeading": "Chỉnh sửa gói đăng ký: {{workspace}} (v{{version}})",
+      "reloadLatest": "Tải lại phiên bản mới nhất",
+      "form": {
+        "planLabel": "Gói dịch vụ",
+        "statusLabel": "Trạng thái",
+        "intervalLabel": "Chu kỳ",
+        "seatsLabel": "Số người dùng tối đa",
+        "notesLabel": "Ghi chú kiểm toán (bắt buộc)",
+        "notesPlaceholder": "Đã ký hợp đồng / gia hạn dùng thử thủ công",
+        "overridesLabel": "JSON ghi đè hạn mức & tính năng (không bắt buộc)",
+        "overridesPlaceholder": "{\"limits\":{\"Projects\":100},\"perSeat\":{},\"features\":[\"PerformanceKpis\"]}",
+        "saveButton": "Lưu gói đăng ký"
+      },
+      "notices": {
+        "updated": "Đã cập nhật gói đăng ký."
+      },
+      "errors": {
+        "noneSelected": "Chưa chọn gói đăng ký nào.",
+        "updateFailed": "Cập nhật thất bại."
+      },
+      "all": "Tất cả",
+      "statsTotal": "Gói đăng ký",
+      "statsActive": "Đang hoạt động",
+      "statsTrial": "Đang dùng thử",
+      "statsSeats": "Tổng người dùng tối đa",
+      "search": "Tìm không gian làm việc…",
+      "empty": "Không có gói đăng ký nào khớp.",
+      "loading": "Đang tải gói đăng ký…",
+      "loadError": "Không tải được gói đăng ký.",
+      "seats_one": "Tối đa {{count}} người dùng",
+      "seats_other": "Tối đa {{count}} người dùng",
+      "periodEnd": "Hết kỳ {{date}}",
+      "trialEnd": "Hết dùng thử {{date}}",
+      "noPeriod": "Chưa có kỳ thanh toán",
+      "cancelling": "Sẽ huỷ cuối kỳ",
+      "fewer": "Bớt một người dùng",
+      "more": "Thêm một người dùng",
+      "advanced": "Nâng cao"
+    },
+    "plans": {
+      "pageTitle": "Danh mục gói dịch vụ",
+      "pageDescription": "Cấu hình giá, hạn mức và quyền tính năng cho danh mục gói dịch vụ.",
+      "newButton": "Tạo gói mới",
+      "createHeading": "Tạo gói mới",
+      "editHeading": "Chỉnh sửa gói: {{code}} (v{{version}})",
+      "pricingLocked": "Giá đã khóa (đang có khách hàng đăng ký)",
+      "deleteAria": "Xóa gói {{code}}",
+      "badges": {
+        "protected": "Được bảo vệ",
+        "archived": "Đã lưu trữ"
+      },
+      "form": {
+        "codeLabel": "Mã gói",
+        "codePlaceholder": "growth-2026",
+        "nameLabel": "Tên gói",
+        "familyLabel": "Nhóm gói",
+        "pricingModelLabel": "Mô hình định giá",
+        "monthlyLabel": "Giá mỗi người / Tháng (VND)",
+        "yearlyLabel": "Giá mỗi người / Năm (VND)",
+        "minSeatsLabel": "Số người dùng tối thiểu",
+        "saveButton": "Lưu gói dịch vụ"
+      },
+      "notices": {
+        "saved": "Đã lưu gói {{code}}.",
+        "deletedOrArchived": "Đã xóa hoặc lưu trữ gói."
+      },
+      "errors": {
+        "noneSelected": "Chưa chọn gói dịch vụ nào.",
+        "saveFailed": "Không thể lưu gói dịch vụ.",
+        "deleteFailed": "Xóa thất bại."
+      },
+      "intervalAria": "Chu kỳ giá hiển thị",
+      "monthly": "Theo tháng",
+      "yearly": "Theo năm",
+      "perMonth": "/ người / tháng",
+      "perYear": "/ người / năm",
+      "save": "Tiết kiệm {{percent}}%",
+      "free": "Miễn phí",
+      "custom": "Liên hệ",
+      "minUsers": "Từ {{count}} người",
+      "unlimited": "Không giới hạn",
+      "each": "{{value}}/người",
+      "feature": "Quyền lợi",
+      "included": "Có",
+      "excluded": "Không",
+      "loading": "Đang tải danh mục gói…",
+      "loadError": "Không tải được danh mục gói.",
+      "edit": "Sửa gói",
+      "limitsHeading": "Hạn mức",
+      "limitBase": "Cố định",
+      "limitPerUser": "Mỗi người",
+      "unlimitedFor": "Không giới hạn {{name}}",
+      "featuresHeading": "Tính năng",
+      "advanced": "Nâng cao: sửa trực tiếp JSON",
+      "invalidJson": "JSON không hợp lệ.",
+      "empty": "Chưa có gói nào ở nhóm này.",
+      "all": "Tất cả gói",
+      "compare": "So sánh các gói",
+      "viewAria": "Cách xem danh mục",
+      "tabCards": "Gói dịch vụ"
+    },
+    "payments": {
+      "pageTitle": "Giao dịch thanh toán SePay",
+      "pageDescription": "Kiểm tra giao dịch chuyển khoản đến, gán thanh toán chưa khớp hoặc bỏ qua giao dịch không thuộc hóa đơn.",
+      "filterAria": "Lọc giao dịch theo trạng thái",
+      "empty": "Không tìm thấy giao dịch thanh toán nào.",
+      "inspectorHeading": "Giao dịch {{id}} ({{status}})",
+      "form": {
+        "invoiceIdLabel": "ID hóa đơn (để gán)",
+        "invoiceIdPlaceholder": "UUID hóa đơn",
+        "reasonLabel": "Lý do (bắt buộc)",
+        "reasonPlaceholder": "Đã đối chiếu sao kê ngân hàng",
+        "assignButton": "Gán vào hóa đơn",
+        "ignoreButton": "Đánh dấu bỏ qua"
+      },
+      "notices": {
+        "assigned": "Đã gán thanh toán vào hóa đơn.",
+        "ignored": "Đã đánh dấu bỏ qua thanh toán."
+      },
+      "errors": {
+        "assignFailed": "Gán thanh toán thất bại.",
+        "ignoreFailed": "Bỏ qua thanh toán thất bại."
+      },
+      "all": "Tất cả",
+      "statsAmount": "Tổng tiền đã nhận",
+      "statsAttention": "Cần xử lý",
+      "statsCount": "Giao dịch",
+      "search": "Tìm nội dung, mã thanh toán…",
+      "loading": "Đang tải giao dịch…",
+      "loadError": "Không tải được giao dịch.",
+      "bank": "Ngân hàng",
+      "account": "Số tài khoản",
+      "reference": "Mã tham chiếu",
+      "adminNote": "Ghi chú quản trị",
+      "raw": "Dữ liệu gốc từ SePay",
+      "resolve": "Xử lý giao dịch",
+      "time": "Thời gian",
+      "source": "Nguồn",
+      "amount": "Số tiền"
+    }
+  },
+  "seatsHint": "Không tính vai trò Bên liên quan."
+}

@@ -1,0 +1,152 @@
+{
+  "events": {
+    "TaskCreated": "Công việc được tạo",
+    "TaskMoved": "Công việc chuyển trạng thái",
+    "TaskAssigned": "Công việc được giao",
+    "TaskOverdue": "Công việc quá hạn",
+    "SprintStarted": "Sprint bắt đầu",
+    "SprintClosed": "Sprint kết thúc",
+    "BlockerExceeded": "Vượt ngưỡng chặn",
+    "CommentAdded": "Có bình luận mới"
+  },
+  "automation": {
+    "title": "Quy tắc tự động hóa",
+    "description": "Kích hoạt webhook, thông báo hoặc báo cáo lên quản lý khi hạng mục công việc khớp điều kiện.",
+    "empty": "Chưa có quy tắc tự động hóa nào.",
+    "optionUnavailable": "{{label}} (Chưa khả dụng)",
+    "runsCount": "Lượt chạy: {{count}}",
+    "summaryWhen": "Khi <strong>{{trigger}}</strong> → <strong>{{action}}</strong>",
+    "summaryWhenIf": "Khi <strong>{{trigger}}</strong> nếu {{conditions}} → <strong>{{action}}</strong>",
+    "status": {
+      "active": "Đang bật",
+      "paused": "Tạm dừng"
+    },
+    "form": {
+      "nameLabel": "Tên quy tắc",
+      "namePlaceholder": "Báo cáo lỗi ưu tiên cao lên quản lý",
+      "triggerLabel": "Khi (Sự kiện kích hoạt)",
+      "actionLabel": "Thì (Hành động)",
+      "addCondition": "Thêm điều kiện",
+      "conditionFieldAria": "Trường điều kiện",
+      "conditionOpAria": "Toán tử điều kiện",
+      "conditionValueAria": "Giá trị điều kiện",
+      "conditionValuePlaceholder": "Giá trị",
+      "webhookUrlLabel": "URL Webhook",
+      "webhookUrlPlaceholder": "https://hooks.example.com/automation",
+      "customMessageLabel": "Tin nhắn tùy chỉnh (không bắt buộc)",
+      "customMessagePlaceholder": "Cần xử lý ngay",
+      "createButton": "Tạo quy tắc"
+    },
+    "actions": {
+      "enable": "Bật",
+      "disable": "Tắt",
+      "delete": "Xóa quy tắc",
+      "deleteAria": "Xóa quy tắc {{name}}"
+    },
+    "notices": {
+      "created": "Đã tạo quy tắc tự động hóa."
+    },
+    "errors": {
+      "saveFailed": "Không thể lưu quy tắc."
+    },
+    "actionLabels": {
+      "SendWebhook": "Gửi webhook",
+      "SendNotification": "Gửi thông báo",
+      "EscalateToManager": "Báo cáo lên quản lý",
+      "CreateTask": "Tạo công việc",
+      "ChangeStatus": "Đổi trạng thái",
+      "AssignToUser": "Giao cho người dùng",
+      "AddLabel": "Gắn nhãn"
+    },
+    "conditionFields": {
+      "priority": "Độ ưu tiên",
+      "type": "Loại",
+      "title": "Tiêu đề",
+      "toStatusName": "Trạng thái đích",
+      "assigneeId": "Người thực hiện"
+    },
+    "conditionOps": {
+      "eq": "bằng",
+      "neq": "khác",
+      "contains": "chứa",
+      "exists": "có giá trị",
+      "notexists": "không có giá trị"
+    }
+  },
+  "inbound": {
+    "title": "Tích hợp Git & CI (GitLab / Jenkins)",
+    "description": "Đề cập mã công việc (vd. <code>{{example}}</code>) trong commit, MR hoặc bản dựng Jenkins để liên kết tham chiếu ngoài và tự động cập nhật trạng thái.",
+    "empty": "Chưa cấu hình tích hợp chiều vào nào.",
+    "form": {
+      "providerLabel": "Nhà cung cấp",
+      "nameLabel": "Tên",
+      "namePlaceholder": "Kho mã nguồn chính",
+      "repoUrlLabel": "URL kho mã nguồn (không bắt buộc)",
+      "repoUrlPlaceholder": "https://gitlab.example.com/org/repo",
+      "addButton": "Thêm tích hợp"
+    },
+    "credentials": {
+      "title": "Thông tin thiết lập Webhook",
+      "webhookUrlLabel": "URL Webhook:",
+      "webhookUrlName": "URL Webhook",
+      "copyUrl": "Sao chép URL",
+      "secretLabel": "Khóa bí mật:",
+      "secretName": "Khóa bí mật",
+      "copySecret": "Sao chép khóa bí mật"
+    },
+    "actions": {
+      "secretAndUrl": "Khóa bí mật & URL",
+      "deleteAria": "Xóa tích hợp {{name}}"
+    },
+    "notices": {
+      "added": "Đã thêm tích hợp {{provider}}.",
+      "copied": "Đã sao chép {{label}} vào bộ nhớ tạm."
+    },
+    "errors": {
+      "createFailed": "Không thể tạo tích hợp.",
+      "loadSecretFailed": "Không thể tải khóa bí mật."
+    }
+  },
+  "webhooks": {
+    "title": "Webhook chiều ra",
+    "description": "Ký bằng HMAC-SHA256 (<code>X-Ktask-Signature</code>), tự động thử lại tối đa 5 lần với thời gian trễ tăng dần, có bảo vệ chống SSRF.",
+    "empty": "Chưa có webhook chiều ra nào.",
+    "signingSecretLabel": "Khóa ký bí mật:",
+    "copy": "Sao chép",
+    "httpStatus": "HTTP {{code}}",
+    "form": {
+      "nameLabel": "Tên Webhook",
+      "namePlaceholder": "Trình lắng nghe quy trình phát hành",
+      "targetUrlLabel": "URL đích (HTTPS công khai)",
+      "targetUrlPlaceholder": "https://hooks.example.com/ktask",
+      "addButton": "Thêm Webhook"
+    },
+    "actions": {
+      "deleteAria": "Xóa webhook {{name}}"
+    },
+    "notices": {
+      "created": "Đã tạo webhook. Hãy sao chép khóa ký bí mật ngay — khóa này sẽ không được hiển thị lại."
+    },
+    "errors": {
+      "createFailed": "Không thể tạo webhook."
+    }
+  },
+  "externalRefs": {
+    "title": "Hoạt động Git & CI liên kết ({{count}})",
+    "byAuthor": "bởi {{author}}",
+    "open": "Mở",
+    "kinds": {
+      "Commit": "Commit",
+      "MergeRequest": "Merge Request",
+      "Note": "Ghi chú",
+      "Build": "Bản dựng"
+    },
+    "buildStatuses": {
+      "Started": "Đang chạy",
+      "Success": "Thành công",
+      "Failed": "Thất bại",
+      "Aborted": "Đã hủy",
+      "Unstable": "Không ổn định"
+    }
+  }
+}

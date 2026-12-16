@@ -1,0 +1,93 @@
+{
+  "quota": {
+    "upgradeLink": "Upgrade plan in Billing →"
+  },
+  "workItemTypes": {
+    "Epic": "Epic",
+    "Story": "Story",
+    "Task": "Task",
+    "Bug": "Bug"
+  },
+  "priorities": {
+    "Critical": "Critical",
+    "High": "High",
+    "Medium": "Medium",
+    "Low": "Low"
+  },
+  "severities": {
+    "Critical": "Critical",
+    "High": "High",
+    "Medium": "Medium",
+    "Low": "Low"
+  },
+  "agent": {
+    "proposeOnly": "Propose-only",
+    "streaming": "Streaming proposals…",
+    "acceptanceCriteriaHeading": "Acceptance Criteria",
+    "storyPoints": "{{points}} pts",
+    "storyPointsParen": "({{points}} pts)",
+    "actions": {
+      "cancel": "Cancel",
+      "run": "Run Agent"
+    },
+    "placeholders": {
+      "prompt": "Describe what you want Ktask AI to propose…",
+      "guidance": "Optional guidance or goal…"
+    },
+    "logs": {
+      "readingTool": "Reading {{toolName}}…",
+      "cancelled": "Cancelled."
+    },
+    "errors": {
+      "failed": "Agent failed.",
+      "requestFailed": "Agent request failed."
+    },
+    "draft": {
+      "created": "Created",
+      "accept": "Accept & Create"
+    },
+    "epic": {
+      "added": "Added",
+      "accept": "Accept"
+    },
+    "sprint": {
+      "added": "In Sprint",
+      "accept": "Add to Sprint"
+    },
+    "risk": {
+      "suggestion": "Suggestion: {{suggestion}}"
+    },
+    "query": {
+      "saved": "Saved",
+      "accept": "Save Query"
+    }
+  },
+  "assists": {
+    "title": "AI Writing Assists",
+    "defaultWorkItemTitle": "Work Item",
+    "actions": {
+      "summarize": "Summarize",
+      "enhance": "Enhance Description",
+      "generateAc": "Generate AC",
+      "applied": "Applied",
+      "applyToDescription": "Apply to Description"
+    },
+    "results": {
+      "summarize": "AI Summary",
+      "enhance": "Enhanced Description",
+      "ac": "Generated Acceptance Criteria"
+    },
+    "errors": {
+      "failed": "AI assist failed."
+    }
+  },
+  "chat": {
+    "open": "Open the Ktask AI assistant",
+    "close": "Close assistant",
+    "title": "Ktask AI",
+    "greeting": "Hi! I can draft a new work item or scan for delivery risks. Everything is a proposal until you accept it.",
+    "send": "Send",
+    "queryGreeting": "What are you looking for? Describe it and I will build a query you can review and save.",
+    "definition": "Show the query definition"
+  }
+}

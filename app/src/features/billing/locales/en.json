@@ -1,0 +1,302 @@
+{
+  "title": "Billing & Subscription",
+  "description": "Manage your workspace plan, live usage limits, VietQR checkout, and invoices.",
+  "adminOnly": "Workspace billing is managed by the workspace owner or administrators.",
+  "planHeading": "{{name}} Plan ({{seats}} seats)",
+  "cancelAtPeriodEnd": "Cancel at period end",
+  "resumeSubscription": "Resume subscription",
+  "choosePlan": "Choose a Plan",
+  "monthly": "Monthly",
+  "yearly": "Yearly (2 months free)",
+  "seatsLabel": "Seats",
+  "serverTotal": "Server-computed total",
+  "createInvoice": "Create Invoice & Pay",
+  "askOwner": "Ask your workspace owner to purchase or upgrade.",
+  "checkoutTitle": "Checkout — Invoice {{number}}",
+  "doNotEditNote": "Do not edit the transfer note. Payment status is checked automatically every 5 seconds.",
+  "invoiceHistory": "Invoice History",
+  "noInvoices": "No invoices yet.",
+  "enums": {
+    "subscriptionStatuses": {
+      "Trialing": "Trialing",
+      "Active": "Active",
+      "PastDue": "Past Due",
+      "Canceled": "Canceled",
+      "Expired": "Expired"
+    },
+    "intervals": {
+      "None": "None",
+      "Month": "Monthly",
+      "Year": "Yearly"
+    },
+    "providers": {
+      "None": "None",
+      "Manual": "Manual",
+      "SePay": "SePay"
+    },
+    "invoiceStatuses": {
+      "Open": "Open",
+      "Paid": "Paid",
+      "Expired": "Expired",
+      "Void": "Void"
+    },
+    "planFamilies": {
+      "Free": "Free",
+      "Team": "Team",
+      "Business": "Business",
+      "Enterprise": "Enterprise"
+    },
+    "pricingModels": {
+      "Free": "Free",
+      "PerSeat": "Per seat",
+      "Custom": "Custom"
+    },
+    "features": {
+      "Webhooks": "Webhooks",
+      "Integrations": "Integrations",
+      "Mcp": "MCP",
+      "Automation": "Automation",
+      "Testing": "Testing",
+      "PerformanceKpis": "Performance & KPIs"
+    },
+    "limits": {
+      "Stakeholders": "Stakeholders",
+      "Projects": "Projects",
+      "StorageMb": "Storage (MB)",
+      "AiRequests": "AI Requests",
+      "AuditLogDays": "Audit Log (days)",
+      "Seats": "Max users"
+    },
+    "paymentStatuses": {
+      "Received": "Received",
+      "Matched": "Matched",
+      "Partial": "Partial",
+      "Overpaid": "Overpaid",
+      "Late": "Late",
+      "Unmatched": "Unmatched",
+      "Ignored": "Ignored"
+    },
+    "paymentSources": {
+      "Webhook": "Webhook",
+      "Reconcile": "Reconcile",
+      "Manual": "Manual"
+    }
+  },
+  "workspace": {
+    "effectivePlan": "Effective plan: <code>{{code}}</code> · Interval: {{interval}}",
+    "unlimited": "Unlimited",
+    "banners": {
+      "trialing": "Your 14-day Business trial ends on {{date}}. Upgrade anytime to keep all features active.",
+      "pastDue": "Payment is past due. Grace period ends on {{date}}.",
+      "expired": "Your paid plan is expired. Workspace is running on Free limits; existing data is preserved.",
+      "canceled": "Your paid plan is canceled. Workspace is running on Free limits; existing data is preserved."
+    },
+    "notices": {
+      "invoiceCreated": "Invoice {{number}} created. Scan VietQR or transfer using payment code {{paymentCode}}.",
+      "canceledAtPeriodEnd": "Subscription will cancel at the end of the current billing period.",
+      "resumed": "Subscription cancellation undone.",
+      "copied": "{{label}} copied."
+    },
+    "errors": {
+      "createInvoiceFailed": "Could not create invoice.",
+      "cancelFailed": "Cancel failed."
+    },
+    "checkout": {
+      "paidBanner": "Payment confirmed! Your {{planName}} plan ({{seats}} seats) is now active.",
+      "expiredBanner": "This invoice has expired. Select a plan below to create a new invoice.",
+      "qrAlt": "VietQR for {{paymentCode}}",
+      "scanPrompt": "Scan with any Vietnamese banking app",
+      "sepayDisabled": "SePay VietQR checkout is disabled in server configuration.",
+      "partiallyPaid": "Partially paid: {{paid}} received. Remaining due: <strong>{{remaining}}</strong>.",
+      "bank": "Bank",
+      "accountNumber": "Account number",
+      "accountHolder": "Account holder",
+      "amountDue": "Amount due",
+      "amountLabel": "Amount",
+      "transferNote": "Transfer note (exact code)",
+      "paymentCodeLabel": "Payment code",
+      "expiresAt": "Expires at",
+      "voidInvoice": "Void Open Invoice",
+      "copyAria": "Copy {{label}}"
+    },
+    "picker": {
+      "description": "Prices are computed by the server in VND. Bank transfer via VietQR activates your plan immediately on receipt.",
+      "perSeatPerMonth": "/ seat / month",
+      "perSeatPerYear": "/ seat / year",
+      "prorated": "Prorated for remaining days in period"
+    },
+    "invoices": {
+      "payNow": "Pay Now",
+      "paidTotal": "Paid",
+      "waiting": "Awaiting payment",
+      "count": "Invoices",
+      "emptyTitle": "No invoices yet",
+      "emptyHint": "When you upgrade, invoices and their transfer status show up here.",
+      "browse": "Browse plans",
+      "code": "Payment code",
+      "copyCode": "Copy code {{code}}",
+      "stepPick": "Pick a plan",
+      "stepPay": "Scan VietQR",
+      "stepDone": "Plan activates"
+    },
+    "tabs": {
+      "overview": "Current plan",
+      "upgrade": "Upgrade",
+      "invoices": "Invoices",
+      "perUser": "{{count}} users"
+    }
+  },
+  "platform": {
+    "common": {
+      "refresh": "Refresh",
+      "edit": "Edit",
+      "close": "Close",
+      "versionTag": "v{{version}}"
+    },
+    "subscriptions": {
+      "pageTitle": "Platform Subscriptions",
+      "pageDescription": "View and manage all workspace subscriptions with optimistic concurrency control.",
+      "filterAria": "Filter by subscription status",
+      "editHeading": "Edit Subscription: {{workspace}} (v{{version}})",
+      "reloadLatest": "Reload latest version",
+      "form": {
+        "planLabel": "Plan",
+        "statusLabel": "Status",
+        "intervalLabel": "Interval",
+        "seatsLabel": "Seats",
+        "notesLabel": "Audit Notes (required)",
+        "notesPlaceholder": "Contract signed / manual trial extension",
+        "overridesLabel": "Entitlement Overrides JSON (optional)",
+        "overridesPlaceholder": "{\"limits\":{\"Projects\":100},\"perSeat\":{},\"features\":[\"PerformanceKpis\"]}",
+        "saveButton": "Save Subscription"
+      },
+      "notices": {
+        "updated": "Subscription updated."
+      },
+      "errors": {
+        "noneSelected": "No subscription selected.",
+        "updateFailed": "Update failed."
+      },
+      "all": "All",
+      "statsTotal": "Subscriptions",
+      "statsActive": "Active",
+      "statsTrial": "Trialing",
+      "statsSeats": "Total seats",
+      "search": "Search workspaces…",
+      "empty": "No subscriptions match.",
+      "loading": "Loading subscriptions…",
+      "loadError": "Could not load subscriptions.",
+      "seats_one": "{{count}} seat",
+      "seats_other": "{{count}} seats",
+      "periodEnd": "Period ends {{date}}",
+      "trialEnd": "Trial ends {{date}}",
+      "noPeriod": "No billing period yet",
+      "cancelling": "Cancels at period end",
+      "fewer": "Fewer seats",
+      "more": "More seats",
+      "advanced": "Advanced"
+    },
+    "plans": {
+      "pageTitle": "Platform Plans",
+      "pageDescription": "Configure pricing, limits, and feature entitlements across the plan catalog.",
+      "newButton": "New Plan",
+      "createHeading": "Create Plan",
+      "editHeading": "Edit Plan: {{code}} (v{{version}})",
+      "pricingLocked": "Pricing locked (active subscribers)",
+      "deleteAria": "Delete plan {{code}}",
+      "badges": {
+        "protected": "Protected",
+        "archived": "Archived"
+      },
+      "form": {
+        "codeLabel": "Plan Code",
+        "codePlaceholder": "growth-2026",
+        "nameLabel": "Name",
+        "familyLabel": "Family",
+        "pricingModelLabel": "Pricing Model",
+        "monthlyLabel": "Seat / Month (VND)",
+        "yearlyLabel": "Seat / Year (VND)",
+        "minSeatsLabel": "Min Seats",
+        "saveButton": "Save Plan"
+      },
+      "notices": {
+        "saved": "Plan {{code}} saved.",
+        "deletedOrArchived": "Plan deleted or archived."
+      },
+      "errors": {
+        "noneSelected": "No plan selected.",
+        "saveFailed": "Could not save plan.",
+        "deleteFailed": "Delete failed."
+      },
+      "intervalAria": "Price period shown",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "perMonth": "/ user / month",
+      "perYear": "/ user / year",
+      "save": "Save {{percent}}%",
+      "free": "Free",
+      "custom": "Contact us",
+      "minUsers": "From {{count}} users",
+      "unlimited": "Unlimited",
+      "each": "{{value}}/user",
+      "feature": "Included",
+      "included": "Yes",
+      "excluded": "No",
+      "loading": "Loading plans…",
+      "loadError": "Could not load plans.",
+      "edit": "Edit plan",
+      "limitsHeading": "Limits",
+      "limitBase": "Fixed",
+      "limitPerUser": "Per user",
+      "unlimitedFor": "Unlimited {{name}}",
+      "featuresHeading": "Features",
+      "advanced": "Advanced: edit JSON",
+      "invalidJson": "The JSON is not valid.",
+      "empty": "No plans in this group.",
+      "all": "All plans",
+      "compare": "Compare plans",
+      "viewAria": "Catalogue view",
+      "tabCards": "Plans"
+    },
+    "payments": {
+      "pageTitle": "SePay Payment Transactions",
+      "pageDescription": "Inspect incoming bank transfers, assign unmatched payments, or ignore non-billing entries.",
+      "filterAria": "Filter transactions by status",
+      "empty": "No payment transactions found.",
+      "inspectorHeading": "Transaction {{id}} ({{status}})",
+      "form": {
+        "invoiceIdLabel": "Invoice ID (to assign)",
+        "invoiceIdPlaceholder": "Invoice UUID",
+        "reasonLabel": "Reason (required)",
+        "reasonPlaceholder": "Verified bank statement",
+        "assignButton": "Assign to Invoice",
+        "ignoreButton": "Mark Ignored"
+      },
+      "notices": {
+        "assigned": "Payment assigned to invoice.",
+        "ignored": "Payment marked ignored."
+      },
+      "errors": {
+        "assignFailed": "Assign failed.",
+        "ignoreFailed": "Ignore failed."
+      },
+      "all": "All",
+      "statsAmount": "Total received",
+      "statsAttention": "Needs action",
+      "statsCount": "Transactions",
+      "search": "Search content or payment code…",
+      "loading": "Loading transactions…",
+      "loadError": "Could not load transactions.",
+      "bank": "Bank",
+      "account": "Account number",
+      "reference": "Reference",
+      "adminNote": "Admin note",
+      "raw": "Raw SePay data",
+      "resolve": "Resolve transaction",
+      "time": "Time",
+      "source": "Source",
+      "amount": "Amount"
+    }
+  },
+  "seatsHint": "Stakeholders are not counted."
+}

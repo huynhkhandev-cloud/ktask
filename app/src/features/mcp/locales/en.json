@@ -1,0 +1,101 @@
+{
+  "apiKeys": {
+    "title": "Workspace Integration API Keys",
+    "description": "Use <code>ktk_key_</code> keys to query the Public Performance Reporting API (<code>/api/public/v1/performance/*</code>).",
+    "createdLabel": "API Key:",
+    "copy": "Copy",
+    "empty": "No active integration API keys.",
+    "form": {
+      "nameLabel": "Key Name",
+      "namePlaceholder": "BI Warehouse ETL",
+      "expiresLabel": "Expiry (days)",
+      "createButton": "Create API Key"
+    },
+    "actions": {
+      "revokeAria": "Revoke API key {{name}}"
+    },
+    "notices": {
+      "created": "Integration API key created. Copy it now — it will only be shown once."
+    },
+    "errors": {
+      "createFailed": "Failed to create API key."
+    }
+  },
+  "tokens": {
+    "title": "MCP Tokens & Connected OAuth Apps",
+    "description": "Connect AI coding tools (Claude, Cursor, Codex) to this workspace via personal MCP tokens or OAuth 2.1.",
+    "createdHeading": "Copy your personal MCP token",
+    "copyToken": "Copy Token",
+    "form": {
+      "nameLabel": "Token Name",
+      "namePlaceholder": "Cursor on MacBook",
+      "expiresLabel": "Expiry (days)",
+      "createButton": "Create MCP Token"
+    },
+    "snippet": {
+      "title": "Quick install",
+      "copyCommand": "Copy command",
+      "copied": "Copied",
+      "placeholder": "Create a token below and the command fills it in for you.",
+      "ready": "The command contains your new token. It is shown only once, so copy it now.",
+      "hintClaude": "Run in a terminal, then type /mcp in Claude Code to check it.",
+      "hintCodex": "Run in a terminal. KTASK_MCP_TOKEN has to be set whenever you start Codex.",
+      "hintVscode": "Run in a terminal to add the server to VS Code.",
+      "hintCursor": "Paste into ~/.cursor/mcp.json.",
+      "modeLogin": "Browser sign-in",
+      "modeToken": "Use a token",
+      "loginHintClaude": "Run it, open Claude Code, type /mcp, pick ktask, then Authenticate: your browser opens the Ktask sign-in.",
+      "loginHintCodex": "The second line opens your browser so you can sign in to Ktask and approve.",
+      "loginHintVscode": "When VS Code starts the ktask server, accept the sign-in: your browser opens Ktask.",
+      "loginHintCursor": "Paste into ~/.cursor/mcp.json, then sign in from the ktask server in the MCP settings."
+    },
+    "list": {
+      "title": "Active Personal MCP Tokens",
+      "empty": "No personal MCP tokens in this workspace.",
+      "revokeAria": "Revoke token {{name}}"
+    },
+    "notices": {
+      "created": "Personal MCP token created. Copy it now — it will only be shown once."
+    },
+    "errors": {
+      "createFailed": "Failed to create token."
+    }
+  },
+  "tokenMeta": {
+    "expiresAndLastUsed": "Expires {{expiresAt}} · Last used {{lastUsedAt}}",
+    "expiresNeverUsed": "Expires {{expiresAt}} · Never used",
+    "noExpiryLastUsed": "No expiry · Last used {{lastUsedAt}}",
+    "noExpiryNeverUsed": "No expiry · Never used"
+  },
+  "grants": {
+    "title": "Connected OAuth 2.1 Applications",
+    "empty": "No connected OAuth applications.",
+    "workspaceCount_one": "{{count}} workspace",
+    "workspaceCount_other": "{{count}} workspaces",
+    "meta": "Scope: {{scope}} · Granted {{grantedAt}}",
+    "revokeAccess": "Revoke Access"
+  },
+  "oauth": {
+    "pageAria": "OAuth Authorization",
+    "loading": "Loading authorization request…",
+    "title": "Authorize {{clientName}}",
+    "description": "This application is requesting MCP access (scope: <badge>{{scope}}</badge>) to your Ktask account.",
+    "chooseWorkspaces": "Choose workspaces this app may open",
+    "defaultWorkspaceLabel": "Default workspace",
+    "actions": {
+      "deny": "Deny",
+      "approve": "Approve Access"
+    },
+    "errors": {
+      "missingRequestId": "Missing OAuth authorization requestId parameter.",
+      "invalidOrExpired": "This authorization request is invalid or has expired.",
+      "decisionFailed": "Authorization decision failed."
+    },
+    "roles": {
+      "WorkspaceOwner": "Workspace Owner",
+      "WorkspaceAdmin": "Workspace Admin",
+      "WorkspaceMember": "Workspace Member",
+      "WorkspaceStakeholder": "Stakeholder"
+    }
+  }
+}

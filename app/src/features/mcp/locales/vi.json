@@ -1,0 +1,101 @@
+{
+  "apiKeys": {
+    "title": "Khóa API tích hợp không gian làm việc",
+    "description": "Sử dụng khóa <code>ktk_key_</code> để truy vấn API Báo cáo Hiệu suất Công khai (<code>/api/public/v1/performance/*</code>).",
+    "createdLabel": "Khóa API:",
+    "copy": "Sao chép",
+    "empty": "Chưa có khóa API tích hợp nào đang hoạt động.",
+    "form": {
+      "nameLabel": "Tên khóa",
+      "namePlaceholder": "BI Warehouse ETL",
+      "expiresLabel": "Hạn (ngày)",
+      "createButton": "Tạo khóa API"
+    },
+    "actions": {
+      "revokeAria": "Thu hồi khóa API {{name}}"
+    },
+    "notices": {
+      "created": "Đã tạo khóa API tích hợp. Hãy sao chép ngay — khóa này chỉ hiển thị một lần."
+    },
+    "errors": {
+      "createFailed": "Không thể tạo khóa API."
+    }
+  },
+  "tokens": {
+    "title": "Mã MCP & Ứng dụng OAuth đã kết nối",
+    "description": "Kết nối các công cụ lập trình AI (Claude, Cursor, Codex) tới không gian làm việc này bằng mã MCP cá nhân hoặc OAuth 2.1.",
+    "createdHeading": "Sao chép mã MCP cá nhân của bạn",
+    "copyToken": "Sao chép mã",
+    "form": {
+      "nameLabel": "Tên mã",
+      "namePlaceholder": "Cursor trên MacBook",
+      "expiresLabel": "Hạn (ngày)",
+      "createButton": "Tạo mã MCP"
+    },
+    "snippet": {
+      "title": "Cài đặt nhanh",
+      "copyCommand": "Sao chép lệnh",
+      "copied": "Đã sao chép",
+      "placeholder": "Tạo mã ở dưới để lệnh được điền sẵn mã của bạn.",
+      "ready": "Lệnh đã có mã vừa tạo. Mã chỉ hiện lần này, hãy sao chép ngay.",
+      "hintClaude": "Chạy trong terminal, rồi gõ /mcp trong Claude Code để kiểm tra.",
+      "hintCodex": "Chạy trong terminal. Biến KTASK_MCP_TOKEN cần có sẵn mỗi khi mở Codex.",
+      "hintVscode": "Chạy trong terminal để thêm máy chủ vào VS Code.",
+      "hintCursor": "Dán vào tệp ~/.cursor/mcp.json.",
+      "modeLogin": "Đăng nhập trình duyệt",
+      "modeToken": "Dùng mã",
+      "loginHintClaude": "Chạy lệnh, mở Claude Code, gõ /mcp, chọn ktask rồi Authenticate: trình duyệt mở trang đăng nhập Ktask.",
+      "loginHintCodex": "Dòng thứ hai mở trình duyệt để bạn đăng nhập Ktask và cho phép.",
+      "loginHintVscode": "Khi VS Code khởi động máy chủ ktask, hãy đồng ý đăng nhập: trình duyệt sẽ mở Ktask.",
+      "loginHintCursor": "Dán vào ~/.cursor/mcp.json, rồi bấm đăng nhập ở máy chủ ktask trong phần cài đặt MCP."
+    },
+    "list": {
+      "title": "Mã MCP cá nhân đang hoạt động",
+      "empty": "Chưa có mã MCP cá nhân nào trong không gian làm việc này.",
+      "revokeAria": "Thu hồi mã {{name}}"
+    },
+    "notices": {
+      "created": "Đã tạo mã MCP cá nhân. Hãy sao chép ngay — mã này chỉ hiển thị một lần."
+    },
+    "errors": {
+      "createFailed": "Không thể tạo mã."
+    }
+  },
+  "tokenMeta": {
+    "expiresAndLastUsed": "Hết hạn {{expiresAt}} · Dùng lần cuối {{lastUsedAt}}",
+    "expiresNeverUsed": "Hết hạn {{expiresAt}} · Chưa từng sử dụng",
+    "noExpiryLastUsed": "Không hết hạn · Dùng lần cuối {{lastUsedAt}}",
+    "noExpiryNeverUsed": "Không hết hạn · Chưa từng sử dụng"
+  },
+  "grants": {
+    "title": "Ứng dụng OAuth 2.1 đã kết nối",
+    "empty": "Chưa có ứng dụng OAuth nào được kết nối.",
+    "workspaceCount_one": "{{count}} không gian làm việc",
+    "workspaceCount_other": "{{count}} không gian làm việc",
+    "meta": "Phạm vi: {{scope}} · Cấp quyền {{grantedAt}}",
+    "revokeAccess": "Thu hồi quyền truy cập"
+  },
+  "oauth": {
+    "pageAria": "Ủy quyền OAuth",
+    "loading": "Đang tải yêu cầu ủy quyền…",
+    "title": "Ủy quyền cho {{clientName}}",
+    "description": "Ứng dụng này đang yêu cầu quyền truy cập MCP (phạm vi: <badge>{{scope}}</badge>) vào tài khoản Ktask của bạn.",
+    "chooseWorkspaces": "Chọn các không gian làm việc ứng dụng này được phép mở",
+    "defaultWorkspaceLabel": "Không gian làm việc mặc định",
+    "actions": {
+      "deny": "Từ chối",
+      "approve": "Chấp thuận truy cập"
+    },
+    "errors": {
+      "missingRequestId": "Thiếu tham số requestId cho yêu cầu ủy quyền OAuth.",
+      "invalidOrExpired": "Yêu cầu ủy quyền này không hợp lệ hoặc đã hết hạn.",
+      "decisionFailed": "Không thể xử lý quyết định ủy quyền."
+    },
+    "roles": {
+      "WorkspaceOwner": "Chủ sở hữu",
+      "WorkspaceAdmin": "Quản trị viên",
+      "WorkspaceMember": "Thành viên",
+      "WorkspaceStakeholder": "Bên liên quan"
+    }
+  }
+}
