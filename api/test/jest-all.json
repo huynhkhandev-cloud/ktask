@@ -1,0 +1,14 @@
+{
+  "rootDir": "..",
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "testRegex": "(\\.spec|\\.e2e-spec)\\.ts$",
+  "transform": { "^.+\\.(t|j)s$": "ts-jest" },
+  "testEnvironment": "node",
+  "testTimeout": 90000,
+  "setupFiles": ["<rootDir>/test/e2e-env.ts"],
+  "collectCoverageFrom": ["src/**/*.ts"],
+  "coverageDirectory": "<rootDir>/coverage",
+  "coverageThreshold": {
+    "global": { "lines": 80, "statements": 80, "functions": 80, "branches": 59 }
+  }
+}
