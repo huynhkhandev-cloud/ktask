@@ -1,0 +1,142 @@
+{
+  "page": {
+    "title": "Goals & KPIs",
+    "description": "Workspace-wide objectives, key results, KPIs, and custom metric definitions."
+  },
+  "tabs": {
+    "kpis": "KPIs ({{count}})",
+    "okrs": "Objectives & OKRs ({{count}})",
+    "builder": "Metric Builder ({{count}})"
+  },
+  "actions": {
+    "newKpi": "New KPI",
+    "newObjective": "New Objective",
+    "cancel": "Cancel"
+  },
+  "kpis": {
+    "empty": "No KPIs defined for this scope yet.",
+    "target": "Target {{operator}} {{value}}",
+    "sampleSize": "n = {{count}}",
+    "deleteAria": "Delete KPI {{name}}",
+    "createFirst": "Set the first KPI",
+    "emptyHint": "Pick a metric, then set a target and a warning level."
+  },
+  "okrs": {
+    "empty": "No objectives created for this scope yet.",
+    "progressBadge": "{{percent}}% progress",
+    "addKeyResultButton": "Key result",
+    "deleteObjectiveAria": "Delete objective {{title}}",
+    "noKeyResults": "No key results attached.",
+    "keyResultSummary": "{{metric}} · Current: {{current}} · Goal: {{target}}",
+    "removeKeyResultAria": "Remove key result",
+    "createFirst": "Set the first objective",
+    "emptyHint": "Set an objective for a period and attach measurable key results."
+  },
+  "builder": {
+    "heading": "Dynamic metric builder",
+    "dataSourceLabel": "Data source",
+    "aggregationLabel": "Aggregation",
+    "unitLabel": "Unit",
+    "groupByLabel": "Group by (optional)",
+    "noneOption": "None",
+    "numericFieldLabel": "Numeric field",
+    "selectFieldOption": "Select field…",
+    "numeratorFieldLabel": "Numerator field",
+    "numeratorEqualsLabel": "Numerator equals",
+    "filterFieldLabel": "Filter field (optional)",
+    "noFilterOption": "No filter",
+    "filterEqualsLabel": "Filter equals",
+    "filterEqualsPlaceholder": "e.g. true or Bug",
+    "saveAsLabel": "Save as custom metric",
+    "saveAsPlaceholder": "Custom defect density",
+    "saveMetricButton": "Save metric",
+    "previewButton": "Preview value",
+    "previewLabel": "Preview:",
+    "sampleSize": "sample size: {{count}}",
+    "sourceHeading": "1. Choose the data",
+    "filterHeading": "2. Filter (optional)"
+  },
+  "catalog": {
+    "heading": "Available metric catalog ({{count}})",
+    "builtInBadge": "Built-in"
+  },
+  "kpiDialog": {
+    "title": "Create KPI",
+    "nameLabel": "KPI name",
+    "namePlaceholder": "Release test pass rate",
+    "metricLabel": "Metric",
+    "directionLabel": "Direction",
+    "targetLabel": "Target",
+    "warningLabel": "Warning",
+    "submit": "Create KPI"
+  },
+  "objectiveDialog": {
+    "title": "New Objective",
+    "titleLabel": "Objective title",
+    "titlePlaceholder": "Improve delivery predictability in Q2",
+    "startDateLabel": "Start date",
+    "endDateLabel": "End date",
+    "submit": "Create Objective"
+  },
+  "keyResultDialog": {
+    "title": "Add Key Result",
+    "titleLabel": "Key result title",
+    "titlePlaceholder": "Reach 95% on-time completion",
+    "metricLabel": "Backing metric",
+    "startValueLabel": "Start value",
+    "targetValueLabel": "Target value",
+    "submit": "Add key result"
+  },
+  "notices": {
+    "kpiCreated": "KPI created.",
+    "objectiveCreated": "Objective created.",
+    "keyResultAdded": "Key result linked.",
+    "definitionSaved": "Custom metric definition saved."
+  },
+  "errors": {
+    "createKpiFailed": "Unable to create KPI.",
+    "createObjectiveFailed": "Unable to create objective.",
+    "addKeyResultFailed": "Unable to add key result.",
+    "previewFailed": "Metric preview failed.",
+    "saveMetricFailed": "Could not save metric."
+  },
+  "units": {
+    "daysValue": "{{value}}d",
+    "hoursValue": "{{value}}h",
+    "minutesValue": "{{value}}m",
+    "pointsValue": "{{value}} pt"
+  },
+  "enums": {
+    "kpiStatuses": {
+      "NoData": "No data",
+      "OnTrack": "On track",
+      "AtRisk": "At risk",
+      "OffTrack": "Off track"
+    },
+    "sources": {
+      "WorkItems": "Work items",
+      "TestResults": "Test results"
+    },
+    "aggregations": {
+      "Count": "Count",
+      "Sum": "Sum",
+      "Avg": "Average",
+      "Min": "Minimum",
+      "Max": "Maximum",
+      "Percentile": "Percentile",
+      "Ratio": "Ratio"
+    },
+    "units": {
+      "Count": "Count",
+      "Percentage": "Percentage",
+      "Days": "Days",
+      "Hours": "Hours",
+      "Minutes": "Minutes",
+      "Points": "Points"
+    },
+    "directions": {
+      "Increase": "Increase",
+      "Decrease": "Decrease"
+    }
+  }
+}

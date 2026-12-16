@@ -1,0 +1,35 @@
+/* One fixed colour per part of the score, checked for colour blindness. */
+.score-blue {
+  --score: #2a78d6;
+}
+.score-aqua {
+  --score: #1baf7a;
+}
+.score-yellow {
+  --score: #eda100;
+}
+.score-violet {
+  --score: #4a3aa7;
+}
+.dark .score-blue {
+  --score: #3987e5;
+}
+.dark .score-aqua {
+  --score: #199e70;
+}
+.dark .score-yellow {
+  --score: #c98500;
+}
+.dark .score-violet {
+  --score: #9085e9;
+}
+.score-fill {
+  background: var(--score);
+}
+.score-track {
+  background: color-mix(in srgb, var(--score) 18%, transparent);
+}
+.score-tile {
+  background: color-mix(in srgb, var(--score) 16%, transparent);
+  color: var(--score);
+}

@@ -1,0 +1,168 @@
+{
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete"
+  },
+  "widgets": {
+    "title": "Pinned queries",
+    "removeAria": "Remove widget {{title}}",
+    "loading": "Loading…",
+    "matchingItems": "{{count}} matching item(s)."
+  },
+  "builder": {
+    "presetsLabel": "Presets:",
+    "savedLabel": "Saved:",
+    "pinToDashboard": "Pin to Dashboard",
+    "deleteSavedQuery": "Delete saved query",
+    "matchModeAria": "Match mode",
+    "matchAll": "Match ALL",
+    "matchAny": "Match ANY",
+    "groupByAria": "Group by",
+    "groupByOption": "Group by: {{field}}",
+    "noGrouping": "No grouping",
+    "chartTypeAria": "Chart type",
+    "addCondition": "Add condition",
+    "saveQuery": "Save query",
+    "runQuery": "Run query",
+    "conditionFieldAria": "Condition {{index}} field",
+    "conditionOperatorAria": "Condition {{index}} operator",
+    "conditionValuesAria": "Condition {{index}} values",
+    "conditionValuesPlaceholder": "Comma-separated values (e.g. @today, @me, Critical)",
+    "removeConditionAria": "Remove condition",
+    "conditionsHeading": "Conditions",
+    "noConditions": "No conditions: the query returns every item.",
+    "savedEmpty": "No saved queries yet."
+  },
+  "results": {
+    "heading": "Results ({{count}})",
+    "axisBadge": "{{axis}} chart",
+    "exportCsv": "Export CSV",
+    "exportExcel": "Export Excel",
+    "pointsHoursValue": "{{points}} / {{hours}}h",
+    "idle": "Pick a preset or press Run to see results.",
+    "empty": "No items match these conditions."
+  },
+  "table": {
+    "key": "Key",
+    "title": "Title",
+    "type": "Type",
+    "status": "Status",
+    "priority": "Priority",
+    "assignee": "Assignee",
+    "storyPoints": "Story Points",
+    "spentHours": "Spent Hours",
+    "dueDate": "Due Date",
+    "ptsHrs": "Pts / Hrs"
+  },
+  "saveDialog": {
+    "title": "Save query",
+    "nameLabel": "Query name",
+    "namePlaceholder": "High priority open bugs",
+    "visibilityLabel": "Visibility",
+    "scopePersonal": "Personal (only me)",
+    "scopeProject": "Project (shared with team)"
+  },
+  "reportsPage": {
+    "title": "Reports",
+    "description": "Saved cross-project delivery figures and dashboards."
+  },
+  "reports": {
+    "newReport": "New report",
+    "loading": "Loading reports…",
+    "empty": "No reports built yet. Save a query first, then combine panels into a report.",
+    "createDialogTitle": "New report",
+    "nameLabel": "Report name",
+    "namePlaceholder": "Weekly Delivery Summary",
+    "initialPanelLabel": "Initial saved query panel (optional)",
+    "noneOption": "None",
+    "panelTitleLabel": "Panel title",
+    "panelTitlePlaceholder": "By priority",
+    "defaultPanelTitle": "Panel 1",
+    "visualizationLabel": "Visualization",
+    "createSubmit": "Create report",
+    "rowCount": "{{count}} rows",
+    "runningQuery": "Running query…",
+    "matchingWorkItems": "{{count}} matching work item(s).",
+    "emptyTitle": "Build your first report",
+    "step1": "Save a query",
+    "step1Hint": "Filter work items the way you need and save it.",
+    "step2": "Create a report",
+    "step2Hint": "Name it and pick a saved query.",
+    "step3": "Read the charts",
+    "step3Hint": "Bar, pie or line, always up to date.",
+    "goToQueries": "Open Queries",
+    "noSavedQueries": "You have no saved queries yet, so the report will have no charts.",
+    "total": "items"
+  },
+  "notices": {
+    "savedCreated": "Saved query created.",
+    "pinnedToDashboard": "Pinned to your Dashboard."
+  },
+  "errors": {
+    "queryFailed": "Query failed.",
+    "saveFailed": "Could not save query.",
+    "pinFailed": "Could not pin query.",
+    "createReportFailed": "Could not create report."
+  },
+  "scopes": {
+    "Personal": "Personal",
+    "Project": "Project"
+  },
+  "axes": {
+    "workItem": "Work item",
+    "timeLog": "Time log"
+  },
+  "units": {
+    "hoursShort": "h"
+  },
+  "fields": {
+    "type": "Type",
+    "priority": "Priority",
+    "status": "Status",
+    "assignee": "Assignee",
+    "reporter": "Reporter",
+    "sprint": "Sprint",
+    "title": "Title",
+    "dueDate": "Due date",
+    "createdAt": "Created date",
+    "storyPoints": "Story points",
+    "estimateHours": "Estimated hours",
+    "spentHours": "Spent hours",
+    "loggedAt": "Logged date",
+    "loggedBy": "Logged by",
+    "loggedWeek": "Logged week",
+    "loggedMonth": "Logged month"
+  },
+  "operators": {
+    "eq": "Equals",
+    "neq": "Not equals",
+    "in": "In list",
+    "lt": "Less than",
+    "lte": "Less or equal",
+    "gt": "Greater than",
+    "gte": "Greater or equal",
+    "contains": "Contains",
+    "isempty": "Is empty",
+    "isnotempty": "Is not empty"
+  },
+  "chartTypes": {
+    "table": "Table",
+    "bar": "Bar",
+    "line": "Line",
+    "pie": "Pie"
+  },
+  "workItemTypes": {
+    "Epic": "Epic",
+    "Story": "Story",
+    "Task": "Task",
+    "Bug": "Bug",
+    "Subtask": "Subtask"
+  },
+  "priorities": {
+    "Critical": "Critical",
+    "High": "High",
+    "Medium": "Medium",
+    "Low": "Low"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "actions": {
+    "exportExcel": "Xuất Excel"
+  },
+  "periods": {
+    "week": "Tuần",
+    "month": "Tháng",
+    "quarter": "Quý"
+  },
+  "stages": {
+    "low": "Thấp",
+    "medium": "Trung bình",
+    "high": "Cao"
+  },
+  "loadLevels": {
+    "idle": "Nhàn rỗi",
+    "balanced": "Cân bằng",
+    "atCapacity": "Đạt ngưỡng",
+    "overloaded": "Quá tải"
+  },
+  "units": {
+    "daysShort": "{{value}} ngày",
+    "pointsSuffix": " điểm"
+  },
+  "scoreCard": {
+    "noScore": "Chưa có điểm",
+    "weight": "Trọng số {{weight}}%"
+  },
+  "myPerformance": {
+    "title": "Hiệu suất cá nhân",
+    "description": "Điểm bàn giao cá nhân trên các Công việc và Lỗi.",
+    "loading": "Đang tính toán hiệu suất…",
+    "loadError": "Không thể tải điểm hiệu suất của bạn."
+  },
+  "ownerPerformances": {
+    "title": "Hiệu suất nhóm",
+    "description": "Điểm bàn giao của thành viên trên toàn không gian làm việc trong các dự án có quyền truy cập.",
+    "loading": "Đang tính toán điểm thành viên…",
+    "views": "Kỳ đánh giá",
+    "average": "Điểm trung bình nhóm",
+    "scored": "{{scored}}/{{total}} người đã có điểm",
+    "emptyTitle": "Chưa ai có điểm trong kỳ này",
+    "emptyHint": "Điểm tự xuất hiện khi thành viên hoàn thành công việc hoặc lỗi có hạn.",
+    "podium": "Dẫn đầu",
+    "ranking": "Bảng xếp hạng",
+    "all": "Tất cả",
+    "unscored": "Chưa có điểm",
+    "noMatch": "Không có ai ở mức này.",
+    "done": "Đã xong",
+    "points": "Điểm việc",
+    "reopen": "Trừ do mở lại",
+    "overdue": "Đang quá hạn",
+    "open": "Đang mở"
+  },
+  "export": {
+    "component": "Thành phần",
+    "value": "Giá trị",
+    "weight": "Trọng số",
+    "explanation": "Giải thích",
+    "member": "Thành viên",
+    "score": "Điểm",
+    "stage": "Mức độ",
+    "completedItems": "Hạng mục hoàn thành",
+    "completedPoints": "Điểm hoàn thành",
+    "reopenPenalty": "Phạt mở lại",
+    "overdueOpen": "Đang mở quá hạn"
+  },
+  "settings": {
+    "title": "Cài đặt điểm hiệu suất",
+    "description": "Cấu hình trọng số chấm điểm (0–100), ngưỡng quá tải WIP và múi giờ báo cáo.",
+    "timezoneLabel": "Múi giờ (IANA)",
+    "wipCapLabel": "Giới hạn WIP mặc định mỗi thành viên",
+    "weights": {
+      "onTime": "Trọng số đúng hạn",
+      "quality": "Trọng số chất lượng",
+      "output": "Trọng số sản lượng",
+      "overdueControl": "Trọng số kiểm soát quá hạn"
+    },
+    "saveButton": "Lưu cài đặt điểm",
+    "savedNotice": "Đã lưu cài đặt điểm hiệu suất.",
+    "saveError": "Không thể lưu cài đặt."
+  },
+  "memberReport": {
+    "accessDenied": "Báo cáo bàn giao thành viên yêu cầu quyền Scrum Master, Product Owner hoặc Quản trị viên.",
+    "filterMemberAria": "Lọc hoạt động theo thành viên",
+    "allMembers": "Tất cả thành viên dự án",
+    "summaryHeading": "Tổng hợp bàn giao theo thành viên",
+    "columns": {
+      "member": "Thành viên",
+      "score": "Điểm",
+      "stage": "Mức độ",
+      "completed": "Hoàn thành",
+      "reopenPenalty": "Phạt mở lại",
+      "overdueOpen": "Đang mở quá hạn"
+    },
+    "completedValue": "{{items}} ({{points}} điểm)",
+    "activityHeading": "Hoạt động trạng thái gần đây",
+    "activityEmpty": "Chưa có hoạt động trạng thái gần đây.",
+    "noScore": "Chưa có điểm",
+    "summaryEmpty": "Chưa có dữ liệu hiệu suất trong kỳ này.",
+    "selectHint": "Bấm vào một thành viên để chỉ xem hoạt động của người đó.",
+    "periodAria": "Chọn kỳ báo cáo"
+  },
+  "workload": {
+    "health": {
+      "label": "Sức khỏe dự án",
+      "hint": "{{open}} đang mở · {{overdue}} quá hạn · {{blocked}} bị chặn",
+      "good": "Tốt",
+      "watch": "Cần để ý",
+      "risk": "Rủi ro"
+    },
+    "cycleTime": {
+      "label": "Thời gian chu kỳ TB (30 ngày)",
+      "leadTimeHint": "Thời gian dẫn: {{days}} ngày",
+      "noDataHint": "Chưa có hạng mục hoàn thành có dữ liệu chu kỳ"
+    },
+    "flowEfficiency": {
+      "label": "Hiệu quả luồng",
+      "hint": "{{count}} hoàn thành trong 30 ngày"
+    },
+    "throughput": {
+      "label": "Thông lượng / tuần",
+      "hint": "Số hạng mục hoàn thành mỗi tuần (TB 30 ngày)"
+    },
+    "team": {
+      "heading": "Khối lượng công việc nhóm",
+      "empty": "Chưa có thành viên dự án nào.",
+      "inProgress": "Đang làm",
+      "open": "Đang mở",
+      "openValue": "{{count}} ({{points}} điểm)",
+      "overdue": "Quá hạn",
+      "wip": "Đang làm so với giới hạn",
+      "blocked": "Bị chặn",
+      "estimated": "{{hours}} giờ ước tính"
+    },
+    "charts": {
+      "weeklyTrend": "Xu hướng hoàn thành theo tuần (điểm)",
+      "sprintVelocity": "Tốc độ Sprint (điểm hoàn thành)",
+      "empty": "Chưa có dữ liệu. Hoàn thành vài công việc rồi quay lại nhé."
+    }
+  },
+  "myScore": {
+    "parts": {
+      "onTime": {
+        "label": "Đúng hạn",
+        "about": "Phần điểm công việc xong trước hoặc đúng hạn.",
+        "detail": "{{a}} trên {{b}} điểm có hạn đã xong đúng hạn."
+      },
+      "quality": {
+        "label": "Chất lượng",
+        "about": "Ít việc bị mở lại thì điểm càng cao.",
+        "detail": "Phạt mở lại {{a}} trên {{b}} điểm đã hoàn thành."
+      },
+      "output": {
+        "label": "Đều đặn",
+        "about": "So sản lượng kỳ này với 4 kỳ trước.",
+        "detail": "{{a}} điểm kỳ này, trung bình 4 kỳ trước là {{b}}."
+      },
+      "overdueControl": {
+        "label": "Kiểm soát quá hạn",
+        "about": "Càng ít việc đang mở bị trễ càng tốt.",
+        "detail": "{{a}} điểm quá hạn trên {{b}} điểm đang mở có hạn."
+      }
+    },
+    "how": "Điểm được tính thế nào",
+    "noData": "Chưa có dữ liệu",
+    "emptyTitle": "Chưa đủ dữ liệu để chấm điểm",
+    "emptyHint": "Hoàn thành công việc hoặc lỗi có hạn trong kỳ này, điểm sẽ tự xuất hiện.",
+    "openTasks": "Xem việc của tôi"
+  },
+  "memberScore": {
+    "title": "Hiệu suất",
+    "completed": "Việc đã xong"
+  }
+}

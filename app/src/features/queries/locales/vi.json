@@ -1,0 +1,168 @@
+{
+  "actions": {
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa"
+  },
+  "widgets": {
+    "title": "Truy vấn đã ghim",
+    "removeAria": "Gỡ tiện ích {{title}}",
+    "loading": "Đang tải…",
+    "matchingItems": "{{count}} mục phù hợp."
+  },
+  "builder": {
+    "presetsLabel": "Mẫu có sẵn:",
+    "savedLabel": "Đã lưu:",
+    "pinToDashboard": "Ghim lên Tổng quan",
+    "deleteSavedQuery": "Xóa truy vấn đã lưu",
+    "matchModeAria": "Chế độ khớp",
+    "matchAll": "Khớp TẤT CẢ",
+    "matchAny": "Khớp BẤT KỲ",
+    "groupByAria": "Nhóm theo",
+    "groupByOption": "Nhóm theo: {{field}}",
+    "noGrouping": "Không nhóm",
+    "chartTypeAria": "Loại biểu đồ",
+    "addCondition": "Thêm điều kiện",
+    "saveQuery": "Lưu truy vấn",
+    "runQuery": "Chạy truy vấn",
+    "conditionFieldAria": "Trường điều kiện {{index}}",
+    "conditionOperatorAria": "Toán tử điều kiện {{index}}",
+    "conditionValuesAria": "Giá trị điều kiện {{index}}",
+    "conditionValuesPlaceholder": "Các giá trị cách nhau bởi dấu phẩy (VD: @today, @me, Critical)",
+    "removeConditionAria": "Xóa điều kiện",
+    "conditionsHeading": "Điều kiện",
+    "noConditions": "Chưa có điều kiện nào: truy vấn sẽ lấy mọi hạng mục.",
+    "savedEmpty": "Chưa có truy vấn nào được lưu."
+  },
+  "results": {
+    "heading": "Kết quả ({{count}})",
+    "axisBadge": "Biểu đồ {{axis}}",
+    "exportCsv": "Xuất CSV",
+    "exportExcel": "Xuất Excel",
+    "pointsHoursValue": "{{points}} / {{hours}} giờ",
+    "idle": "Chọn một mẫu hoặc bấm Chạy để xem kết quả.",
+    "empty": "Không có hạng mục nào khớp điều kiện."
+  },
+  "table": {
+    "key": "Mã",
+    "title": "Tiêu đề",
+    "type": "Loại",
+    "status": "Trạng thái",
+    "priority": "Độ ưu tiên",
+    "assignee": "Người phụ trách",
+    "storyPoints": "Điểm ước lượng",
+    "spentHours": "Giờ thực hiện",
+    "dueDate": "Hạn chót",
+    "ptsHrs": "Điểm / Giờ"
+  },
+  "saveDialog": {
+    "title": "Lưu truy vấn",
+    "nameLabel": "Tên truy vấn",
+    "namePlaceholder": "Lỗi đang mở ưu tiên cao",
+    "visibilityLabel": "Phạm vi hiển thị",
+    "scopePersonal": "Cá nhân (chỉ mình tôi)",
+    "scopeProject": "Dự án (chia sẻ với nhóm)"
+  },
+  "reportsPage": {
+    "title": "Báo cáo",
+    "description": "Các số liệu bàn giao và bảng biểu đã lưu trên nhiều dự án."
+  },
+  "reports": {
+    "newReport": "Báo cáo mới",
+    "loading": "Đang tải báo cáo…",
+    "empty": "Chưa có báo cáo nào. Hãy lưu truy vấn trước, sau đó ghép các khung biểu đồ thành báo cáo.",
+    "createDialogTitle": "Báo cáo mới",
+    "nameLabel": "Tên báo cáo",
+    "namePlaceholder": "Tổng hợp tiến độ tuần",
+    "initialPanelLabel": "Khung truy vấn đã lưu ban đầu (tùy chọn)",
+    "noneOption": "Không chọn",
+    "panelTitleLabel": "Tiêu đề khung",
+    "panelTitlePlaceholder": "Theo độ ưu tiên",
+    "defaultPanelTitle": "Khung 1",
+    "visualizationLabel": "Dạng hiển thị",
+    "createSubmit": "Tạo báo cáo",
+    "rowCount": "{{count}} dòng",
+    "runningQuery": "Đang chạy truy vấn…",
+    "matchingWorkItems": "{{count}} hạng mục công việc phù hợp.",
+    "emptyTitle": "Dựng báo cáo đầu tiên",
+    "step1": "Lưu một truy vấn",
+    "step1Hint": "Lọc công việc theo ý bạn rồi lưu lại.",
+    "step2": "Tạo báo cáo",
+    "step2Hint": "Đặt tên và chọn truy vấn đã lưu.",
+    "step3": "Xem biểu đồ",
+    "step3Hint": "Cột, tròn hoặc đường, tự cập nhật theo dữ liệu.",
+    "goToQueries": "Đến trang Truy vấn",
+    "noSavedQueries": "Bạn chưa có truy vấn đã lưu, nên báo cáo sẽ chưa có biểu đồ.",
+    "total": "hạng mục"
+  },
+  "notices": {
+    "savedCreated": "Đã lưu truy vấn.",
+    "pinnedToDashboard": "Đã ghim lên Tổng quan của bạn."
+  },
+  "errors": {
+    "queryFailed": "Truy vấn thất bại.",
+    "saveFailed": "Không thể lưu truy vấn.",
+    "pinFailed": "Không thể ghim truy vấn.",
+    "createReportFailed": "Không thể tạo báo cáo."
+  },
+  "scopes": {
+    "Personal": "Cá nhân",
+    "Project": "Dự án"
+  },
+  "axes": {
+    "workItem": "Hạng mục công việc",
+    "timeLog": "Ghi nhận thời gian"
+  },
+  "units": {
+    "hoursShort": "g"
+  },
+  "fields": {
+    "type": "Loại",
+    "priority": "Độ ưu tiên",
+    "status": "Trạng thái",
+    "assignee": "Người phụ trách",
+    "reporter": "Người tạo",
+    "sprint": "Sprint",
+    "title": "Tiêu đề",
+    "dueDate": "Hạn chót",
+    "createdAt": "Ngày tạo",
+    "storyPoints": "Điểm ước lượng",
+    "estimateHours": "Giờ ước tính",
+    "spentHours": "Giờ thực hiện",
+    "loggedAt": "Ngày ghi nhận",
+    "loggedBy": "Người ghi nhận",
+    "loggedWeek": "Tuần ghi nhận",
+    "loggedMonth": "Tháng ghi nhận"
+  },
+  "operators": {
+    "eq": "Bằng",
+    "neq": "Khác",
+    "in": "Trong danh sách",
+    "lt": "Nhỏ hơn",
+    "lte": "Nhỏ hơn hoặc bằng",
+    "gt": "Lớn hơn",
+    "gte": "Lớn hơn hoặc bằng",
+    "contains": "Chứa",
+    "isempty": "Rỗng",
+    "isnotempty": "Không rỗng"
+  },
+  "chartTypes": {
+    "table": "Bảng",
+    "bar": "Biểu đồ cột",
+    "line": "Biểu đồ đường",
+    "pie": "Biểu đồ tròn"
+  },
+  "workItemTypes": {
+    "Epic": "Epic",
+    "Story": "Story",
+    "Task": "Công việc",
+    "Bug": "Lỗi",
+    "Subtask": "Công việc con"
+  },
+  "priorities": {
+    "Critical": "Nghiêm trọng",
+    "High": "Cao",
+    "Medium": "Trung bình",
+    "Low": "Thấp"
+  }
+}

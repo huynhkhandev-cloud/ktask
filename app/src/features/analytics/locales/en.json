@@ -1,0 +1,175 @@
+{
+  "actions": {
+    "exportExcel": "Export Excel"
+  },
+  "periods": {
+    "week": "Week",
+    "month": "Month",
+    "quarter": "Quarter"
+  },
+  "stages": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High"
+  },
+  "loadLevels": {
+    "idle": "Idle",
+    "balanced": "Balanced",
+    "atCapacity": "At capacity",
+    "overloaded": "Overloaded"
+  },
+  "units": {
+    "daysShort": "{{value}}d",
+    "pointsSuffix": " pt"
+  },
+  "scoreCard": {
+    "noScore": "No score",
+    "weight": "Weight {{weight}}%"
+  },
+  "myPerformance": {
+    "title": "My Performance",
+    "description": "Your delivery score across Tasks and Bugs.",
+    "loading": "Calculating performance…",
+    "loadError": "Could not load your performance score."
+  },
+  "ownerPerformances": {
+    "title": "Performances",
+    "description": "Workspace-wide member delivery scores across accessible projects.",
+    "loading": "Computing member scores…",
+    "views": "Period",
+    "average": "Team average",
+    "scored": "{{scored}} of {{total}} people scored",
+    "emptyTitle": "Nobody has a score this period",
+    "emptyHint": "Scores appear once members finish work items or bugs with due dates.",
+    "podium": "Leading",
+    "ranking": "Ranking",
+    "all": "All",
+    "unscored": "Not scored",
+    "noMatch": "Nobody is at this level.",
+    "done": "Done",
+    "points": "Points",
+    "reopen": "Reopen penalty",
+    "overdue": "Overdue",
+    "open": "Open"
+  },
+  "export": {
+    "component": "Component",
+    "value": "Value",
+    "weight": "Weight",
+    "explanation": "Explanation",
+    "member": "Member",
+    "score": "Score",
+    "stage": "Stage",
+    "completedItems": "Completed Items",
+    "completedPoints": "Completed Points",
+    "reopenPenalty": "Reopen Penalty",
+    "overdueOpen": "Overdue Open"
+  },
+  "settings": {
+    "title": "Performance score settings",
+    "description": "Configure scoring weights (0–100), WIP overload cap, and reporting timezone.",
+    "timezoneLabel": "Timezone (IANA)",
+    "wipCapLabel": "Default WIP cap per member",
+    "weights": {
+      "onTime": "On-time weight",
+      "quality": "Quality weight",
+      "output": "Output weight",
+      "overdueControl": "Overdue weight"
+    },
+    "saveButton": "Save score settings",
+    "savedNotice": "Performance score settings saved.",
+    "saveError": "Unable to save settings."
+  },
+  "memberReport": {
+    "accessDenied": "Member delivery reports require Scrum Master, Product Owner, or Admin access.",
+    "filterMemberAria": "Filter activity by member",
+    "allMembers": "All project members",
+    "summaryHeading": "Member delivery summary",
+    "columns": {
+      "member": "Member",
+      "score": "Score",
+      "stage": "Stage",
+      "completed": "Completed",
+      "reopenPenalty": "Reopen penalty",
+      "overdueOpen": "Overdue open"
+    },
+    "completedValue": "{{items}} ({{points}} pt)",
+    "activityHeading": "Recent status activity",
+    "activityEmpty": "No recent status activity.",
+    "noScore": "No score yet",
+    "summaryEmpty": "No performance data for this period.",
+    "selectHint": "Click a member to see only their activity.",
+    "periodAria": "Choose the report period"
+  },
+  "workload": {
+    "health": {
+      "label": "Project health",
+      "hint": "{{open}} open · {{overdue}} overdue · {{blocked}} blocked",
+      "good": "Healthy",
+      "watch": "Watch",
+      "risk": "At risk"
+    },
+    "cycleTime": {
+      "label": "Avg cycle time (30d)",
+      "leadTimeHint": "Lead time: {{days}}d",
+      "noDataHint": "No completed items with cycle data"
+    },
+    "flowEfficiency": {
+      "label": "Flow efficiency",
+      "hint": "{{count}} completed in 30d"
+    },
+    "throughput": {
+      "label": "Throughput / week",
+      "hint": "Items completed per week (30d avg)"
+    },
+    "team": {
+      "heading": "Team workload",
+      "empty": "No project members yet.",
+      "inProgress": "In Progress",
+      "open": "Open",
+      "openValue": "{{count}} ({{points}} pt)",
+      "overdue": "Overdue",
+      "wip": "In progress vs limit",
+      "blocked": "Blocked",
+      "estimated": "{{hours}} h estimated"
+    },
+    "charts": {
+      "weeklyTrend": "Weekly completion trend (points)",
+      "sprintVelocity": "Sprint velocity (completed points)",
+      "empty": "No data yet. Finish a few items and come back."
+    }
+  },
+  "myScore": {
+    "parts": {
+      "onTime": {
+        "label": "On-time delivery",
+        "about": "Share of points finished on or before the due date.",
+        "detail": "{{a}} of {{b}} due-dated points finished on time."
+      },
+      "quality": {
+        "label": "Quality",
+        "about": "Fewer reopened items means a higher score.",
+        "detail": "Reopen penalty {{a}} over {{b}} completed points."
+      },
+      "output": {
+        "label": "Output consistency",
+        "about": "This period's output against the previous four.",
+        "detail": "{{a}} points this period, {{b}} on average over the last 4."
+      },
+      "overdueControl": {
+        "label": "Overdue control",
+        "about": "The less open work is late, the better.",
+        "detail": "{{a}} overdue of {{b}} open due-dated points."
+      }
+    },
+    "how": "How the score is built",
+    "noData": "No data yet",
+    "emptyTitle": "Not enough data for a score",
+    "emptyHint": "Finish Tasks or Bugs with due dates in this period and a score will appear.",
+    "openTasks": "Open My Tasks"
+  },
+  "memberScore": {
+    "title": "Performance",
+    "completed": "Completed"
+  }
+}

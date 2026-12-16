@@ -1,0 +1,142 @@
+{
+  "page": {
+    "title": "Mục tiêu & KPI",
+    "description": "Mục tiêu, kết quả then chốt, KPI và các chỉ số tùy chỉnh trên toàn không gian làm việc."
+  },
+  "tabs": {
+    "kpis": "KPI ({{count}})",
+    "okrs": "Mục tiêu & OKR ({{count}})",
+    "builder": "Trình tạo chỉ số ({{count}})"
+  },
+  "actions": {
+    "newKpi": "KPI mới",
+    "newObjective": "Mục tiêu mới",
+    "cancel": "Hủy"
+  },
+  "kpis": {
+    "empty": "Chưa có KPI nào được định nghĩa cho phạm vi này.",
+    "target": "Mục tiêu {{operator}} {{value}}",
+    "sampleSize": "n = {{count}}",
+    "deleteAria": "Xóa KPI {{name}}",
+    "createFirst": "Đặt KPI đầu tiên",
+    "emptyHint": "Chọn một chỉ số, đặt mục tiêu và ngưỡng cảnh báo."
+  },
+  "okrs": {
+    "empty": "Chưa có mục tiêu nào cho phạm vi này.",
+    "progressBadge": "Tiến độ {{percent}}%",
+    "addKeyResultButton": "Kết quả then chốt",
+    "deleteObjectiveAria": "Xóa mục tiêu {{title}}",
+    "noKeyResults": "Chưa có kết quả then chốt nào.",
+    "keyResultSummary": "{{metric}} · Hiện tại: {{current}} · Mục tiêu: {{target}}",
+    "removeKeyResultAria": "Xóa kết quả then chốt",
+    "createFirst": "Đặt mục tiêu đầu tiên",
+    "emptyHint": "Đặt mục tiêu theo kỳ rồi gắn các kết quả then chốt đo được."
+  },
+  "builder": {
+    "heading": "Trình tạo chỉ số động",
+    "dataSourceLabel": "Nguồn dữ liệu",
+    "aggregationLabel": "Phép tổng hợp",
+    "unitLabel": "Đơn vị",
+    "groupByLabel": "Nhóm theo (tùy chọn)",
+    "noneOption": "Không chọn",
+    "numericFieldLabel": "Trường số",
+    "selectFieldOption": "Chọn trường…",
+    "numeratorFieldLabel": "Trường tử số",
+    "numeratorEqualsLabel": "Giá trị tử số bằng",
+    "filterFieldLabel": "Trường lọc (tùy chọn)",
+    "noFilterOption": "Không lọc",
+    "filterEqualsLabel": "Giá trị lọc bằng",
+    "filterEqualsPlaceholder": "VD: true hoặc Bug",
+    "saveAsLabel": "Lưu làm chỉ số tùy chỉnh",
+    "saveAsPlaceholder": "Mật độ lỗi tùy chỉnh",
+    "saveMetricButton": "Lưu chỉ số",
+    "previewButton": "Xem trước giá trị",
+    "previewLabel": "Xem trước:",
+    "sampleSize": "cỡ mẫu: {{count}}",
+    "sourceHeading": "1. Chọn dữ liệu",
+    "filterHeading": "2. Lọc (không bắt buộc)"
+  },
+  "catalog": {
+    "heading": "Danh mục chỉ số hiện có ({{count}})",
+    "builtInBadge": "Mặc định"
+  },
+  "kpiDialog": {
+    "title": "Tạo KPI",
+    "nameLabel": "Tên KPI",
+    "namePlaceholder": "Tỷ lệ đạt kiểm thử phát hành",
+    "metricLabel": "Chỉ số",
+    "directionLabel": "Chiều mục tiêu",
+    "targetLabel": "Mục tiêu",
+    "warningLabel": "Ngưỡng cảnh báo",
+    "submit": "Tạo KPI"
+  },
+  "objectiveDialog": {
+    "title": "Mục tiêu mới",
+    "titleLabel": "Tiêu đề mục tiêu",
+    "titlePlaceholder": "Nâng cao khả năng dự báo bàn giao trong Quý 2",
+    "startDateLabel": "Ngày bắt đầu",
+    "endDateLabel": "Ngày kết thúc",
+    "submit": "Tạo mục tiêu"
+  },
+  "keyResultDialog": {
+    "title": "Thêm kết quả then chốt",
+    "titleLabel": "Tiêu đề kết quả then chốt",
+    "titlePlaceholder": "Đạt 95% hoàn thành đúng hạn",
+    "metricLabel": "Chỉ số đo lường",
+    "startValueLabel": "Giá trị bắt đầu",
+    "targetValueLabel": "Giá trị mục tiêu",
+    "submit": "Thêm kết quả then chốt"
+  },
+  "notices": {
+    "kpiCreated": "Đã tạo KPI.",
+    "objectiveCreated": "Đã tạo mục tiêu.",
+    "keyResultAdded": "Đã thêm kết quả then chốt.",
+    "definitionSaved": "Đã lưu định nghĩa chỉ số tùy chỉnh."
+  },
+  "errors": {
+    "createKpiFailed": "Không thể tạo KPI.",
+    "createObjectiveFailed": "Không thể tạo mục tiêu.",
+    "addKeyResultFailed": "Không thể thêm kết quả then chốt.",
+    "previewFailed": "Không thể xem trước chỉ số.",
+    "saveMetricFailed": "Không thể lưu chỉ số."
+  },
+  "units": {
+    "daysValue": "{{value}} ngày",
+    "hoursValue": "{{value}} giờ",
+    "minutesValue": "{{value}} phút",
+    "pointsValue": "{{value}} điểm"
+  },
+  "enums": {
+    "kpiStatuses": {
+      "NoData": "Chưa có dữ liệu",
+      "OnTrack": "Đúng tiến độ",
+      "AtRisk": "Có rủi ro",
+      "OffTrack": "Chậm tiến độ"
+    },
+    "sources": {
+      "WorkItems": "Hạng mục công việc",
+      "TestResults": "Kết quả kiểm thử"
+    },
+    "aggregations": {
+      "Count": "Đếm",
+      "Sum": "Tổng",
+      "Avg": "Trung bình",
+      "Min": "Nhỏ nhất",
+      "Max": "Lớn nhất",
+      "Percentile": "Phân vị",
+      "Ratio": "Tỷ lệ"
+    },
+    "units": {
+      "Count": "Số lượng",
+      "Percentage": "Phần trăm (%)",
+      "Days": "Ngày",
+      "Hours": "Giờ",
+      "Minutes": "Phút",
+      "Points": "Điểm"
+    },
+    "directions": {
+      "Increase": "Tăng",
+      "Decrease": "Giảm"
+    }
+  }
+}
