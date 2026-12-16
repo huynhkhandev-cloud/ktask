@@ -1,0 +1,39 @@
+# Ktask stack. It publishes no port on the host; the VM's existing cloudflared reaches
+# ktask-web through its own network. Service names carry the "ktask-" prefix on purpose:
+# that shared network already has services called "web" and "api".
+name: ktask-prod
+
+x-defaults: &defaults
+  restart: unless-stopped
+  logging:
+    driver: json-file
+    options: { max-size: 10m, max-file: "3" }
+
+services:
+  ktask-api:
+    <<: *defaults
+    image: ktask-api:latest
+    build: { context: .., dockerfile: deploy/Dockerfile, target: api }
+    env_file: ../api/.env
+    environment:
+      NODE_OPTIONS: --max-old-space-size=256
+    volumes: [uploads:/data/uploads]
+    mem_limit: 400m
+
+  ktask-web:
+    <<: *defaults
+    image: ktask-web:latest
+    build: { context: .., dockerfile: deploy/Dockerfile, target: web }
+    depends_on: [ktask-api]
+    networks: [default, tunnel]
+    mem_limit: 64m
+
+networks:
+  default: {}
+  # Owned by the other project; this stack only joins it.
+  tunnel:
+    external: true
+    name: ${TUNNEL_NETWORK:-kynguyenrong_edge}
+
+volumes:
+  uploads:

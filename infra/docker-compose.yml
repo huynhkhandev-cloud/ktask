@@ -1,0 +1,36 @@
+name: ktask
+services:
+  mongo:
+    image: mongo:8.0
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+    ports: ["127.0.0.1:27019:27017"]
+    volumes: [mongo_data:/data/db]
+    healthcheck:
+      test: >
+        mongosh --quiet --eval "try { rs.status().ok } catch (e) { rs.initiate({_id:'rs0',members:[{_id:0,host:'localhost:27017'}]}).ok }"
+      interval: 5s
+      timeout: 10s
+      retries: 20
+
+  # Needed from later phases: docker compose --profile full up -d
+  redis:
+    image: redis:7-alpine
+    profiles: [full]
+    ports: ["127.0.0.1:6380:6379"]
+  minio:
+    image: minio/minio
+    profiles: [full]
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-ktask}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-change-me-locally}
+    ports: ["127.0.0.1:9000:9000", "127.0.0.1:9001:9001"]
+    volumes: [minio_data:/data]
+  mail:
+    image: axllent/mailpit
+    profiles: [full]
+    ports: ["127.0.0.1:1025:1025", "127.0.0.1:8025:8025"]
+
+volumes:
+  mongo_data:
+  minio_data:
