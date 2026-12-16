@@ -1,0 +1,56 @@
+{
+  "bell": {
+    "openAria": "Notifications",
+    "closeAria": "Close notifications",
+    "title": "Notifications",
+    "titleWithCount": "Notifications ({{count}})",
+    "markAllRead": "Mark all read",
+    "empty": "You are all caught up."
+  },
+  "preferences": {
+    "title": "Email notifications",
+    "description": "Choose which workspace events also send you an email. In-app notifications stay active.",
+    "loading": "Loading preferences…",
+    "saved": "Email notification preferences updated.",
+    "saveError": "Unable to save preference."
+  },
+  "flows": {
+    "WorkItemAssigned": "Work item assigned",
+    "WorkItemStatusChanged": "Work item status changed",
+    "Mention": "Mentioned in a comment",
+    "ProjectMemberAdded": "Added to a project",
+    "ProjectMemberRoleChanged": "Project role updated",
+    "WorkItemOverdue": "Daily overdue digest",
+    "StakeholderInvited": "Workspace invitation",
+    "AutomationTriggered": "Automation notification",
+    "Escalation": "Manager escalation",
+    "PerformanceAlert": "KPI & overload alert"
+  },
+  "admin": {
+    "title": "Workspace email branding & templates",
+    "description": "Customize sender appearance and HTML templates per notification flow.",
+    "mailEnabled": "Mail enabled",
+    "mailDisabled": "Mail disabled",
+    "brandingHeading": "Branding",
+    "brandNameLabel": "Brand name",
+    "accentColorLabel": "Accent color",
+    "accentColorPickerAria": "Pick accent color",
+    "footerTextLabel": "Footer text",
+    "saveBranding": "Save branding",
+    "brandingSaved": "Email branding saved.",
+    "brandingSaveError": "Unable to save branding.",
+    "flowLabel": "Notification flow",
+    "customFlowOption": "{{label}} (Custom)",
+    "sendEmailsToggle": "Send emails for this flow",
+    "availablePlaceholders": "Available placeholders:",
+    "subjectLabel": "Subject template",
+    "bodyLabel": "HTML body template",
+    "preview": "Preview",
+    "resetDefault": "Reset default",
+    "saveTemplate": "Save template",
+    "templateSaved": "Template for {{flow}} saved.",
+    "templateSaveError": "Unable to save template.",
+    "templateReset": "Reset {{flow}} to default.",
+    "previewIframeTitle": "Email preview"
+  }
+}

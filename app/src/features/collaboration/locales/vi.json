@@ -1,0 +1,69 @@
+{
+  "tabs": {
+    "comments": "Bình luận ({{count}})",
+    "attachments": "Tệp đính kèm ({{count}})",
+    "activity": "Hoạt động",
+    "audit": "Nhật ký kiểm tra"
+  },
+  "actions": {
+    "cancel": "Hủy",
+    "save": "Lưu"
+  },
+  "comments": {
+    "empty": "Chưa có bình luận nào.",
+    "edited": "Đã chỉnh sửa",
+    "editAria": "Chỉnh sửa bình luận",
+    "deleteAria": "Xóa bình luận",
+    "placeholder": "Viết bình luận hoặc dùng @ Nhắc đến để thông báo cho đồng đội…",
+    "post": "Gửi bình luận",
+    "posting": "Đang gửi…",
+    "postError": "Không thể gửi bình luận.",
+    "updateError": "Không thể cập nhật bình luận.",
+    "toolbar": {
+      "bold": "B",
+      "boldAria": "In đậm",
+      "code": "mã",
+      "codeAria": "Mã nội tuyến",
+      "list": "Danh sách",
+      "mention": "Nhắc đến"
+    }
+  },
+  "attachments": {
+    "uploadPrompt": "Nhấn để tải tệp đính kèm (hỗ trợ xem trước ảnh, video, PDF)",
+    "uploading": "Đang tải tệp lên…",
+    "uploadError": "Tải tệp lên thất bại.",
+    "empty": "Chưa có tệp đính kèm nào.",
+    "preview": "Xem trước",
+    "download": "Tải xuống",
+    "deleteAria": "Xóa {{fileName}}"
+  },
+  "activity": {
+    "empty": "Chưa có hoạt động nào được ghi nhận."
+  },
+  "audit": {
+    "permissionRequired": "Lịch sử kiểm tra yêu cầu quyền Quản trị dự án hoặc Quản trị không gian làm việc.",
+    "projectTitle": "Nhật ký kiểm tra dự án",
+    "projectDescription": "Nhật ký chỉ ghi thêm các sự kiện vòng đời dự án và hạng mục công việc.",
+    "projectDescriptionWithRetention": "Nhật ký chỉ ghi thêm các sự kiện vòng đời dự án và hạng mục công việc. Hiển thị {{days}} ngày gần nhất theo gói dịch vụ.",
+    "entriesCount": "{{count}} mục",
+    "loading": "Đang tải nhật ký kiểm tra…",
+    "empty": "Chưa có mục nhật ký nào.",
+    "itemEmpty": "Không có mục nhật ký nào.",
+    "entities": {
+      "WorkItem": "Hạng mục",
+      "Project": "Dự án"
+    },
+    "actions": {
+      "Created": "Tạo mới",
+      "Updated": "Cập nhật",
+      "StatusChanged": "Đổi trạng thái",
+      "AssigneeChanged": "Đổi người thực hiện",
+      "Archived": "Lưu trữ",
+      "Restored": "Khôi phục",
+      "Deleted": "Xóa",
+      "MemberAdded": "Thêm thành viên",
+      "MemberRemoved": "Xóa thành viên",
+      "MemberRoleChanged": "Đổi vai trò"
+    }
+  }
+}

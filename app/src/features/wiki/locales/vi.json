@@ -1,0 +1,70 @@
+{
+  "actions": {
+    "edit": "Chỉnh sửa",
+    "preview": "Xem trước",
+    "move": "Di chuyển",
+    "delete": "Xóa",
+    "save": "Lưu",
+    "saving": "Đang lưu…",
+    "cancel": "Hủy"
+  },
+  "tree": {
+    "heading": "Trang",
+    "newPage": "Tạo mới",
+    "empty": "Chưa có trang wiki nào.",
+    "addChildPage": "Thêm trang con",
+    "expandAria": "Mở rộng {{title}}",
+    "collapseAria": "Thu gọn {{title}}"
+  },
+  "reader": {
+    "emptySelection": "Chọn hoặc tạo một trang wiki để bắt đầu.",
+    "emptyPage": "Trang này đang trống.",
+    "writeFirst": "Viết trang đầu tiên",
+    "hint": "Ghi lại quy ước, quyết định và hướng dẫn để cả nhóm cùng đọc."
+  },
+  "editor": {
+    "titleAria": "Tiêu đề trang wiki",
+    "contentAria": "Nội dung Markdown của wiki",
+    "toolbar": {
+      "h2": "H2",
+      "bold": "In đậm",
+      "code": "Mã",
+      "list": "Danh sách"
+    },
+    "snippets": {
+      "h2": "\n## Tiêu đề\n",
+      "bold": "**chữ đậm**",
+      "code": "\n```\nmã\n```\n",
+      "list": "\n- mục\n"
+    }
+  },
+  "moveDialog": {
+    "title": "Di chuyển trang",
+    "parentLabel": "Trang cha mới",
+    "rootOption": "Cấp cao nhất (gốc)",
+    "submit": "Di chuyển trang"
+  },
+  "defaults": {
+    "untitledPage": "Trang chưa đặt tên",
+    "untitledSubpage": "Trang con chưa đặt tên",
+    "initialContent": "# Tổng quan\n\nBắt đầu viết tài liệu tại đây."
+  },
+  "confirm": {
+    "discardEdits": "Bỏ các thay đổi chưa lưu trên trang này?"
+  },
+  "notices": {
+    "created": "Đã tạo trang.",
+    "saved": "Đã lưu trang wiki.",
+    "moved": "Đã di chuyển trang.",
+    "deleted": "Đã xóa trang và các trang con."
+  },
+  "toasts": {
+    "saved": "Đã lưu trang wiki"
+  },
+  "errors": {
+    "createFailed": "Không thể tạo trang.",
+    "saveFailed": "Không thể lưu trang.",
+    "moveFailed": "Không thể di chuyển trang đến vị trí đó.",
+    "deleteFailed": "Không thể xóa trang."
+  }
+}

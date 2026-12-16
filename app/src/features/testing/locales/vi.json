@@ -1,0 +1,144 @@
+{
+  "tabs": {
+    "cases": "Kịch bản kiểm thử ({{count}})",
+    "runs": "Đợt kiểm thử ({{count}})",
+    "history": "Kết quả ({{count}})"
+  },
+  "actions": {
+    "newRun": "Đợt chạy mới",
+    "recordResult": "Ghi nhận kết quả",
+    "newCase": "Tạo kịch bản kiểm thử",
+    "run": "Chạy",
+    "cancel": "Hủy"
+  },
+  "cases": {
+    "empty": "Chưa có kịch bản kiểm thử nào trong dự án này.",
+    "meta": "{{steps}} bước · {{executions}} lần chạy",
+    "metaWithDuration": "{{steps}} bước · {{executions}} lần chạy · {{minutes}} phút",
+    "deleteAria": "Xóa {{key}}",
+    "createFirst": "Viết test case đầu tiên",
+    "noMatch": "Không có test case nào khớp bộ lọc.",
+    "emptyHint": "Ghi lại các bước và kết quả mong đợi, rồi ghi nhận mỗi lần chạy."
+  },
+  "runs": {
+    "empty": "Chưa có đợt kiểm thử nào.",
+    "passRate": "Tỷ lệ đạt: {{rate}}",
+    "deleteAria": "Xóa {{key}}",
+    "totals": {
+      "passed": "Đạt: {{count}}",
+      "failed": "Thất bại: {{count}}",
+      "blocked": "Bị chặn: {{count}}",
+      "skipped": "Bỏ qua: {{count}}",
+      "notRun": "Chưa chạy: {{count}}"
+    },
+    "createFirst": "Mở đợt chạy đầu tiên"
+  },
+  "history": {
+    "empty": "Chưa có kết quả thực thi nào được ghi nhận.",
+    "linkedBug": "Lỗi liên kết"
+  },
+  "caseDialog": {
+    "title": "Tạo kịch bản kiểm thử",
+    "titleLabel": "Tiêu đề",
+    "titlePlaceholder": "Kiểm tra người dùng đăng nhập được bằng mật khẩu hợp lệ",
+    "priorityLabel": "Độ ưu tiên",
+    "typeLabel": "Loại",
+    "automationLabel": "Tự động hóa",
+    "estimatedMinutesLabel": "Ước tính (phút)",
+    "workItemLabel": "Bao phủ hạng mục công việc (tùy chọn)",
+    "noneOption": "Không chọn",
+    "preconditionsLabel": "Điều kiện tiên quyết",
+    "stepsHeading": "Các bước thực hiện",
+    "addStep": "Thêm bước",
+    "stepActionPlaceholder": "Hành động bước {{index}}",
+    "stepExpectedPlaceholder": "Kết quả mong đợi",
+    "submit": "Tạo kịch bản kiểm thử"
+  },
+  "runDialog": {
+    "title": "Tạo đợt kiểm thử",
+    "nameLabel": "Tên đợt kiểm thử",
+    "namePlaceholder": "Hồi quy Sprint 12",
+    "environmentLabel": "Môi trường",
+    "includesCases": "Bao gồm {{count}} kịch bản kiểm thử đang hoạt động trong dự án này.",
+    "submit": "Tạo đợt chạy"
+  },
+  "resultDialog": {
+    "title": "Ghi nhận kết quả kiểm thử",
+    "testCaseLabel": "Kịch bản kiểm thử",
+    "resultLabel": "Kết quả",
+    "environmentLabel": "Môi trường",
+    "testRunLabel": "Đợt kiểm thử (tùy chọn)",
+    "standaloneOption": "Chạy độc lập",
+    "durationLabel": "Thời lượng (giây)",
+    "notesLabel": "Ghi chú",
+    "autoLogBug": "Tự động tạo và liên kết một lỗi (Bug) cho kết quả thất bại này",
+    "submit": "Ghi nhận kết quả"
+  },
+  "workItemPanel": {
+    "title": "Kịch bản kiểm thử bao phủ ({{count}})",
+    "manageLink": "Quản lý kiểm thử →",
+    "empty": "Chưa có kịch bản kiểm thử nào liên kết với hạng mục này."
+  },
+  "autoBug": {
+    "title": "Kiểm thử thất bại: {{key}} – {{title}}",
+    "defaultDescription": "Được ghi nhận từ lần chạy kiểm thử thất bại."
+  },
+  "notices": {
+    "caseCreated": "Đã tạo kịch bản kiểm thử.",
+    "runCreated": "Đã tạo đợt kiểm thử.",
+    "resultRecorded": "Đã ghi nhận kết quả thực thi."
+  },
+  "errors": {
+    "createCaseFailed": "Không thể tạo kịch bản kiểm thử.",
+    "createRunFailed": "Không thể tạo đợt kiểm thử.",
+    "recordResultFailed": "Không thể ghi nhận kết quả."
+  },
+  "enums": {
+    "priorities": {
+      "Critical": "Nghiêm trọng",
+      "High": "Cao",
+      "Medium": "Trung bình",
+      "Low": "Thấp"
+    },
+    "types": {
+      "Functional": "Chức năng",
+      "Regression": "Hồi quy",
+      "Integration": "Tích hợp",
+      "Performance": "Hiệu năng",
+      "Security": "Bảo mật",
+      "Usability": "Khả dụng",
+      "Smoke": "Kiểm thử nhanh",
+      "Other": "Khác"
+    },
+    "automation": {
+      "Manual": "Thủ công",
+      "PlannedForAutomation": "Dự kiến tự động",
+      "Automated": "Tự động"
+    },
+    "environments": {
+      "Development": "Phát triển",
+      "QC": "QC",
+      "UAT": "UAT",
+      "Staging": "Staging",
+      "Production": "Sản xuất"
+    },
+    "resultStatuses": {
+      "Passed": "Đạt",
+      "Failed": "Thất bại",
+      "Blocked": "Bị chặn",
+      "Skipped": "Bỏ qua",
+      "NotRun": "Chưa chạy"
+    },
+    "runStatuses": {
+      "Active": "Đang chạy",
+      "Completed": "Hoàn thành",
+      "Aborted": "Đã hủy"
+    }
+  },
+  "summary": {
+    "title": "Kết quả mới nhất",
+    "filterAria": "Lọc theo kết quả",
+    "search": "Tìm theo mã hoặc tiêu đề…",
+    "searchAria": "Tìm test case"
+  }
+}

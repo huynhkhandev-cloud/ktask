@@ -1,0 +1,70 @@
+{
+  "actions": {
+    "edit": "Edit",
+    "preview": "Preview",
+    "move": "Move",
+    "delete": "Delete",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel"
+  },
+  "tree": {
+    "heading": "Pages",
+    "newPage": "New",
+    "empty": "No wiki pages yet.",
+    "addChildPage": "Add child page",
+    "expandAria": "Expand {{title}}",
+    "collapseAria": "Collapse {{title}}"
+  },
+  "reader": {
+    "emptySelection": "Select or create a wiki page to begin.",
+    "emptyPage": "This page is empty.",
+    "writeFirst": "Write the first page",
+    "hint": "Keep conventions, decisions and guides where the whole team reads them."
+  },
+  "editor": {
+    "titleAria": "Wiki page title",
+    "contentAria": "Wiki markdown content",
+    "toolbar": {
+      "h2": "H2",
+      "bold": "Bold",
+      "code": "Code",
+      "list": "List"
+    },
+    "snippets": {
+      "h2": "\n## Heading\n",
+      "bold": "**bold**",
+      "code": "\n```\ncode\n```\n",
+      "list": "\n- item\n"
+    }
+  },
+  "moveDialog": {
+    "title": "Move page",
+    "parentLabel": "New parent page",
+    "rootOption": "Top-level (root)",
+    "submit": "Move page"
+  },
+  "defaults": {
+    "untitledPage": "Untitled page",
+    "untitledSubpage": "Untitled subpage",
+    "initialContent": "# Overview\n\nStart writing documentation here."
+  },
+  "confirm": {
+    "discardEdits": "Discard unsaved edits on this page?"
+  },
+  "notices": {
+    "created": "Page created.",
+    "saved": "Wiki page saved.",
+    "moved": "Page moved.",
+    "deleted": "Page and subpages deleted."
+  },
+  "toasts": {
+    "saved": "Wiki page saved"
+  },
+  "errors": {
+    "createFailed": "Unable to create page.",
+    "saveFailed": "Unable to save page.",
+    "moveFailed": "Cannot move page there.",
+    "deleteFailed": "Unable to delete page."
+  }
+}

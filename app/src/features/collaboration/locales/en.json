@@ -1,0 +1,69 @@
+{
+  "tabs": {
+    "comments": "Comments ({{count}})",
+    "attachments": "Attachments ({{count}})",
+    "activity": "Activity",
+    "audit": "Audit"
+  },
+  "actions": {
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "comments": {
+    "empty": "No comments yet.",
+    "edited": "Edited",
+    "editAria": "Edit comment",
+    "deleteAria": "Delete comment",
+    "placeholder": "Write a comment or use @ Mention to notify teammates…",
+    "post": "Post comment",
+    "posting": "Posting…",
+    "postError": "Unable to post comment.",
+    "updateError": "Unable to update comment.",
+    "toolbar": {
+      "bold": "B",
+      "boldAria": "Bold",
+      "code": "code",
+      "codeAria": "Inline code",
+      "list": "List",
+      "mention": "Mention"
+    }
+  },
+  "attachments": {
+    "uploadPrompt": "Click to upload attachment (images, video, PDF preview inline)",
+    "uploading": "Uploading attachment…",
+    "uploadError": "Upload failed.",
+    "empty": "No attachments uploaded.",
+    "preview": "Preview",
+    "download": "Download",
+    "deleteAria": "Delete {{fileName}}"
+  },
+  "activity": {
+    "empty": "No recorded activity yet."
+  },
+  "audit": {
+    "permissionRequired": "Audit history requires Project Admin or Workspace Admin access.",
+    "projectTitle": "Project audit log",
+    "projectDescription": "Append-only log of project and work item lifecycle events.",
+    "projectDescriptionWithRetention": "Append-only log of project and work item lifecycle events. Showing last {{days}} days per plan.",
+    "entriesCount": "{{count}} entries",
+    "loading": "Loading audit log…",
+    "empty": "No audit entries yet.",
+    "itemEmpty": "No audit entries.",
+    "entities": {
+      "WorkItem": "WorkItem",
+      "Project": "Project"
+    },
+    "actions": {
+      "Created": "Created",
+      "Updated": "Updated",
+      "StatusChanged": "StatusChanged",
+      "AssigneeChanged": "AssigneeChanged",
+      "Archived": "Archived",
+      "Restored": "Restored",
+      "Deleted": "Deleted",
+      "MemberAdded": "MemberAdded",
+      "MemberRemoved": "MemberRemoved",
+      "MemberRoleChanged": "MemberRoleChanged"
+    }
+  }
+}

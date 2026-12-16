@@ -1,0 +1,144 @@
+{
+  "tabs": {
+    "cases": "Test Cases ({{count}})",
+    "runs": "Test Runs ({{count}})",
+    "history": "Results ({{count}})"
+  },
+  "actions": {
+    "newRun": "New run",
+    "recordResult": "Record result",
+    "newCase": "New test case",
+    "run": "Run",
+    "cancel": "Cancel"
+  },
+  "cases": {
+    "empty": "No test cases in this project yet.",
+    "meta": "{{steps}} step(s) · {{executions}} execution(s)",
+    "metaWithDuration": "{{steps}} step(s) · {{executions}} execution(s) · {{minutes}}m",
+    "deleteAria": "Delete {{key}}",
+    "createFirst": "Write the first test case",
+    "noMatch": "No test cases match the filter.",
+    "emptyHint": "Write down the steps and expected results, then record each execution."
+  },
+  "runs": {
+    "empty": "No test runs yet.",
+    "passRate": "Pass rate: {{rate}}",
+    "deleteAria": "Delete {{key}}",
+    "totals": {
+      "passed": "Passed: {{count}}",
+      "failed": "Failed: {{count}}",
+      "blocked": "Blocked: {{count}}",
+      "skipped": "Skipped: {{count}}",
+      "notRun": "Not run: {{count}}"
+    },
+    "createFirst": "Open the first run"
+  },
+  "history": {
+    "empty": "No executions recorded yet.",
+    "linkedBug": "Linked bug"
+  },
+  "caseDialog": {
+    "title": "New test case",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Verify user can sign in with valid password",
+    "priorityLabel": "Priority",
+    "typeLabel": "Type",
+    "automationLabel": "Automation",
+    "estimatedMinutesLabel": "Est. min",
+    "workItemLabel": "Covers work item (optional)",
+    "noneOption": "None",
+    "preconditionsLabel": "Preconditions",
+    "stepsHeading": "Steps",
+    "addStep": "Add step",
+    "stepActionPlaceholder": "Step {{index}} action",
+    "stepExpectedPlaceholder": "Expected result",
+    "submit": "Create test case"
+  },
+  "runDialog": {
+    "title": "New test run",
+    "nameLabel": "Run name",
+    "namePlaceholder": "Sprint 12 Regression",
+    "environmentLabel": "Environment",
+    "includesCases": "Includes {{count}} active test case(s) from this project.",
+    "submit": "Create run"
+  },
+  "resultDialog": {
+    "title": "Record test result",
+    "testCaseLabel": "Test case",
+    "resultLabel": "Result",
+    "environmentLabel": "Environment",
+    "testRunLabel": "Test run (optional)",
+    "standaloneOption": "Standalone execution",
+    "durationLabel": "Duration (sec)",
+    "notesLabel": "Notes",
+    "autoLogBug": "Automatically log & link a Bug work item for this failure",
+    "submit": "Record result"
+  },
+  "workItemPanel": {
+    "title": "Covering test cases ({{count}})",
+    "manageLink": "Manage tests →",
+    "empty": "No test cases linked to this item."
+  },
+  "autoBug": {
+    "title": "Failed test: {{key}} – {{title}}",
+    "defaultDescription": "Recorded from failed test execution."
+  },
+  "notices": {
+    "caseCreated": "Test case created.",
+    "runCreated": "Test run created.",
+    "resultRecorded": "Execution result recorded."
+  },
+  "errors": {
+    "createCaseFailed": "Unable to create test case.",
+    "createRunFailed": "Unable to create run.",
+    "recordResultFailed": "Unable to record result."
+  },
+  "enums": {
+    "priorities": {
+      "Critical": "Critical",
+      "High": "High",
+      "Medium": "Medium",
+      "Low": "Low"
+    },
+    "types": {
+      "Functional": "Functional",
+      "Regression": "Regression",
+      "Integration": "Integration",
+      "Performance": "Performance",
+      "Security": "Security",
+      "Usability": "Usability",
+      "Smoke": "Smoke",
+      "Other": "Other"
+    },
+    "automation": {
+      "Manual": "Manual",
+      "PlannedForAutomation": "Planned for automation",
+      "Automated": "Automated"
+    },
+    "environments": {
+      "Development": "Development",
+      "QC": "QC",
+      "UAT": "UAT",
+      "Staging": "Staging",
+      "Production": "Production"
+    },
+    "resultStatuses": {
+      "Passed": "Passed",
+      "Failed": "Failed",
+      "Blocked": "Blocked",
+      "Skipped": "Skipped",
+      "NotRun": "Not run"
+    },
+    "runStatuses": {
+      "Active": "Active",
+      "Completed": "Completed",
+      "Aborted": "Aborted"
+    }
+  },
+  "summary": {
+    "title": "Latest results",
+    "filterAria": "Filter by result",
+    "search": "Search by key or title…",
+    "searchAria": "Search test cases"
+  }
+}

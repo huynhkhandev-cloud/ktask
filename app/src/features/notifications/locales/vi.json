@@ -1,0 +1,56 @@
+{
+  "bell": {
+    "openAria": "Thông báo",
+    "closeAria": "Đóng thông báo",
+    "title": "Thông báo",
+    "titleWithCount": "Thông báo ({{count}})",
+    "markAllRead": "Đánh dấu tất cả đã đọc",
+    "empty": "Bạn đã xem hết tất cả thông báo."
+  },
+  "preferences": {
+    "title": "Thông báo qua email",
+    "description": "Chọn các sự kiện trong không gian làm việc sẽ gửi thêm email cho bạn. Thông báo trong ứng dụng luôn hoạt động.",
+    "loading": "Đang tải tùy chọn…",
+    "saved": "Đã cập nhật tùy chọn thông báo email.",
+    "saveError": "Không thể lưu tùy chọn."
+  },
+  "flows": {
+    "WorkItemAssigned": "Được giao hạng mục công việc",
+    "WorkItemStatusChanged": "Trạng thái hạng mục thay đổi",
+    "Mention": "Được nhắc đến trong bình luận",
+    "ProjectMemberAdded": "Được thêm vào dự án",
+    "ProjectMemberRoleChanged": "Cập nhật vai trò dự án",
+    "WorkItemOverdue": "Tổng hợp quá hạn hằng ngày",
+    "StakeholderInvited": "Lời mời vào không gian làm việc",
+    "AutomationTriggered": "Thông báo tự động hóa",
+    "Escalation": "Báo cáo leo thang lên quản lý",
+    "PerformanceAlert": "Cảnh báo KPI & quá tải"
+  },
+  "admin": {
+    "title": "Thương hiệu & mẫu email không gian làm việc",
+    "description": "Tùy chỉnh giao diện người gửi và mẫu HTML cho từng luồng thông báo.",
+    "mailEnabled": "Email đang bật",
+    "mailDisabled": "Email đang tắt",
+    "brandingHeading": "Thương hiệu",
+    "brandNameLabel": "Tên thương hiệu",
+    "accentColorLabel": "Màu nhấn",
+    "accentColorPickerAria": "Chọn màu nhấn",
+    "footerTextLabel": "Nội dung chân trang",
+    "saveBranding": "Lưu thương hiệu",
+    "brandingSaved": "Đã lưu thương hiệu email.",
+    "brandingSaveError": "Không thể lưu thương hiệu.",
+    "flowLabel": "Luồng thông báo",
+    "customFlowOption": "{{label}} (Tùy chỉnh)",
+    "sendEmailsToggle": "Gửi email cho luồng này",
+    "availablePlaceholders": "Biến giữ chỗ có sẵn:",
+    "subjectLabel": "Mẫu tiêu đề",
+    "bodyLabel": "Mẫu nội dung HTML",
+    "preview": "Xem trước",
+    "resetDefault": "Khôi phục mặc định",
+    "saveTemplate": "Lưu mẫu",
+    "templateSaved": "Đã lưu mẫu cho {{flow}}.",
+    "templateSaveError": "Không thể lưu mẫu.",
+    "templateReset": "Đã khôi phục {{flow}} về mặc định.",
+    "previewIframeTitle": "Xem trước email"
+  }
+}
