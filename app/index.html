@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ktask</title>
+    <style>
+      .brand-loader{min-height:100dvh;display:grid;place-items:center;align-content:center;gap:18px;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:#55637a}
+      .brand-loader__mark{position:relative;display:grid;place-items:center;width:88px;height:88px}
+      .brand-loader__mark::before{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent,#ffb547,#ff4b0b);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 0);mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 0);animation:brand-spin .9s linear infinite}
+      .brand-loader__mark img{width:48px;height:48px;border-radius:14px;box-shadow:0 12px 28px -10px #ff4b0b;animation:brand-breathe 1.4s ease-in-out infinite}
+      .brand-loader__note{font-size:12px;font-weight:600;letter-spacing:.02em}
+      @keyframes brand-spin{to{transform:rotate(1turn)}}
+      @keyframes brand-breathe{50%{transform:scale(.88)}}
+      @media (prefers-color-scheme:dark){.brand-loader{color:#a0aec0}}
+      @media (prefers-reduced-motion:reduce){.brand-loader__mark::before,.brand-loader__mark img{animation:none}}
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="brand-loader" role="status" aria-label="Ktask">
+        <div class="brand-loader__mark"><img src="/favicon.svg" alt="" /></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
