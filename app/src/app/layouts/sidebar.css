@@ -1,0 +1,84 @@
+/* A floating glass sheet: ink icons, one tint for where you are. */
+.side-panel {
+  --side-active-ink: #c23500;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  color: var(--text);
+}
+.dark .side-panel {
+  --side-active-ink: #ff8a4d;
+}
+.side-muted,
+.side-faint {
+  color: var(--text-muted);
+}
+.side-hover {
+  transition: background-color 0.15s;
+}
+.side-hover:hover {
+  background: var(--surface-muted);
+}
+.side-toggle-logo {
+  display: none;
+}
+.side-section + .side-section {
+  margin-top: 18px;
+}
+.side-link.is-active {
+  color: var(--side-active-ink);
+}
+.side-active {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* The icon rail. Wide screens only: the phone drawer is always full. */
+.side-frame {
+  width: 17rem;
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@media (min-width: 1024px) {
+  .side-frame[data-collapsed='true'] {
+    width: 5.75rem;
+  }
+  /* Hidden from view only, so every link keeps its name. */
+  .side-frame[data-collapsed='true'] .side-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  /* The logo is the button: pointing at it reveals what it does. */
+  .side-frame[data-collapsed='true'] .side-head {
+    justify-content: center;
+    padding-inline: 0;
+  }
+  .side-frame[data-collapsed='true'] .side-brand {
+    display: none;
+  }
+  .side-frame[data-collapsed='true'] .side-toggle-logo {
+    display: block;
+  }
+  .side-frame[data-collapsed='true'] .side-toggle-icon,
+  .side-frame[data-collapsed='true'] .side-toggle:is(:hover, :focus-visible) .side-toggle-logo {
+    display: none;
+  }
+  .side-frame[data-collapsed='true'] .side-toggle:is(:hover, :focus-visible) .side-toggle-icon {
+    display: block;
+  }
+  .side-frame[data-collapsed='true'] .side-link {
+    justify-content: center;
+    padding-inline: 0;
+  }
+  .side-frame[data-collapsed='true'] .side-user {
+    padding-block: 8px;
+    margin-inline: 10px;
+  }
+  .side-frame[data-collapsed='true'] .side-section + .side-section {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+}

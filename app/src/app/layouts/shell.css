@@ -1,0 +1,52 @@
+/* The landing page's wallpaper and glass, calmed down for daily work. */
+.glass-scope.app-shell {
+  --wall-opacity: 0.55;
+}
+.dark .glass-scope.app-shell {
+  --wall-opacity: 0.38;
+}
+
+/*
+ * The blur sits on a pseudo element: on the box itself it would trap the
+ * fixed overlays of the menus inside it.
+ */
+.app-glass {
+  isolation: isolate;
+  border: 0.5px solid var(--lg-edge);
+  box-shadow:
+    inset 0 1px 0 var(--lg-rim),
+    var(--lg-shadow);
+}
+.app-glass::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--lg-tint-strong);
+  -webkit-backdrop-filter: blur(28px) saturate(185%);
+  backdrop-filter: blur(28px) saturate(185%);
+}
+
+/* Every page's cards let the wallpaper through. */
+.app-main {
+  --surface: rgb(255 255 255 / 0.66);
+  --surface-muted: rgb(148 163 184 / 0.14);
+  --line: rgb(15 23 42 / 0.1);
+}
+.dark .app-main {
+  --surface: rgb(30 37 54 / 0.6);
+  --surface-muted: rgb(148 163 184 / 0.12);
+  --line: rgb(255 255 255 / 0.11);
+}
+.app-main :is(div, section, article, li).border.bg-surface {
+  border-radius: 20px;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .app-glass::before {
+    background: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

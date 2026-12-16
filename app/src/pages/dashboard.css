@@ -1,0 +1,29 @@
+.dash-note {
+  rotate: var(--tilt);
+  transition:
+    rotate 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    scale 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dash-note:is(:hover, :focus-visible) {
+  rotate: 0deg;
+  scale: 1.05;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dash-in {
+    animation: dash-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .dash-float {
+    animation: dash-float 5s ease-in-out infinite alternate;
+  }
+}
+@keyframes dash-in {
+  from {
+    opacity: 0;
+    translate: 0 22px;
+  }
+}
+@keyframes dash-float {
+  to {
+    translate: 0 -9px;
+  }
+}
