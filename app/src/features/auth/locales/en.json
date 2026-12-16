@@ -1,0 +1,155 @@
+{
+  "layout": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "waiting": "Your sprint is waiting.",
+    "sprint": {
+      "title": "Sprint 14",
+      "body": "10 days left"
+    },
+    "notes": {
+      "review": {
+        "title": "PAY-2 is in review",
+        "body": "Verify webhook signatures"
+      },
+      "test": {
+        "title": "A test case failed",
+        "body": "Open a bug straight from the run"
+      },
+      "bug": {
+        "title": "PAY-3 in progress",
+        "body": "Rounding drifts on invoices"
+      }
+    }
+  },
+  "pages": {
+    "login": {
+      "title": "Sign in",
+      "subtitle": "Use your Ktask username or email to open your workspace."
+    },
+    "register": {
+      "title": "Create an account",
+      "subtitle": "Set up your Ktask credentials to start collaborating."
+    },
+    "forgotPassword": {
+      "title": "Reset password",
+      "subtitle": "Enter your email address and we will send a single-use reset link."
+    },
+    "resetPassword": {
+      "title": "Choose a new password",
+      "subtitle": "This will sign out all other active devices."
+    },
+    "verifyEmail": {
+      "title": "Verify email",
+      "subtitle": "Confirming your email address for Ktask."
+    },
+    "chooseUsername": {
+      "title": "Choose your username",
+      "subtitle": "Finish creating your Ktask account."
+    },
+    "invite": {
+      "title": "Workspace invitation",
+      "subtitle": "Review your invitation details below."
+    }
+  },
+  "fields": {
+    "identifier": "Username or email",
+    "email": "Email",
+    "emailAddress": "Email address",
+    "emailPlaceholder": "you@company.com",
+    "password": "Password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordHint": "At least 10 characters.",
+    "displayName": "Display name",
+    "displayNamePlaceholder": "Alice Nguyen",
+    "username": "Username",
+    "usernameHint": "3–32 characters: lowercase letters, numbers, dots, underscores or hyphens.",
+    "usernamePlaceholder": "alice.nguyen"
+  },
+  "actions": {
+    "backToSignIn": "Back to sign in",
+    "goToDashboard": "Go to dashboard"
+  },
+  "oauthErrors": {
+    "providerCancelled": "Sign-in with the provider was cancelled.",
+    "emailAlreadyUsed": "An unverified account already uses that email. Sign in with your password and verify your email first.",
+    "emailUnverified": "Your provider did not supply a verified email address. Verify your email with the provider and try again.",
+    "accountInactive": "Your account is inactive. Contact an administrator."
+  },
+  "login": {
+    "identifierPlaceholder": "alice or alice@company.com",
+    "forgotPassword": "Forgot password?",
+    "submit": "Sign in",
+    "signingIn": "Signing in…",
+    "orContinueWith": "or continue with",
+    "continueWithProvider": "Continue with {{provider}}",
+    "yourProvider": "your provider",
+    "thisEmail": "this email",
+    "linkBanner": "An account for <strong>{{email}}</strong> already exists. Enter your Ktask password to link {{provider}} and sign in.",
+    "linking": "Linking…",
+    "linkSubmit": "Link {{provider}} and sign in"
+  },
+  "register": {
+    "emailPlaceholder": "alice@company.com",
+    "submit": "Create account",
+    "creating": "Creating account…"
+  },
+  "forgotPassword": {
+    "sentBanner": "If an account exists for that address, we sent a password reset link. Check your inbox.",
+    "submit": "Send reset link",
+    "sending": "Sending link…"
+  },
+  "resetPassword": {
+    "updatedBanner": "Your password has been updated and all previous sessions were signed out.",
+    "signInWithNew": "Sign in with your new password",
+    "missingToken": "This reset link is missing its token.",
+    "requestNewLink": "Request a new reset link",
+    "submit": "Update password",
+    "updating": "Updating…"
+  },
+  "verifyEmail": {
+    "missingToken": "This verification link is missing its token.",
+    "verifying": "Verifying your email address…",
+    "verifiedBanner": "Email <strong>{{email}}</strong> is verified. Any pending workspace invitations for this address have been accepted.",
+    "continueToKtask": "Continue to Ktask"
+  },
+  "chooseUsername": {
+    "sessionExpired": "This sign-in session expired. Start again from the sign-in page.",
+    "signingUpAs": "Signing up as <strong>{{email}}</strong>. Pick a username to finish creating your account.",
+    "displayNamePlaceholder": "Your name",
+    "submit": "Complete registration"
+  },
+  "signInMethods": {
+    "heading": "Sign-in methods",
+    "connected": "Connected",
+    "connectedWithEmail": "Connected ({{email}})",
+    "notConnected": "Not connected",
+    "notConfigured": "Not configured on this server",
+    "disconnectDisabledHint": "Add another sign-in method before disconnecting this one.",
+    "disconnect": "Disconnect",
+    "connect": "Connect",
+    "changePasswordHeading": "Change password",
+    "setPasswordHeading": "Set a password",
+    "passwordUpdatedBanner": "Password updated. All other active sessions were signed out.",
+    "saving": "Saving…",
+    "updatePassword": "Update password",
+    "setPassword": "Set password"
+  },
+  "sessions": {
+    "heading": "Active sessions",
+    "loading": "Loading sessions…",
+    "browserSession": "Browser session",
+    "current": "Current",
+    "lastActive": "Last active {{date}}",
+    "lastActiveWithIp": "{{ip}} · Last active {{date}}",
+    "revoke": "Revoke"
+  },
+  "reveal": {
+    "show": "Show characters",
+    "hide": "Hide characters"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "layout": {
+    "greeting": {
+      "morning": "Chào buổi sáng",
+      "afternoon": "Chào buổi chiều",
+      "evening": "Chào buổi tối"
+    },
+    "waiting": "Sprint của bạn đang chờ.",
+    "sprint": {
+      "title": "Sprint 14",
+      "body": "Còn 10 ngày"
+    },
+    "notes": {
+      "review": {
+        "title": "PAY-2 chờ duyệt",
+        "body": "Kiểm tra chữ ký webhook"
+      },
+      "test": {
+        "title": "Test case bị lỗi",
+        "body": "Mở bug ngay từ kết quả chạy"
+      },
+      "bug": {
+        "title": "PAY-3 đang làm",
+        "body": "Làm tròn lệch trên hoá đơn"
+      }
+    }
+  },
+  "pages": {
+    "login": {
+      "title": "Đăng nhập",
+      "subtitle": "Dùng tên đăng nhập hoặc email Ktask để mở không gian làm việc."
+    },
+    "register": {
+      "title": "Tạo tài khoản",
+      "subtitle": "Thiết lập thông tin đăng nhập Ktask để bắt đầu cộng tác."
+    },
+    "forgotPassword": {
+      "title": "Đặt lại mật khẩu",
+      "subtitle": "Nhập địa chỉ email của bạn để nhận liên kết đặt lại mật khẩu dùng một lần."
+    },
+    "resetPassword": {
+      "title": "Chọn mật khẩu mới",
+      "subtitle": "Thao tác này sẽ đăng xuất tất cả thiết bị đang hoạt động khác."
+    },
+    "verifyEmail": {
+      "title": "Xác minh email",
+      "subtitle": "Đang xác nhận địa chỉ email của bạn cho Ktask."
+    },
+    "chooseUsername": {
+      "title": "Chọn tên đăng nhập",
+      "subtitle": "Hoàn tất việc tạo tài khoản Ktask của bạn."
+    },
+    "invite": {
+      "title": "Lời mời tham gia không gian làm việc",
+      "subtitle": "Xem lại chi tiết lời mời của bạn bên dưới."
+    }
+  },
+  "fields": {
+    "identifier": "Tên đăng nhập hoặc email",
+    "email": "Email",
+    "emailAddress": "Địa chỉ email",
+    "emailPlaceholder": "ban@congty.com",
+    "password": "Mật khẩu",
+    "currentPassword": "Mật khẩu hiện tại",
+    "newPassword": "Mật khẩu mới",
+    "passwordHint": "Ít nhất 10 ký tự.",
+    "displayName": "Tên hiển thị",
+    "displayNamePlaceholder": "Nguyễn Minh Anh",
+    "username": "Tên đăng nhập",
+    "usernameHint": "3–32 ký tự: chữ thường, số, dấu chấm, gạch dưới hoặc gạch ngang.",
+    "usernamePlaceholder": "minh.anh"
+  },
+  "actions": {
+    "backToSignIn": "Quay lại đăng nhập",
+    "goToDashboard": "Đi tới tổng quan"
+  },
+  "oauthErrors": {
+    "providerCancelled": "Quá trình đăng nhập qua nhà cung cấp đã bị hủy.",
+    "emailAlreadyUsed": "Một tài khoản chưa xác minh đang sử dụng email này. Hãy đăng nhập bằng mật khẩu và xác minh email trước.",
+    "emailUnverified": "Nhà cung cấp không trả về địa chỉ email đã xác minh. Hãy xác minh email với nhà cung cấp rồi thử lại.",
+    "accountInactive": "Tài khoản của bạn đang bị vô hiệu hóa. Vui lòng liên hệ quản trị viên."
+  },
+  "login": {
+    "identifierPlaceholder": "minhanh hoặc minhanh@congty.com",
+    "forgotPassword": "Quên mật khẩu?",
+    "submit": "Đăng nhập",
+    "signingIn": "Đang đăng nhập…",
+    "orContinueWith": "hoặc tiếp tục với",
+    "continueWithProvider": "Tiếp tục với {{provider}}",
+    "yourProvider": "nhà cung cấp của bạn",
+    "thisEmail": "email này",
+    "linkBanner": "Đã có tài khoản sử dụng <strong>{{email}}</strong>. Nhập mật khẩu Ktask của bạn để liên kết {{provider}} và đăng nhập.",
+    "linking": "Đang liên kết…",
+    "linkSubmit": "Liên kết {{provider}} và đăng nhập"
+  },
+  "register": {
+    "emailPlaceholder": "minhanh@congty.com",
+    "submit": "Tạo tài khoản",
+    "creating": "Đang tạo tài khoản…"
+  },
+  "forgotPassword": {
+    "sentBanner": "Nếu có tài khoản tương ứng với địa chỉ đó, chúng tôi đã gửi liên kết đặt lại mật khẩu. Hãy kiểm tra hộp thư.",
+    "submit": "Gửi liên kết đặt lại",
+    "sending": "Đang gửi liên kết…"
+  },
+  "resetPassword": {
+    "updatedBanner": "Mật khẩu của bạn đã được cập nhật và tất cả các phiên trước đó đã bị đăng xuất.",
+    "signInWithNew": "Đăng nhập bằng mật khẩu mới",
+    "missingToken": "Liên kết đặt lại mật khẩu này thiếu mã xác thực.",
+    "requestNewLink": "Yêu cầu liên kết đặt lại mới",
+    "submit": "Cập nhật mật khẩu",
+    "updating": "Đang cập nhật…"
+  },
+  "verifyEmail": {
+    "missingToken": "Liên kết xác minh này thiếu mã xác thực.",
+    "verifying": "Đang xác minh địa chỉ email của bạn…",
+    "verifiedBanner": "Email <strong>{{email}}</strong> đã được xác minh. Mọi lời mời tham gia không gian làm việc đang chờ cho địa chỉ này đã được chấp nhận.",
+    "continueToKtask": "Tiếp tục vào Ktask"
+  },
+  "chooseUsername": {
+    "sessionExpired": "Phiên đăng nhập này đã hết hạn. Hãy bắt đầu lại từ trang đăng nhập.",
+    "signingUpAs": "Đang đăng ký với <strong>{{email}}</strong>. Chọn một tên đăng nhập để hoàn tất tạo tài khoản.",
+    "displayNamePlaceholder": "Tên của bạn",
+    "submit": "Hoàn tất đăng ký"
+  },
+  "signInMethods": {
+    "heading": "Phương thức đăng nhập",
+    "connected": "Đã kết nối",
+    "connectedWithEmail": "Đã kết nối ({{email}})",
+    "notConnected": "Chưa kết nối",
+    "notConfigured": "Chưa được cấu hình trên máy chủ này",
+    "disconnectDisabledHint": "Hãy thêm phương thức đăng nhập khác trước khi ngắt kết nối phương thức này.",
+    "disconnect": "Ngắt kết nối",
+    "connect": "Kết nối",
+    "changePasswordHeading": "Đổi mật khẩu",
+    "setPasswordHeading": "Đặt mật khẩu",
+    "passwordUpdatedBanner": "Đã cập nhật mật khẩu. Tất cả các phiên đang hoạt động khác đã bị đăng xuất.",
+    "saving": "Đang lưu…",
+    "updatePassword": "Cập nhật mật khẩu",
+    "setPassword": "Đặt mật khẩu"
+  },
+  "sessions": {
+    "heading": "Phiên đang hoạt động",
+    "loading": "Đang tải danh sách phiên…",
+    "browserSession": "Phiên trình duyệt",
+    "current": "Hiện tại",
+    "lastActive": "Hoạt động gần nhất {{date}}",
+    "lastActiveWithIp": "{{ip}} · Hoạt động gần nhất {{date}}",
+    "revoke": "Thu hồi"
+  },
+  "reveal": {
+    "show": "Hiện ký tự",
+    "hide": "Ẩn ký tự"
+  }
+}

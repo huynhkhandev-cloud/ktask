@@ -1,0 +1,332 @@
+/* Each field is its own box, with air between them. */
+.field-group {
+  display: grid;
+  align-items: start;
+  gap: 12px;
+}
+.field-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 12px;
+  padding-inline: 16px 10px;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--lg-edge);
+  background: var(--lg-tint-strong);
+  box-shadow:
+    inset 0 1px 0 var(--lg-rim),
+    0 10px 24px -20px rgb(30 41 82 / 0.5);
+  transition:
+    background 0.25s,
+    border-color 0.25s;
+}
+/* The accent bar that grows down the side of the row being edited. */
+.field-row::before {
+  content: '';
+  position: absolute;
+  inset: 12px auto 12px 0;
+  width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: linear-gradient(#ffb547, #ff4b0b);
+  transform: scaleY(0);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.field-row:focus-within {
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+}
+.field-row:focus-within::before,
+.field-row.has-error::before {
+  transform: scaleY(1);
+}
+.field-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--text-muted);
+  transition:
+    color 0.25s,
+    scale 0.25s;
+}
+.field-row:focus-within .field-icon {
+  color: var(--accent);
+  scale: 1.2;
+}
+.field-box {
+  position: relative;
+}
+.field-box input {
+  width: 100%;
+  height: 56px;
+  padding-top: 18px;
+  border: 0;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  outline: none;
+}
+.field-box input::placeholder {
+  color: transparent;
+  font-weight: 400;
+}
+.field-box input:focus::placeholder {
+  color: color-mix(in srgb, var(--text-muted) 70%, transparent);
+}
+.field-box label {
+  position: absolute;
+  left: 0;
+  top: 18px;
+  font-size: 14px;
+  color: var(--text-muted);
+  pointer-events: none;
+  transform-origin: left top;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.field-box input:focus + label,
+.field-box input:not(:placeholder-shown) + label,
+.field-box input:autofill + label {
+  transform: translateY(-11px) scale(0.76);
+}
+.field-reveal {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  color: var(--text-muted);
+}
+.field-reveal:hover {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+  color: var(--text);
+}
+.field-meter {
+  position: absolute;
+  inset: auto 14px 0 46px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding-bottom: 5px;
+}
+.field-meter span {
+  height: 3px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--text) 12%, transparent);
+  transition: background 0.3s;
+}
+.field-note {
+  grid-column: 2 / -1;
+  display: none;
+  padding-bottom: 8px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+.field-row:focus-within .field-note {
+  display: block;
+}
+.field-row.has-error .field-note {
+  display: block;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.submit-pill {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  overflow: hidden;
+  height: 50px;
+  border-radius: 999px;
+  background: linear-gradient(100deg, #d63a00, #ff5a14 55%, #d63a00);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.4),
+    0 14px 28px -12px #d63a00;
+  transition: transform 0.2s;
+}
+.submit-pill:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.submit-pill:disabled {
+  opacity: 0.7;
+}
+.submit-arrow {
+  transition: translate 0.2s;
+}
+.submit-pill:hover .submit-arrow {
+  translate: 4px 0;
+}
+
+.provider-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 46px;
+  border-radius: 999px;
+  border: 1px solid var(--lg-edge);
+  background: var(--lg-tint-strong);
+  box-shadow:
+    inset 0 1px 0 var(--lg-rim),
+    0 8px 20px -14px rgb(30 41 82 / 0.6);
+  font-size: 14px;
+  font-weight: 700;
+  transition: transform 0.2s;
+}
+.provider-pill:hover {
+  transform: translateY(-2px);
+}
+
+.auth-form [role='alert'],
+.auth-form [role='status'] {
+  border-radius: 14px;
+}
+
+.auth-scroll {
+  --pad-x: 32px;
+  --pad-y: 28px;
+  padding: var(--pad-y) var(--pad-x);
+}
+/* The clipped box reaches into the padding so button shadows are not cut. */
+.auth-stage {
+  margin: 0 calc(-1 * var(--pad-x)) calc(-1 * var(--pad-y));
+}
+.auth-stage-body {
+  padding: 0 var(--pad-x) var(--pad-y);
+}
+.auth-form > .grid,
+.auth-form form {
+  gap: 16px;
+}
+
+/* Registration has four fields: two columns keep the panel short. */
+.auth-panel {
+  transition: max-width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@media (min-width: 640px) {
+  .auth-panel:has(input[autocomplete='name']) {
+    max-width: 580px;
+  }
+  .field-group:has(input[autocomplete='name']) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.auth-panel {
+  animation: panel-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+/* Like macOS: a rejected password shakes the window. */
+.auth-panel:has(.auth-form [role='alert']) {
+  animation:
+    panel-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) both,
+    panel-shake 0.45s;
+}
+.auth-avatar::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(#ff4b0b, #ffb547, #2f7cf6, #14b8a6, #ff4b0b);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 0);
+  mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 0);
+  animation: avatar-turn 5s linear infinite;
+}
+.desk-time {
+  background: linear-gradient(180deg, var(--text), color-mix(in srgb, var(--text) 45%, transparent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Focus mode: while you type, the desk steps back. */
+.desk-widget {
+  transition:
+    opacity 0.4s,
+    filter 0.4s,
+    scale 0.4s;
+}
+.desk:has(.auth-form input:focus) .desk-widget {
+  opacity: 0.4;
+  filter: blur(4px);
+  scale: 0.94;
+}
+
+/* Short screens: the tabs already name the page, so the heading is only read
+ * aloud, and the dock shrinks to leave the form its room. */
+@media (max-height: 720px) {
+  .auth-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .auth-scroll {
+    --pad-x: 28px;
+    --pad-y: 20px;
+  }
+  .auth-form {
+    margin-top: 18px;
+  }
+  .auth-form > .grid,
+  .auth-form form {
+    gap: 12px;
+  }
+  .field-group {
+    gap: 10px;
+  }
+  .field-box input {
+    height: 50px;
+  }
+  .field-box label {
+    top: 15px;
+  }
+  .submit-pill {
+    height: 46px;
+  }
+  .desk > nav[class*='bottom-3'] {
+    scale: 0.72;
+    transform-origin: bottom;
+    bottom: 6px;
+  }
+  .desk > main {
+    padding-top: 68px;
+    padding-bottom: 62px;
+  }
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(60px) scale(0.85);
+  }
+}
+@keyframes panel-shake {
+  20%,
+  60% {
+    transform: translateX(-12px);
+  }
+  40%,
+  80% {
+    transform: translateX(12px);
+  }
+}
+@keyframes avatar-turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .auth-panel,
+  .auth-panel:has(.auth-form [role='alert']),
+  .auth-avatar::before {
+    animation: none;
+  }
+}
