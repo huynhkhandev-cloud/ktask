@@ -1,0 +1,64 @@
+/* The tiles keep floating, each on its own beat. */
+.status-bob {
+  animation: status-bob 4.5s ease-in-out infinite alternate;
+}
+/* A dashed wire that still tries to carry something towards the break. */
+.status-wire {
+  height: 4px;
+  flex: 1;
+  background: repeating-linear-gradient(90deg, var(--accent) 0 10px, transparent 10px 18px);
+  background-size: 18px 100%;
+  animation: status-flow 0.7s linear infinite;
+}
+.status-wire.is-dead {
+  background-image: repeating-linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--text) 25%, transparent) 0 10px,
+    transparent 10px 18px
+  );
+  animation: none;
+}
+.status-spark {
+  animation: status-spark 1.1s ease-in-out infinite;
+}
+.status-halo {
+  animation: status-halo 2.4s ease-out infinite;
+}
+
+@keyframes status-bob {
+  from {
+    translate: 0 -8px;
+  }
+  to {
+    translate: 0 8px;
+  }
+}
+@keyframes status-flow {
+  to {
+    background-position: 18px 0;
+  }
+}
+@keyframes status-spark {
+  50% {
+    scale: 1.35;
+    rotate: 12deg;
+  }
+}
+@keyframes status-halo {
+  from {
+    opacity: 0.7;
+    scale: 0.6;
+  }
+  to {
+    opacity: 0;
+    scale: 1.8;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .status-bob,
+  .status-wire,
+  .status-spark,
+  .status-halo {
+    animation: none;
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "close": "Close",
+    "copy": "Copy",
+    "refresh": "Refresh",
+    "back": "Back",
+    "confirm": "Confirm",
+    "signOut": "Sign out",
+    "closeMenu": "Close menu",
+    "openNavigation": "Open navigation",
+    "closeNavigation": "Close navigation",
+    "closeDialog": "Close dialog",
+    "dismissNotification": "Dismiss notification"
+  },
+  "states": {
+    "loading": "Loading…",
+    "loadingWorkspace": "Loading workspace…",
+    "openingWorkspace": "Opening workspace…",
+    "noData": "No data yet.",
+    "unlimited": "Unlimited",
+    "noChartData": "No chart data.",
+    "notifications": "Notifications"
+  },
+  "language": {
+    "label": "Language",
+    "description": "Choose Vietnamese or English. Changes take effect immediately.",
+    "switchAria": "Switch interface language",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "theme": {
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "errors": {
+    "unexpected": "Something went wrong. Please try again.",
+    "pageNotFound": "Page not found",
+    "codes": {
+      "quota_exceeded": "You have reached your workspace plan limit. Upgrade your plan in Billing.",
+      "feature_not_in_plan": "Your current plan does not include this feature. Upgrade in Billing to unlock it.",
+      "workspace_access_denied": "You do not have access to this workspace.",
+      "workspace_email_not_verified": "Verify your email to create a workspace.",
+      "workspace_limit_reached": "You have reached the limit of {{limit}} workspaces.",
+      "provider_already_linked": "That external provider account is already connected to another Ktask user."
+    }
+  },
+  "site": {
+    "nav": {
+      "label": "Page sections",
+      "workflow": "Workflow",
+      "features": "Features",
+      "agents": "AI agents",
+      "ecosystem": "Ecosystem"
+    },
+    "cta": {
+      "create": "Create account",
+      "open": "Open Ktask",
+      "signIn": "Sign in"
+    },
+    "dock": {
+      "label": "Quick navigation",
+      "top": "Home",
+      "workflow": "Workflow",
+      "features": "Features",
+      "agents": "AI agents",
+      "signIn": "Go to sign in",
+      "open": "Go to the app"
+    }
+  },
+  "errorPage": {
+    "back": "Back to sign in",
+    "home": "Back to home",
+    "retry": "Reload page",
+    "crash": {
+      "title": "Something went wrong",
+      "body": "This page ran into an unexpected problem. Reload to try again."
+    },
+    "signIn": {
+      "title": "We could not sign you in",
+      "provider_config": "Ktask is not set up correctly with this sign-in provider. Please tell your administrator.",
+      "provider_unavailable": "The sign-in provider is not responding. Please try again in a few minutes.",
+      "sign_in_failed": "The sign-in attempt expired or was refused. Please try again."
+    }
+  },
+  "date": {
+    "placeholder": "Pick a date",
+    "today": "Today",
+    "clear": "Clear",
+    "previous": "Previous month",
+    "next": "Next month",
+    "calendar": "Calendar"
+  },
+  "confirmDelete": {
+    "title": "Delete {{name}}?",
+    "body": "This cannot be undone.",
+    "confirm": "Delete",
+    "cancel": "Cancel"
+  }
+}

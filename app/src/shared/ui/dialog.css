@@ -1,0 +1,31 @@
+.dialog-overlay {
+  background: rgb(10 14 26 / 0.45);
+  -webkit-backdrop-filter: blur(8px) saturate(140%);
+  backdrop-filter: blur(8px) saturate(140%);
+  animation: dialog-fade 0.2s ease-out;
+}
+.dialog-panel {
+  box-shadow: 0 40px 80px -30px rgb(0 0 0 / 0.55);
+  animation: dialog-pop 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dialog-head {
+  background: radial-gradient(20rem 9rem at 0% 0%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 75%);
+}
+@keyframes dialog-fade {
+  from {
+    opacity: 0;
+  }
+}
+/* `scale` leaves the centering translate alone. */
+@keyframes dialog-pop {
+  from {
+    opacity: 0;
+    scale: 0.92;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dialog-overlay,
+  .dialog-panel {
+    animation: none;
+  }
+}

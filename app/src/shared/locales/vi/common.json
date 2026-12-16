@@ -1,0 +1,104 @@
+{
+  "actions": {
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "edit": "Chỉnh sửa",
+    "create": "Tạo mới",
+    "close": "Đóng",
+    "copy": "Sao chép",
+    "refresh": "Làm mới",
+    "back": "Quay lại",
+    "confirm": "Xác nhận",
+    "signOut": "Đăng xuất",
+    "closeMenu": "Đóng menu",
+    "openNavigation": "Mở điều hướng",
+    "closeNavigation": "Đóng điều hướng",
+    "closeDialog": "Đóng hộp thoại",
+    "dismissNotification": "Bỏ qua thông báo"
+  },
+  "states": {
+    "loading": "Đang tải…",
+    "loadingWorkspace": "Đang tải không gian làm việc…",
+    "openingWorkspace": "Đang mở không gian làm việc…",
+    "noData": "Chưa có dữ liệu.",
+    "unlimited": "Không giới hạn",
+    "noChartData": "Chưa có dữ liệu biểu đồ.",
+    "notifications": "Thông báo"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "description": "Chọn Tiếng Việt hoặc Tiếng Anh. Thay đổi có hiệu lực ngay lập tức.",
+    "switchAria": "Chuyển ngôn ngữ giao diện",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "theme": {
+    "switchToLight": "Chuyển sang giao diện sáng",
+    "switchToDark": "Chuyển sang giao diện tối"
+  },
+  "errors": {
+    "unexpected": "Đã xảy ra lỗi. Vui lòng thử lại.",
+    "pageNotFound": "Không tìm thấy trang",
+    "codes": {
+      "quota_exceeded": "Bạn đã đạt giới hạn gói dịch vụ. Vui lòng nâng cấp trong mục Thanh toán.",
+      "feature_not_in_plan": "Gói hiện tại chưa bao gồm tính năng này. Nâng cấp trong mục Thanh toán để mở khóa.",
+      "workspace_access_denied": "Bạn không có quyền truy cập không gian làm việc này.",
+      "workspace_email_not_verified": "Hãy xác minh email để tạo không gian làm việc.",
+      "workspace_limit_reached": "Bạn đã đạt giới hạn tối đa {{limit}} không gian làm việc.",
+      "provider_already_linked": "Tài khoản nhà cung cấp này đã được liên kết với một người dùng Ktask khác."
+    }
+  },
+  "site": {
+    "nav": {
+      "label": "Các phần của trang",
+      "workflow": "Quy trình",
+      "features": "Tính năng",
+      "agents": "Trợ lý AI",
+      "ecosystem": "Hệ sinh thái"
+    },
+    "cta": {
+      "create": "Tạo tài khoản",
+      "open": "Mở Ktask",
+      "signIn": "Đăng nhập"
+    },
+    "dock": {
+      "label": "Điều hướng nhanh",
+      "top": "Trang chủ",
+      "workflow": "Quy trình",
+      "features": "Tính năng",
+      "agents": "Trợ lý AI",
+      "signIn": "Đến trang đăng nhập",
+      "open": "Vào ứng dụng"
+    }
+  },
+  "errorPage": {
+    "back": "Về đăng nhập",
+    "home": "Về trang chủ",
+    "retry": "Tải lại trang",
+    "crash": {
+      "title": "Có lỗi xảy ra",
+      "body": "Trang này gặp sự cố ngoài dự kiến. Tải lại để thử lại."
+    },
+    "signIn": {
+      "title": "Chưa đăng nhập được",
+      "provider_config": "Ktask chưa được cấu hình đúng với nhà cung cấp đăng nhập. Hãy báo cho quản trị viên.",
+      "provider_unavailable": "Nhà cung cấp đăng nhập đang không phản hồi. Hãy thử lại sau ít phút.",
+      "sign_in_failed": "Lượt đăng nhập đã hết hạn hoặc bị từ chối. Hãy thử lại."
+    }
+  },
+  "date": {
+    "placeholder": "Chọn ngày",
+    "today": "Hôm nay",
+    "clear": "Xoá",
+    "previous": "Tháng trước",
+    "next": "Tháng sau",
+    "calendar": "Lịch"
+  },
+  "confirmDelete": {
+    "title": "Xoá {{name}}?",
+    "body": "Thao tác này không thể hoàn tác.",
+    "confirm": "Xoá",
+    "cancel": "Huỷ"
+  }
+}

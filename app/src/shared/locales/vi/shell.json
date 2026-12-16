@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "mainAria": "Điều hướng chính",
+    "openMenu": "Mở trình đơn",
+    "closeMenu": "Đóng trình đơn",
+    "sections": {
+      "work": "Công việc",
+      "manage": "Quản lý",
+      "platform": "Nền tảng",
+      "support": "Hỗ trợ"
+    },
+    "items": {
+      "dashboard": "Tổng quan",
+      "myTasks": "Việc của tôi",
+      "myPerformance": "Hiệu suất cá nhân",
+      "projects": "Dự án",
+      "teams": "Thành viên",
+      "performances": "Hiệu suất nhóm",
+      "reports": "Báo cáo",
+      "goals": "Mục tiêu & KPI",
+      "users": "Người dùng",
+      "subscriptions": "Gói đăng ký",
+      "plans": "Danh mục gói",
+      "payments": "Thanh toán",
+      "guide": "Hướng dẫn",
+      "settings": "Cài đặt",
+      "billing": "Billing"
+    },
+    "collapse": "Thu gọn thanh bên",
+    "expand": "Mở rộng thanh bên"
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "description": "Quản lý hồ sơ, phương thức đăng nhập, thông báo, thanh toán, mã MCP và mẫu email.",
+    "billingLink": "Thanh toán & Gói",
+    "sections": {
+      "profile": "Hồ sơ",
+      "security": "Bảo mật",
+      "notifications": "Thông báo",
+      "language": "Ngôn ngữ",
+      "performance": "Hiệu suất",
+      "developer": "Nhà phát triển"
+    },
+    "developerTabs": {
+      "mcp": "Mã MCP",
+      "api": "Khóa API"
+    }
+  },
+  "actions": {
+    "signOut": "Đăng xuất",
+    "loadingWorkspace": "Đang tải không gian làm việc…",
+    "openingWorkspace": "Đang mở không gian làm việc…"
+  },
+  "dashboard": {
+    "title": "Tổng quan",
+    "description": "Toàn cảnh ngày làm việc của bạn.",
+    "systemOperational": "Hệ thống hoạt động bình thường",
+    "checkingStatus": "Đang kiểm tra trạng thái…",
+    "activeProjects": "Dự án đang hoạt động",
+    "viewAllProjects": "Xem tất cả dự án",
+    "assignedToMe": "Được giao cho tôi",
+    "openMyTasks": "Mở Việc của tôi",
+    "workspaceRole": "Vai trò không gian làm việc",
+    "guestRole": "Khách",
+    "roles": {
+      "WorkspaceOwner": "Chủ sở hữu",
+      "WorkspaceAdmin": "Quản trị viên",
+      "WorkspaceMember": "Thành viên",
+      "WorkspaceStakeholder": "Bên liên quan"
+    },
+    "priorities": {
+      "Critical": "Khẩn cấp",
+      "High": "Cao",
+      "Medium": "Trung bình",
+      "Low": "Thấp"
+    },
+    "visibleStreams_one": "{{count}} dự án khả dụng.",
+    "visibleStreams_other": "{{count}} dự án khả dụng.",
+    "createProjectHint": "Tạo một dự án để bắt đầu theo dõi công việc.",
+    "myRecentTasks": "Công việc gần đây của tôi",
+    "viewAll": "Xem tất cả →",
+    "greeting": "Chào {{name}},",
+    "pillars": "Dự án của bạn",
+    "noTasksTitle": "Bạn đang rảnh tay",
+    "noTasks": "Chưa có công việc nào được giao cho bạn.",
+    "noProjectsTitle": "Bắt đầu từ một dự án",
+    "openProjects": "Tạo dự án"
+  },
+  "guide": {
+    "title": "Hướng dẫn sử dụng",
+    "description": "Mọi thứ bạn cần để lập kế hoạch, triển khai, đo lường và tự động hóa với Ktask.",
+    "sections": {
+      "planning": {
+        "title": "Dự án, Công việc & Lập kế hoạch Agile",
+        "summary": "Tổ chức công việc theo Scrum hoặc Kanban với Epic, Story, Task, Bug và Subtask. Kéo thả trực tiếp trên bảng có giới hạn WIP, lập kế hoạch sprint theo năng lực và chạy retrospective.",
+        "linkLabel": "Mở Dự án"
+      },
+      "queries": {
+        "title": "Truy vấn, Báo cáo, Wiki & Quản lý Kiểm thử",
+        "summary": "Xây dựng truy vấn lưu sẵn với biến ngày động (@today, @startofweek), ghim biểu đồ lên trang tổng quan, xuất bảng tính CSV an toàn, viết tài liệu wiki phân cấp và theo dõi lượt kiểm thử.",
+        "linkLabel": "Mở Báo cáo"
+      },
+      "analytics": {
+        "title": "Phân tích, Điểm Hiệu suất & KPI/OKR Động",
+        "summary": "Theo dõi velocity, burndown, CFD, chỉ số luồng và khối lượng công việc của thành viên. Quản lý chỉ số tùy chỉnh, ngưỡng KPI và kết quả then chốt OKR ở cấp dự án và không gian làm việc.",
+        "linkLabel": "Mở Mục tiêu & KPI"
+      },
+      "integrations": {
+        "title": "Tích hợp GitLab / Jenkins, Webhook & Tự động hóa",
+        "summary": "Kết nối webhook GitLab và Jenkins để tự động liên kết commit và bản build (dùng chỉ thị #close hoặc #wip), gửi webhook ra ngoài có chữ ký HMAC và thiết lập quy tắc tự động hóa theo điều kiện.",
+        "linkLabel": "Cấu hình trong Cài đặt dự án"
+      },
+      "mcp": {
+        "title": "Máy chủ MCP, OAuth 2.1 & API Báo cáo Công khai",
+        "summary": "Kết nối Claude, Cursor hoặc Codex tới /mcp bằng mã cá nhân ktk_mcp_ hoặc OAuth 2.1 PKCE. Dùng khóa API ktk_key_ cho báo cáo BI bên ngoài qua /api/public/v1/performance/*.",
+        "linkLabel": "Quản lý Mã & Khóa"
+      },
+      "ai": {
+        "title": "Trợ lý AI & Tác tử Đề xuất",
+        "summary": "Sử dụng trợ lý viết AI (Tóm tắt, Cải thiện, Tiêu chí nghiệm thu, Standup) và tác tử AG-UI trực tuyến (Soạn công việc, Chia nhỏ Epic, Lập kế hoạch Sprint, Đánh giá rủi ro, Tạo truy vấn). Tác tử đề xuất — bạn xác nhận.",
+        "linkLabel": "Thử AI trong bất kỳ Dự án nào"
+      },
+      "billing": {
+        "title": "Thanh toán, Gói dịch vụ & SePay VietQR",
+        "summary": "Theo dõi số người dùng, dự án, dung lượng lưu trữ và lượt AI theo thời gian thực. Nâng cấp gói với báo giá VND tính từ máy chủ và xác nhận chuyển khoản VietQR tức thì.",
+        "linkLabel": "Mở Thanh toán"
+      },
+      "security": {
+        "title": "Bảo mật & Tách biệt Không gian làm việc",
+        "summary": "Mọi không gian làm việc được tách biệt nghiêm ngặt ở tầng cơ sở dữ liệu. Quản lý lời mời thành viên, vai trò dự án, nhật ký kiểm toán và ứng dụng OAuth đã kết nối trong Cài đặt.",
+        "linkLabel": "Quản lý Thành viên"
+      }
+    },
+    "search": "Tìm chủ đề…",
+    "noMatch": "Không có chủ đề nào khớp.",
+    "topics": "Chủ đề",
+    "progress": "Chủ đề {{current}} / {{total}}",
+    "previous": "Trước",
+    "next": "Tiếp theo"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "description": "Địa chỉ này không khớp với bất kỳ trang nào.",
+    "goToDashboard": "Đi tới tổng quan"
+  },
+  "projectPages": {
+    "ai": {
+      "boardDrafterTitle": "AI Soạn Công Việc",
+      "boardDrafterPlaceholder": "Mô tả tác vụ, story hoặc lỗi cần soạn thảo…",
+      "deliveryRiskTitle": "AI Quét Rủi Ro Tiến Độ",
+      "backlogDrafterTitle": "AI Soạn Mục Backlog",
+      "backlogDrafterPlaceholder": "Mô tả mục backlog cần đề xuất…",
+      "queryBuilderTitle": "AI Tạo Truy Vấn",
+      "queryBuilderPlaceholder": "VD: Tất cả lỗi ưu tiên cao quá hạn trong tuần này",
+      "storyBreakdownTitle": "AI Chia Nhỏ Story (Đề xuất Story Con)",
+      "storyBreakdownPlaceholder": "Hướng dẫn chia nhỏ (không bắt buộc)…"
+    }
+  }
+}

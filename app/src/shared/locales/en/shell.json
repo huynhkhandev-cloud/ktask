@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "mainAria": "Main",
+    "openMenu": "Open navigation",
+    "closeMenu": "Close navigation",
+    "sections": {
+      "work": "Work",
+      "manage": "Manage",
+      "platform": "Platform",
+      "support": "Support"
+    },
+    "items": {
+      "dashboard": "Dashboard",
+      "myTasks": "My Tasks",
+      "myPerformance": "My Performance",
+      "projects": "Projects",
+      "teams": "Teams",
+      "performances": "Performances",
+      "reports": "Reports",
+      "goals": "Goals & KPIs",
+      "users": "Users",
+      "subscriptions": "Subscriptions",
+      "plans": "Plans",
+      "payments": "Payments",
+      "guide": "User Guide",
+      "settings": "Settings",
+      "billing": "Billing"
+    },
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar"
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your profile, sign-in methods, notifications, billing, MCP tokens, and workspace email templates.",
+    "billingLink": "Billing & Plan",
+    "sections": {
+      "profile": "Profile",
+      "security": "Security",
+      "notifications": "Notifications",
+      "language": "Language",
+      "performance": "Performance",
+      "developer": "Developer"
+    },
+    "developerTabs": {
+      "mcp": "MCP tokens",
+      "api": "API keys"
+    }
+  },
+  "actions": {
+    "signOut": "Sign out",
+    "loadingWorkspace": "Loading workspace…",
+    "openingWorkspace": "Opening workspace…"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Your day at a glance.",
+    "systemOperational": "System operational",
+    "checkingStatus": "Checking status…",
+    "activeProjects": "Active projects",
+    "viewAllProjects": "View all projects",
+    "assignedToMe": "Assigned to me",
+    "openMyTasks": "Open My Tasks",
+    "workspaceRole": "Workspace role",
+    "guestRole": "Guest",
+    "roles": {
+      "WorkspaceOwner": "Owner",
+      "WorkspaceAdmin": "Admin",
+      "WorkspaceMember": "Member",
+      "WorkspaceStakeholder": "Stakeholder"
+    },
+    "priorities": {
+      "Critical": "Critical",
+      "High": "High",
+      "Medium": "Medium",
+      "Low": "Low"
+    },
+    "visibleStreams_one": "{{count}} visible stream ready.",
+    "visibleStreams_other": "{{count}} visible streams ready.",
+    "createProjectHint": "Create a project to begin tracking work.",
+    "myRecentTasks": "My recent tasks",
+    "viewAll": "View all →",
+    "greeting": "Hi {{name}},",
+    "pillars": "Your projects",
+    "noTasksTitle": "Your plate is clear",
+    "noTasks": "No work is assigned to you yet.",
+    "noProjectsTitle": "Start with a project",
+    "openProjects": "Create a project"
+  },
+  "guide": {
+    "title": "User Guide",
+    "description": "Everything you need to plan, deliver, measure, and automate with Ktask.",
+    "sections": {
+      "planning": {
+        "title": "Projects, Work Items & Agile Planning",
+        "summary": "Organize work into Scrum or Kanban projects with Epics, Stories, Tasks, Bugs, and Subtasks. Drag items on live boards with WIP limits, plan sprints with capacity tracking, and run retrospectives.",
+        "linkLabel": "Open Projects"
+      },
+      "queries": {
+        "title": "Queries, Reports, Wiki & Test Management",
+        "summary": "Build custom saved queries with dynamic date tokens (@today, @startofweek), pin charts to dashboards, export safe CSV spreadsheets, document specs in hierarchical wikis, and track test runs.",
+        "linkLabel": "Open Reports"
+      },
+      "analytics": {
+        "title": "Analytics, Performance Scores & Dynamic KPIs/OKRs",
+        "summary": "Monitor velocity, burndown, CFD, flow metrics, and member workload. Track custom metrics, KPI thresholds, and OKR key results across project and workspace scopes.",
+        "linkLabel": "Open Goals & KPIs"
+      },
+      "integrations": {
+        "title": "GitLab / Jenkins Integrations, Webhooks & Automation",
+        "summary": "Connect GitLab and Jenkins webhooks to auto-link commits and builds (use #close or #wip directives), send HMAC-signed outbound webhooks, and configure condition-based automation rules.",
+        "linkLabel": "Configure in Project Settings"
+      },
+      "mcp": {
+        "title": "MCP Server, OAuth 2.1 & Public Reporting API",
+        "summary": "Connect Claude, Cursor, or Codex to /mcp using personal ktk_mcp_ tokens or OAuth 2.1 PKCE. Use ktk_key_ API keys for external BI reporting via /api/public/v1/performance/*.",
+        "linkLabel": "Manage Tokens & Keys"
+      },
+      "ai": {
+        "title": "AI Assists & Propose-Only Agents",
+        "summary": "Use AI writing assists (Summarize, Enhance, Acceptance Criteria, Standup) and streaming AG-UI agents (Work Item Draft, Epic Breakdown, Sprint Planner, Delivery Risk, Query Builder). Agents propose — you confirm.",
+        "linkLabel": "Try AI inside any Project"
+      },
+      "billing": {
+        "title": "Billing, Plans & SePay VietQR Checkout",
+        "summary": "Track live seat, project, storage, and AI request meters. Upgrade plans with server-computed VND quotes and instant VietQR bank transfer confirmation.",
+        "linkLabel": "Open Billing"
+      },
+      "security": {
+        "title": "Security & Workspace Isolation",
+        "summary": "Every workspace is strictly isolated at the database layer. Manage team invitations, project roles, audit logs, and connected OAuth applications in Settings.",
+        "linkLabel": "Manage Teams"
+      }
+    },
+    "search": "Search topics…",
+    "noMatch": "No topics match.",
+    "topics": "Topics",
+    "progress": "Topic {{current}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The address does not match any page.",
+    "goToDashboard": "Go to dashboard"
+  },
+  "projectPages": {
+    "ai": {
+      "boardDrafterTitle": "AI Work Item Drafter",
+      "boardDrafterPlaceholder": "Describe a task, story, or bug to draft…",
+      "deliveryRiskTitle": "AI Delivery Risk Scanner",
+      "backlogDrafterTitle": "AI Backlog Item Drafter",
+      "backlogDrafterPlaceholder": "Describe a backlog item to propose…",
+      "queryBuilderTitle": "AI Query Builder",
+      "queryBuilderPlaceholder": "e.g. All high priority bugs overdue this week",
+      "storyBreakdownTitle": "AI Story Breakdown (Propose Child Stories)",
+      "storyBreakdownPlaceholder": "Optional breakdown guidance…"
+    }
+  }
+}
