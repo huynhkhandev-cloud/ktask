@@ -1,0 +1,32 @@
+{
+  "trigger": "Search",
+  "title": "Search",
+  "description": "Find work by key or title, or describe what you need.",
+  "tabs": {
+    "quick": "Quick search",
+    "smart": "Smart search"
+  },
+  "quick": {
+    "placeholder": "Work item key, title or page name",
+    "pages": "Go to",
+    "items": "Work items",
+    "empty": "Nothing matches.",
+    "hint": "↑ ↓ to choose, Enter to open"
+  },
+  "smart": {
+    "project": "Project",
+    "prompt": "What are you looking for?",
+    "placeholder": "e.g. Overdue high priority bugs",
+    "run": "Search with AI",
+    "running": "AI is building the query…",
+    "noProject": "Create a project first to use smart search.",
+    "failed": "The search failed. Try wording it differently.",
+    "found_one": "{{count}} result",
+    "found_other": "{{count}} results",
+    "examples": [
+      "Unfinished high priority work",
+      "Bugs opened this week",
+      "Work nobody has picked up"
+    ]
+  }
+}

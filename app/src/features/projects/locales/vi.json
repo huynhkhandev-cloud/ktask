@@ -1,0 +1,258 @@
+{
+  "enums": {
+    "types": {
+      "Scrum": "Scrum",
+      "Kanban": "Kanban",
+      "Mixed": "Kết hợp"
+    },
+    "statuses": {
+      "Active": "Đang hoạt động",
+      "Archived": "Đã lưu trữ",
+      "Completed": "Đã hoàn thành"
+    },
+    "workflowCategories": {
+      "ToDo": "Cần làm",
+      "InProgress": "Đang thực hiện",
+      "Done": "Hoàn thành"
+    },
+    "roles": {
+      "ProjectOwner": "Chủ dự án",
+      "ProjectManager": "Quản lý dự án",
+      "ScrumMaster": "Scrum Master",
+      "Developer": "Lập trình viên",
+      "QAEngineer": "Kỹ sư QA",
+      "BusinessAnalyst": "Chuyên viên phân tích",
+      "Viewer": "Người xem",
+      "Guest": "Khách",
+      "Stakeholder": "Bên liên quan"
+    }
+  },
+  "list": {
+    "title": "Dự án",
+    "description": "Các dự án đang hoạt động và đã lưu trữ mà bạn có quyền truy cập.",
+    "projectGroupsButton": "Nhóm dự án",
+    "newProjectButton": "Dự án mới",
+    "filters": {
+      "searchAria": "Tìm kiếm dự án",
+      "searchPlaceholder": "Tìm theo mã hoặc tên…",
+      "statusAria": "Lọc theo trạng thái",
+      "allStatuses": "Tất cả trạng thái",
+      "typeAria": "Lọc theo phương pháp",
+      "allTypes": "Tất cả loại",
+      "groupAria": "Lọc theo nhóm dự án",
+      "allGroups": "Tất cả nhóm",
+      "ungrouped": "Chưa phân nhóm",
+      "membershipAria": "Lọc theo quyền tham gia",
+      "allVisible": "Tất cả dự án thấy được",
+      "myProjects": "Dự án của tôi"
+    },
+    "loadError": "Không thể tải danh sách dự án cho không gian làm việc này.",
+    "emptyTitle": "Không tìm thấy dự án phù hợp",
+    "emptyHintAdmin": "Hãy điều chỉnh bộ lọc hoặc tạo dự án mới để bắt đầu theo dõi tiến độ.",
+    "emptyHintMember": "Chưa có dự án nào khớp với bộ lọc này.",
+    "dateRange": {
+      "starts": "Bắt đầu {{date}}",
+      "due": "Hạn {{date}}"
+    },
+    "addTile": "Thêm dự án",
+    "emptyStart": "Mỗi dự án có bảng, backlog và sprint riêng.",
+    "statusLabel": "Trạng thái",
+    "groupLabel": "Nhóm"
+  },
+  "createDialog": {
+    "title": "Dự án mới",
+    "description": "Tạo quy trình mặc định 5 cột (Backlog, To Do, In Progress, Review, Done) và gán bạn làm Chủ dự án.",
+    "typeHints": {
+      "Scrum": "Bật Sprint, Story Points, Velocity, biểu đồ Burndown và theo dõi thay đổi phạm vi.",
+      "Kanban": "Luồng liên tục: tắt Sprint, bật Cycle/Lead Time, cảnh báo tồn đọng, Swimlanes và luồng khẩn cấp.",
+      "Mixed": "Kết hợp Sprint với chỉ số luồng công việc, cảnh báo tồn đọng và Swimlanes."
+    },
+    "errors": {
+      "createFailed": "Không thể tạo dự án.",
+      "nameRequired": "Tên dự án là bắt buộc.",
+      "keyInvalid": "Mã dự án phải gồm 1–10 chữ cái in hoa hoặc chữ số."
+    },
+    "fields": {
+      "name": "Tên dự án",
+      "namePlaceholder": "Nền tảng cốt lõi",
+      "key": "Mã",
+      "keyHint": "Cố định (1–10)",
+      "keyPlaceholder": "CORE",
+      "methodology": "Phương pháp",
+      "projectGroup": "Nhóm dự án",
+      "noGroup": "Không có nhóm",
+      "accentColor": "Màu nhấn",
+      "colorAria": "Màu {{color}}",
+      "customHexAria": "Mã màu hex tùy chỉnh",
+      "startDate": "Ngày bắt đầu",
+      "endDate": "Ngày kết thúc",
+      "description": "Mô tả",
+      "descriptionPlaceholder": "Mục tiêu, phạm vi hoặc mốc phát hành.",
+      "definitionOfDone": "Tiêu chí hoàn thành (DoD)",
+      "definitionOfDonePlaceholder": "Kiểm thử đạt, đã duyệt mã nguồn, đã cập nhật tài liệu."
+    },
+    "creating": "Đang tạo…",
+    "submit": "Tạo dự án",
+    "more": "Thêm lịch, mô tả và tiêu chí hoàn thành",
+    "less": "Ẩn bớt",
+    "preview": "Xem trước",
+    "untitled": "Dự án chưa đặt tên"
+  },
+  "groupsDialog": {
+    "title": "Nhóm dự án",
+    "description": "Sắp xếp dự án theo dòng sản phẩm, khách hàng hoặc chương trình.",
+    "errors": {
+      "createFailed": "Không thể tạo nhóm.",
+      "updateFailed": "Không thể cập nhật nhóm.",
+      "deleteFailed": "Không thể xóa nhóm."
+    },
+    "fields": {
+      "code": "Mã",
+      "codePlaceholder": "CORE",
+      "name": "Tên",
+      "namePlaceholder": "Nền tảng cốt lõi",
+      "color": "Màu"
+    },
+    "add": "Thêm",
+    "empty": "Chưa có nhóm dự án nào.",
+    "projectCount_one": "{{count}} dự án",
+    "projectCount_other": "{{count}} dự án",
+    "archive": "Lưu trữ",
+    "restore": "Khôi phục",
+    "deleteAria": "Xóa {{name}}"
+  },
+  "shell": {
+    "loading": "Đang tải dự án…",
+    "noAccess": "Bạn không có quyền truy cập dự án này.",
+    "notFound": "Không tìm thấy dự án.",
+    "backToProjects": "Quay lại danh sách dự án",
+    "allProjectsAria": "Tất cả dự án",
+    "settingsLink": "Cài đặt",
+    "navAria": "Điều hướng dự án",
+    "tabs": {
+      "board": "Bảng",
+      "backlog": "Backlog",
+      "issues": "Công việc",
+      "dependencies": "Phụ thuộc",
+      "queries": "Truy vấn",
+      "reports": "Báo cáo",
+      "wiki": "Wiki",
+      "tests": "Kiểm thử",
+      "workload": "Khối lượng",
+      "member-report": "Báo cáo thành viên",
+      "metrics": "Chỉ số",
+      "retrospectives": "Cải tiến",
+      "archived": "Lưu trữ",
+      "settings": "Cài đặt"
+    },
+    "more": "Thêm"
+  },
+  "settings": {
+    "noAccess": "Bạn cần quyền Chủ dự án hoặc Quản trị không gian làm việc để chỉnh sửa cài đặt dự án.",
+    "tabs": {
+      "general": "Chung",
+      "workflow": "Quy trình",
+      "labels": "Nhãn",
+      "members": "Thành viên",
+      "templates": "Mẫu",
+      "integrations": "Mã nguồn",
+      "webhooks": "Webhooks",
+      "automation": "Tự động hoá",
+      "audit": "Nhật ký",
+      "danger": "Vùng nguy hiểm"
+    },
+    "notices": {
+      "saved": "Đã lưu cài đặt dự án.",
+      "saveError": "Không thể lưu cài đặt.",
+      "iconUpdated": "Đã cập nhật biểu tượng dự án.",
+      "iconError": "Tải lên biểu tượng thất bại.",
+      "deleteError": "Không thể xóa dự án.",
+      "statusAdded": "Đã thêm trạng thái quy trình.",
+      "statusAddError": "Không thể thêm trạng thái.",
+      "statusReorderError": "Không thể sắp xếp lại trạng thái.",
+      "wipError": "Không thể cập nhật giới hạn WIP.",
+      "statusRemoved": "Đã xóa trạng thái quy trình.",
+      "statusDeleteError": "Không thể xóa trạng thái.",
+      "labelCreated": "Đã tạo nhãn.",
+      "labelCreateError": "Không thể tạo nhãn.",
+      "labelDeleteError": "Không thể xóa nhãn.",
+      "memberAdded": "Đã thêm thành viên vào dự án.",
+      "memberAddError": "Không thể thêm thành viên.",
+      "memberRoleError": "Không thể cập nhật vai trò.",
+      "memberRemoveError": "Không thể xóa thành viên."
+    },
+    "general": {
+      "heading": "Thông tin dự án",
+      "keyPermanent": "Mã <key>{{key}}</key> không thể thay đổi sau khi tạo.",
+      "uploading": "Đang tải lên…",
+      "uploadIcon": "Tải biểu tượng",
+      "status": "Trạng thái",
+      "deliveryToggles": "Tùy chọn vận hành",
+      "toggles": {
+        "storyPoints": "Story points",
+        "velocity": "Theo dõi velocity",
+        "burndown": "Biểu đồ burndown",
+        "scopeChangeDuringSprint": "Cho phép đổi phạm vi sprint",
+        "requireScopeChangeReason": "Bắt buộc lý do đổi phạm vi",
+        "cycleTime": "Cycle time",
+        "leadTime": "Lead time",
+        "agingAlerts": "Cảnh báo tồn đọng",
+        "swimlanes": "Swimlanes trên bảng",
+        "urgentLane": "Luồng khẩn cấp",
+        "unplannedWork": "Theo dõi việc phát sinh"
+      },
+      "sprintDurationDays": "Thời lượng sprint mặc định (ngày)",
+      "agingAlertDays": "Ngưỡng cảnh báo tồn đọng (ngày)",
+      "saving": "Đang lưu…",
+      "saveChanges": "Lưu thay đổi",
+      "dangerZone": "Vùng nguy hiểm",
+      "deleteDescription": "Xóa mềm dự án này và ẩn toàn bộ công việc liên quan. Nhập <key>{{key}}</key> để xác nhận.",
+      "confirmKeyAria": "Xác nhận mã dự án",
+      "deleteProject": "Xóa dự án",
+      "identity": "Nhận diện",
+      "delivery": "Cách làm việc",
+      "unsaved": "Có thay đổi chưa lưu",
+      "customColor": "Màu khác"
+    },
+    "workflow": {
+      "heading": "Quy trình · {{name}}",
+      "description": "Các cột ánh xạ tới nhóm Cần làm, Đang thực hiện hoặc Hoàn thành, phục vụ giới hạn WIP và theo dõi mở lại công việc.",
+      "wipLabel": "WIP",
+      "moveUpAria": "Di chuyển {{name}} lên",
+      "moveDownAria": "Di chuyển {{name}} xuống",
+      "deleteStatusAria": "Xóa {{name}}",
+      "newStatusLabel": "Trạng thái mới",
+      "newStatusPlaceholder": "Kiểm thử QA",
+      "categoryLabel": "Nhóm",
+      "colorLabel": "Màu",
+      "addButton": "Thêm",
+      "flowAria": "Thứ tự các trạng thái"
+    },
+    "labels": {
+      "heading": "Nhãn dự án",
+      "description": "Gắn nhãn công việc trên bảng và backlog.",
+      "nameLabel": "Tên nhãn",
+      "namePlaceholder": "backend",
+      "colorLabel": "Màu",
+      "addLabel": "Thêm nhãn",
+      "empty": "Chưa có nhãn nào.",
+      "deleteLabelAria": "Xóa nhãn {{name}}"
+    },
+    "members": {
+      "heading": "Thành viên dự án",
+      "description": "Chỉ có thể thêm thành viên đang hoạt động của không gian làm việc. Bắt buộc có ít nhất một Chủ dự án.",
+      "workspaceMemberLabel": "Thành viên không gian làm việc",
+      "selectMemberPlaceholder": "Chọn thành viên…",
+      "projectRoleLabel": "Vai trò trong dự án",
+      "addMember": "Thêm thành viên",
+      "roleForAria": "Vai trò của {{name}}",
+      "removeMemberAria": "Xóa {{name}}"
+    },
+    "nav": {
+      "label": "Mục cài đặt",
+      "project": "Dự án",
+      "connect": "Kết nối và tự động",
+      "system": "Hệ thống"
+    }
+  }
+}

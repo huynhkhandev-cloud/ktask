@@ -1,0 +1,258 @@
+{
+  "enums": {
+    "types": {
+      "Scrum": "Scrum",
+      "Kanban": "Kanban",
+      "Mixed": "Mixed"
+    },
+    "statuses": {
+      "Active": "Active",
+      "Archived": "Archived",
+      "Completed": "Completed"
+    },
+    "workflowCategories": {
+      "ToDo": "To Do",
+      "InProgress": "In Progress",
+      "Done": "Done"
+    },
+    "roles": {
+      "ProjectOwner": "Project Owner",
+      "ProjectManager": "Project Manager",
+      "ScrumMaster": "Scrum Master",
+      "Developer": "Developer",
+      "QAEngineer": "QA Engineer",
+      "BusinessAnalyst": "Business Analyst",
+      "Viewer": "Viewer",
+      "Guest": "Guest",
+      "Stakeholder": "Stakeholder"
+    }
+  },
+  "list": {
+    "title": "Projects",
+    "description": "Active and archived workspace streams you have access to.",
+    "projectGroupsButton": "Project groups",
+    "newProjectButton": "New project",
+    "filters": {
+      "searchAria": "Search projects",
+      "searchPlaceholder": "Search by key or name…",
+      "statusAria": "Filter by status",
+      "allStatuses": "All statuses",
+      "typeAria": "Filter by methodology",
+      "allTypes": "All types",
+      "groupAria": "Filter by project group",
+      "allGroups": "All groups",
+      "ungrouped": "Ungrouped",
+      "membershipAria": "Filter by membership",
+      "allVisible": "All visible",
+      "myProjects": "My projects"
+    },
+    "loadError": "Could not load projects for this workspace.",
+    "emptyTitle": "No matching projects",
+    "emptyHintAdmin": "Adjust your filters or create a new project to start tracking delivery.",
+    "emptyHintMember": "No projects match these filters yet.",
+    "dateRange": {
+      "starts": "Starts {{date}}",
+      "due": "Due {{date}}"
+    },
+    "addTile": "Add a project",
+    "emptyStart": "Each project has its own board, backlog and sprints.",
+    "statusLabel": "Status",
+    "groupLabel": "Groups"
+  },
+  "createDialog": {
+    "title": "New project",
+    "description": "Creates a default 5-column workflow (Backlog, To Do, In Progress, Review, Done) and assigns you as Project Owner.",
+    "typeHints": {
+      "Scrum": "Enables Sprints, Story Points, Velocity, Burndown, and Scope Change tracking.",
+      "Kanban": "Continuous flow: disables Sprints, enables Cycle/Lead Time, Aging Alerts, Swimlanes, and Urgent Lane.",
+      "Mixed": "Combines Sprints with flow metrics, Aging Alerts, and Swimlanes."
+    },
+    "errors": {
+      "createFailed": "Unable to create project.",
+      "nameRequired": "Project name is required.",
+      "keyInvalid": "Project key must be 1–10 uppercase letters or digits."
+    },
+    "fields": {
+      "name": "Project name",
+      "namePlaceholder": "Core Platform",
+      "key": "Key",
+      "keyHint": "Immutable (1–10)",
+      "keyPlaceholder": "CORE",
+      "methodology": "Methodology",
+      "projectGroup": "Project group",
+      "noGroup": "No group",
+      "accentColor": "Accent color",
+      "colorAria": "Color {{color}}",
+      "customHexAria": "Custom hex color",
+      "startDate": "Start date",
+      "endDate": "End date",
+      "description": "Description",
+      "descriptionPlaceholder": "Goals, scope, or release target.",
+      "definitionOfDone": "Definition of Done",
+      "definitionOfDonePlaceholder": "Tests passing, peer reviewed, documented."
+    },
+    "creating": "Creating…",
+    "submit": "Create project",
+    "more": "Add dates, description and done criteria",
+    "less": "Show less",
+    "preview": "Preview",
+    "untitled": "Untitled project"
+  },
+  "groupsDialog": {
+    "title": "Project groups",
+    "description": "Organize projects by product line, client, or program.",
+    "errors": {
+      "createFailed": "Could not create group.",
+      "updateFailed": "Could not update group.",
+      "deleteFailed": "Could not delete group."
+    },
+    "fields": {
+      "code": "Code",
+      "codePlaceholder": "CORE",
+      "name": "Name",
+      "namePlaceholder": "Core Platform",
+      "color": "Color"
+    },
+    "add": "Add",
+    "empty": "No project groups yet.",
+    "projectCount_one": "{{count}} project",
+    "projectCount_other": "{{count}} projects",
+    "archive": "Archive",
+    "restore": "Restore",
+    "deleteAria": "Delete {{name}}"
+  },
+  "shell": {
+    "loading": "Loading project…",
+    "noAccess": "You do not have access to this project.",
+    "notFound": "Project not found.",
+    "backToProjects": "Back to projects",
+    "allProjectsAria": "All projects",
+    "settingsLink": "Settings",
+    "navAria": "Project navigation",
+    "tabs": {
+      "board": "Board",
+      "backlog": "Backlog",
+      "issues": "Issues",
+      "dependencies": "Dependencies",
+      "queries": "Queries",
+      "reports": "Reports",
+      "wiki": "Wiki",
+      "tests": "Tests",
+      "workload": "Workload",
+      "member-report": "Member Report",
+      "metrics": "Metrics",
+      "retrospectives": "Retrospectives",
+      "archived": "Archived",
+      "settings": "Settings"
+    },
+    "more": "More"
+  },
+  "settings": {
+    "noAccess": "You need Project Owner or Workspace Admin access to edit project settings.",
+    "tabs": {
+      "general": "General",
+      "workflow": "Workflow",
+      "labels": "Labels",
+      "members": "Members",
+      "templates": "Templates",
+      "integrations": "Source code",
+      "webhooks": "Webhooks",
+      "automation": "Automation",
+      "audit": "Audit log",
+      "danger": "Danger zone"
+    },
+    "notices": {
+      "saved": "Project settings saved.",
+      "saveError": "Unable to save settings.",
+      "iconUpdated": "Project icon updated.",
+      "iconError": "Icon upload failed.",
+      "deleteError": "Unable to delete project.",
+      "statusAdded": "Workflow status added.",
+      "statusAddError": "Unable to add status.",
+      "statusReorderError": "Unable to reorder statuses.",
+      "wipError": "Unable to update WIP limit.",
+      "statusRemoved": "Workflow status removed.",
+      "statusDeleteError": "Unable to delete status.",
+      "labelCreated": "Label created.",
+      "labelCreateError": "Unable to create label.",
+      "labelDeleteError": "Unable to delete label.",
+      "memberAdded": "Project member added.",
+      "memberAddError": "Unable to add member.",
+      "memberRoleError": "Unable to update role.",
+      "memberRemoveError": "Unable to remove member."
+    },
+    "general": {
+      "heading": "Project details",
+      "keyPermanent": "Key <key>{{key}}</key> is permanent once created.",
+      "uploading": "Uploading…",
+      "uploadIcon": "Upload icon",
+      "status": "Status",
+      "deliveryToggles": "Delivery toggles",
+      "toggles": {
+        "storyPoints": "Story points",
+        "velocity": "Velocity tracking",
+        "burndown": "Burndown chart",
+        "scopeChangeDuringSprint": "Allow sprint scope change",
+        "requireScopeChangeReason": "Require scope reason",
+        "cycleTime": "Cycle time",
+        "leadTime": "Lead time",
+        "agingAlerts": "Aging alerts",
+        "swimlanes": "Board swimlanes",
+        "urgentLane": "Urgent lane",
+        "unplannedWork": "Track unplanned work"
+      },
+      "sprintDurationDays": "Default sprint duration (days)",
+      "agingAlertDays": "Aging alert threshold (days)",
+      "saving": "Saving…",
+      "saveChanges": "Save changes",
+      "dangerZone": "Danger zone",
+      "deleteDescription": "Soft-deletes this project and hides its work items. Type <key>{{key}}</key> to confirm.",
+      "confirmKeyAria": "Confirm project key",
+      "deleteProject": "Delete project",
+      "identity": "Identity",
+      "delivery": "How you work",
+      "unsaved": "You have unsaved changes",
+      "customColor": "Another colour"
+    },
+    "workflow": {
+      "heading": "Workflow · {{name}}",
+      "description": "Columns map to ToDo, InProgress, or Done categories and power board WIP limits and reopen tracking.",
+      "wipLabel": "WIP",
+      "moveUpAria": "Move {{name}} up",
+      "moveDownAria": "Move {{name}} down",
+      "deleteStatusAria": "Delete {{name}}",
+      "newStatusLabel": "New status",
+      "newStatusPlaceholder": "QA Testing",
+      "categoryLabel": "Category",
+      "colorLabel": "Color",
+      "addButton": "Add",
+      "flowAria": "Status order"
+    },
+    "labels": {
+      "heading": "Project labels",
+      "description": "Tag work items across the board and backlog.",
+      "nameLabel": "Label name",
+      "namePlaceholder": "backend",
+      "colorLabel": "Color",
+      "addLabel": "Add label",
+      "empty": "No labels created yet.",
+      "deleteLabelAria": "Delete label {{name}}"
+    },
+    "members": {
+      "heading": "Project members",
+      "description": "Only active workspace members can be added. At least one Project Owner is required.",
+      "workspaceMemberLabel": "Workspace member",
+      "selectMemberPlaceholder": "Select member…",
+      "projectRoleLabel": "Project role",
+      "addMember": "Add member",
+      "roleForAria": "Role for {{name}}",
+      "removeMemberAria": "Remove {{name}}"
+    },
+    "nav": {
+      "label": "Settings sections",
+      "project": "Project",
+      "connect": "Connect and automate",
+      "system": "System"
+    }
+  }
+}

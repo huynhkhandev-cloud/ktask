@@ -1,0 +1,32 @@
+{
+  "trigger": "Tìm kiếm",
+  "title": "Tìm kiếm",
+  "description": "Tìm công việc theo mã hoặc tên, hoặc mô tả điều bạn cần.",
+  "tabs": {
+    "quick": "Tìm nhanh",
+    "smart": "Tìm thông minh"
+  },
+  "quick": {
+    "placeholder": "Mã công việc, tiêu đề hoặc tên trang",
+    "pages": "Đi tới",
+    "items": "Công việc",
+    "empty": "Không có kết quả nào.",
+    "hint": "↑ ↓ để chọn, Enter để mở"
+  },
+  "smart": {
+    "project": "Dự án",
+    "prompt": "Bạn cần tìm gì?",
+    "placeholder": "VD: Lỗi ưu tiên cao đang quá hạn",
+    "run": "Tìm bằng AI",
+    "running": "AI đang tạo truy vấn…",
+    "noProject": "Hãy tạo một dự án trước để dùng tìm kiếm thông minh.",
+    "failed": "Không tìm được. Hãy thử diễn đạt khác.",
+    "found_one": "{{count}} kết quả",
+    "found_other": "{{count}} kết quả",
+    "examples": [
+      "Việc ưu tiên cao chưa xong",
+      "Lỗi mở trong tuần này",
+      "Việc chưa có người nhận"
+    ]
+  }
+}

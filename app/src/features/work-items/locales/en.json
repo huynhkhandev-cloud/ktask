@@ -1,0 +1,263 @@
+{
+  "actions": {
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "add": "Add",
+    "archive": "Archive",
+    "unarchive": "Unarchive",
+    "newItem": "New item"
+  },
+  "pointsShort": "{{points}} pt",
+  "types": {
+    "Epic": "Epic",
+    "Story": "Story",
+    "Task": "Task",
+    "Bug": "Bug",
+    "Subtask": "Subtask"
+  },
+  "priorities": {
+    "Critical": "Critical",
+    "High": "High",
+    "Medium": "Medium",
+    "Low": "Low"
+  },
+  "linkTypes": {
+    "Blocks": "Blocks",
+    "IsBlockedBy": "IsBlockedBy",
+    "RelatesTo": "RelatesTo",
+    "Duplicates": "Duplicates",
+    "IsDuplicatedBy": "IsDuplicatedBy"
+  },
+  "statusCategories": {
+    "ToDo": "ToDo",
+    "InProgress": "InProgress",
+    "Done": "Done"
+  },
+  "badges": {
+    "reopened": "Reopened {{count}}×"
+  },
+  "fields": {
+    "type": "Type",
+    "title": "Title",
+    "description": "Description",
+    "status": "Status",
+    "priority": "Priority",
+    "assignee": "Assignee",
+    "reporter": "Reporter",
+    "storyPoints": "Story points",
+    "estimateHours": "Estimate (hours)",
+    "estimateShort": "Estimate (h)",
+    "dueDate": "Due date",
+    "parent": "Parent",
+    "labels": "Labels",
+    "unassigned": "Unassigned",
+    "none": "None"
+  },
+  "filters": {
+    "searchPlaceholder": "Search key or title…",
+    "typeAria": "Filter by type",
+    "allTypes": "All types",
+    "priorityAria": "Filter by priority",
+    "allPriorities": "All priorities",
+    "assigneeAria": "Filter by assignee",
+    "allAssignees": "All assignees"
+  },
+  "myTasks": {
+    "title": "My Tasks",
+    "description": "Work items currently assigned to you across accessible workspace projects.",
+    "tabs": {
+      "all": "All",
+      "today": "Due today",
+      "overdue": "Overdue",
+      "noDate": "No due date"
+    },
+    "searchAria": "Search my tasks",
+    "priorityFilterAria": "Filter my tasks by priority",
+    "loadError": "Could not load your assigned tasks.",
+    "loading": "Loading tasks…",
+    "empty": "Nothing matches this view.",
+    "dueBadge": "Due {{date}}",
+    "upcoming": "Upcoming",
+    "noneTitle": "Your plate is clear",
+    "noneHint": "Work assigned to you will show up here.",
+    "browseProjects": "Browse projects",
+    "clearFilters": "Clear filters",
+    "emptyTabs": {
+      "today": {
+        "title": "An easy day",
+        "hint": "Nothing is due today."
+      },
+      "overdue": {
+        "title": "Nothing is late",
+        "hint": "You are on schedule."
+      },
+      "noDate": {
+        "title": "Everything has a date",
+        "hint": "No work is missing a due date."
+      }
+    }
+  },
+  "archived": {
+    "loading": "Loading archived items…",
+    "empty": "No archived work items in this project.",
+    "archivedAt": "Archived {{date}}",
+    "search": "Search by key or title…",
+    "searchAria": "Search archived items",
+    "count": "{{count}} archived items",
+    "noMatch": "Nothing matches.",
+    "hint": "Archived items are kept off the board and backlog. Restore them any time.",
+    "goToBoard": "Back to the board"
+  },
+  "backlog": {
+    "searchAria": "Search backlog",
+    "searchPlaceholder": "Filter backlog items…",
+    "newEpic": "New Epic",
+    "addChild": "Child",
+    "expandChildrenAria": "Expand children",
+    "collapseChildrenAria": "Collapse children",
+    "loading": "Loading backlog…",
+    "empty": "No work items in the backlog yet."
+  },
+  "board": {
+    "searchAria": "Filter board items",
+    "loading": "Loading board…",
+    "emptyColumn": "No items",
+    "addItemToColumnAria": "Add item to {{name}}",
+    "moveItemAria": "Move {{key}}",
+    "moveToStatus": "Move → {{status}}",
+    "moveError": "Unable to move item."
+  },
+  "dependencies": {
+    "loading": "Loading dependencies…",
+    "empty": "No work item links or blockers recorded in this project.",
+    "all": "All",
+    "filterAria": "Filter by link type",
+    "emptyTitle": "No dependencies yet",
+    "graphAria": "Dependency graph",
+    "legendBlocks": "Blocks (from the blocker to the blocked)",
+    "legendOther": "Related or duplicate",
+    "dragHint": "Drag the dot on a work item onto another to link them. Click a line to remove it.",
+    "connectFrom": "Link from {{key}}",
+    "pickTarget": "Pick the work item to link with {{key}}.",
+    "choose": "{{from}} → {{to}}: which link?",
+    "remove": "Remove link",
+    "cancel": "Cancel",
+    "linkError": "Could not save the link. These two items may already be linked."
+  },
+  "issues": {
+    "priorityFilterAria": "Filter bugs by priority",
+    "reportBug": "Report bug",
+    "loading": "Loading issues…",
+    "empty": "No open bugs in this project.",
+    "reportFirst": "Report the first bug",
+    "searchPlaceholder": "Search bugs by key or title…",
+    "searchAria": "Search bugs",
+    "all": "All",
+    "statusFilterAria": "Filter by status",
+    "allStatuses": "All statuses",
+    "noMatch": "No bugs match these filters.",
+    "assignError": "Could not assign the work item."
+  },
+  "form": {
+    "title": "Create work item",
+    "projectSubtitle": "Project {{key}} · {{name}}",
+    "titleRequired": "Title is required.",
+    "createError": "Unable to create work item.",
+    "titlePlaceholder": "Concise summary of the work…",
+    "definitionOfDoneHint": "Definition of Done: {{dod}}",
+    "descriptionPlaceholder": "Context, acceptance criteria, or reproduction steps…",
+    "storyPointsPlaceholder": "e.g. 3",
+    "estimatePlaceholder": "e.g. 4",
+    "currentUser": "Current user",
+    "inheritReporter": "Inherit reporter from parent",
+    "creating": "Creating…",
+    "submit": "Create work item"
+  },
+  "detail": {
+    "loading": "Loading work item…",
+    "notFound": "Work item not found.",
+    "backToBoard": "Back to board",
+    "archivedBadge": "Archived",
+    "writeTab": "Write",
+    "previewTab": "Preview",
+    "noDescription": "No description yet.",
+    "descriptionPlaceholder": "Add context, specs, or acceptance criteria…",
+    "saveText": "Save text",
+    "inheritedFrom": "Inherited from {{key}}",
+    "inheritFromParent": "Inherit from parent",
+    "noLabels": "No project labels.",
+    "notices": {
+      "updated": "Work item updated.",
+      "restored": "Work item restored.",
+      "archived": "Work item archived.",
+      "childAdded": "Child item added.",
+      "linkAdded": "Dependency link added.",
+      "timeLogged": "Time logged.",
+      "timeLoggedToast": "Time logged"
+    },
+    "errors": {
+      "update": "Unable to update work item.",
+      "status": "Unable to change status.",
+      "labels": "Unable to update labels.",
+      "archive": "Archive action failed.",
+      "delete": "Delete failed.",
+      "addChild": "Unable to add child item.",
+      "addLink": "Unable to add link.",
+      "logTime": "Unable to log time."
+    },
+    "children": {
+      "heading": "Child items ({{count}})",
+      "empty": "No child items yet.",
+      "inputAria": "New child title",
+      "inputPlaceholder": "Add {{type}} title…"
+    },
+    "links": {
+      "heading": "Links & dependencies ({{count}})",
+      "empty": "No linked work items.",
+      "removeAria": "Remove link",
+      "typeAria": "Link type",
+      "searchAria": "Search work item to link",
+      "searchPlaceholder": "Search key or title (min 2 chars)…",
+      "submit": "Link"
+    },
+    "timeLogs": {
+      "heading": "Time logs",
+      "spentSummary": "{{spent}}h spent",
+      "spentWithEstimate": "{{spent}}h spent / {{estimate}}h est.",
+      "hoursLabel": "Hours",
+      "hoursPlaceholder": "Hours",
+      "noteAria": "Work note",
+      "notePlaceholder": "What did you work on?",
+      "submit": "Log time",
+      "empty": "No time logged yet.",
+      "hoursValue": "{{hours}}h",
+      "deleteAria": "Delete time log"
+    },
+    "reopenHistory": {
+      "heading": "Reopen history ({{count}})",
+      "entry": "<actor>{{actor}}</actor> moved from <from>{{from}}</from> to <to>{{to}}</to>"
+    },
+    "meta": {
+      "category": "Category: {{category}}",
+      "created": "Created: {{date}}",
+      "updated": "Updated: {{date}}"
+    },
+    "edit": "Edit",
+    "properties": "Properties"
+  },
+  "templates": {
+    "title": "Work item templates",
+    "description": "Pre-fills the description when someone creates a work item of this type.",
+    "typeLabel": "Work item type",
+    "bodyLabel": "Markdown template body",
+    "bodyPlaceholder": "## Context\n\n## Acceptance Criteria\n- [ ] ...",
+    "reset": "Reset template",
+    "save": "Save template",
+    "saving": "Saving…",
+    "saved": "{{type}} template saved.",
+    "saveError": "Unable to save template.",
+    "cleared": "{{type}} template cleared.",
+    "resetError": "Unable to reset template."
+  },
+  "assignAria": "Assign {{key}} to"
+}

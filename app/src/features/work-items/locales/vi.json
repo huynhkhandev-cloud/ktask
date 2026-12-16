@@ -1,0 +1,263 @@
+{
+  "actions": {
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "add": "Thêm",
+    "archive": "Lưu trữ",
+    "unarchive": "Khôi phục",
+    "newItem": "Tạo hạng mục"
+  },
+  "pointsShort": "{{points}} điểm",
+  "types": {
+    "Epic": "Epic",
+    "Story": "Story",
+    "Task": "Công việc",
+    "Bug": "Lỗi",
+    "Subtask": "Công việc con"
+  },
+  "priorities": {
+    "Critical": "Nghiêm trọng",
+    "High": "Cao",
+    "Medium": "Trung bình",
+    "Low": "Thấp"
+  },
+  "linkTypes": {
+    "Blocks": "Chặn",
+    "IsBlockedBy": "Bị chặn bởi",
+    "RelatesTo": "Liên quan đến",
+    "Duplicates": "Trùng lặp với",
+    "IsDuplicatedBy": "Bị trùng lặp bởi"
+  },
+  "statusCategories": {
+    "ToDo": "Cần làm",
+    "InProgress": "Đang thực hiện",
+    "Done": "Hoàn thành"
+  },
+  "badges": {
+    "reopened": "Mở lại {{count}} lần"
+  },
+  "fields": {
+    "type": "Loại",
+    "title": "Tiêu đề",
+    "description": "Mô tả",
+    "status": "Trạng thái",
+    "priority": "Độ ưu tiên",
+    "assignee": "Người thực hiện",
+    "reporter": "Người báo cáo",
+    "storyPoints": "Story points",
+    "estimateHours": "Ước lượng (giờ)",
+    "estimateShort": "Ước lượng (giờ)",
+    "dueDate": "Hạn chót",
+    "parent": "Hạng mục cha",
+    "labels": "Nhãn",
+    "unassigned": "Chưa giao",
+    "none": "Không có"
+  },
+  "filters": {
+    "searchPlaceholder": "Tìm theo mã hoặc tiêu đề…",
+    "typeAria": "Lọc theo loại",
+    "allTypes": "Tất cả loại",
+    "priorityAria": "Lọc theo độ ưu tiên",
+    "allPriorities": "Tất cả độ ưu tiên",
+    "assigneeAria": "Lọc theo người thực hiện",
+    "allAssignees": "Tất cả người thực hiện"
+  },
+  "myTasks": {
+    "title": "Việc của tôi",
+    "description": "Các hạng mục công việc đang giao cho bạn trên tất cả dự án bạn có quyền truy cập.",
+    "tabs": {
+      "all": "Tất cả",
+      "today": "Hạn hôm nay",
+      "overdue": "Quá hạn",
+      "noDate": "Không có hạn"
+    },
+    "searchAria": "Tìm trong việc của tôi",
+    "priorityFilterAria": "Lọc việc của tôi theo độ ưu tiên",
+    "loadError": "Không thể tải danh sách công việc được giao.",
+    "loading": "Đang tải công việc…",
+    "empty": "Không có công việc nào khớp bộ lọc này.",
+    "dueBadge": "Hạn {{date}}",
+    "upcoming": "Sắp tới",
+    "noneTitle": "Bạn đang rảnh tay",
+    "noneHint": "Công việc được giao cho bạn sẽ xuất hiện ở đây.",
+    "browseProjects": "Xem dự án",
+    "clearFilters": "Xoá bộ lọc",
+    "emptyTabs": {
+      "today": {
+        "title": "Hôm nay thảnh thơi",
+        "hint": "Không có việc nào đến hạn trong hôm nay."
+      },
+      "overdue": {
+        "title": "Không trễ hạn nào",
+        "hint": "Bạn đang đúng tiến độ."
+      },
+      "noDate": {
+        "title": "Việc nào cũng có hạn",
+        "hint": "Không có công việc nào thiếu ngày đến hạn."
+      }
+    }
+  },
+  "archived": {
+    "loading": "Đang tải các hạng mục đã lưu trữ…",
+    "empty": "Không có hạng mục công việc nào được lưu trữ trong dự án này.",
+    "archivedAt": "Đã lưu trữ {{date}}",
+    "search": "Tìm theo mã hoặc tiêu đề…",
+    "searchAria": "Tìm trong mục đã lưu trữ",
+    "count": "{{count}} hạng mục đã lưu trữ",
+    "noMatch": "Không có hạng mục nào khớp.",
+    "hint": "Hạng mục đã lưu trữ được cất khỏi bảng và backlog. Khôi phục bất cứ lúc nào.",
+    "goToBoard": "Về bảng công việc"
+  },
+  "backlog": {
+    "searchAria": "Tìm kiếm backlog",
+    "searchPlaceholder": "Lọc hạng mục backlog…",
+    "newEpic": "Tạo Epic",
+    "addChild": "Mục con",
+    "expandChildrenAria": "Mở rộng mục con",
+    "collapseChildrenAria": "Thu gọn mục con",
+    "loading": "Đang tải backlog…",
+    "empty": "Chưa có hạng mục công việc nào trong backlog."
+  },
+  "board": {
+    "searchAria": "Lọc hạng mục trên bảng",
+    "loading": "Đang tải bảng…",
+    "emptyColumn": "Không có hạng mục",
+    "addItemToColumnAria": "Thêm hạng mục vào {{name}}",
+    "moveItemAria": "Di chuyển {{key}}",
+    "moveToStatus": "Chuyển → {{status}}",
+    "moveError": "Không thể di chuyển hạng mục."
+  },
+  "dependencies": {
+    "loading": "Đang tải liên kết phụ thuộc…",
+    "empty": "Chưa có liên kết hoặc hạng mục chặn nào được ghi nhận trong dự án này.",
+    "all": "Tất cả",
+    "filterAria": "Lọc theo loại liên kết",
+    "emptyTitle": "Chưa có phụ thuộc nào",
+    "graphAria": "Đồ thị phụ thuộc",
+    "legendBlocks": "Chặn (đi từ việc chặn đến việc bị chặn)",
+    "legendOther": "Liên quan hoặc trùng lặp",
+    "dragHint": "Kéo chấm tròn bên phải một công việc sang công việc khác để nối. Bấm vào đường nối để xoá.",
+    "connectFrom": "Nối từ {{key}}",
+    "pickTarget": "Chọn công việc để nối với {{key}}.",
+    "choose": "{{from}} → {{to}}: loại liên kết nào?",
+    "remove": "Xoá liên kết",
+    "cancel": "Huỷ",
+    "linkError": "Không lưu được liên kết. Có thể hai công việc này đã được nối."
+  },
+  "issues": {
+    "priorityFilterAria": "Lọc lỗi theo độ ưu tiên",
+    "reportBug": "Báo lỗi",
+    "loading": "Đang tải danh sách lỗi…",
+    "empty": "Không có lỗi nào đang mở trong dự án này.",
+    "reportFirst": "Báo lỗi đầu tiên",
+    "searchPlaceholder": "Tìm lỗi theo mã hoặc tiêu đề…",
+    "searchAria": "Tìm lỗi",
+    "all": "Tất cả",
+    "statusFilterAria": "Lọc theo trạng thái",
+    "allStatuses": "Mọi trạng thái",
+    "noMatch": "Không có lỗi nào khớp bộ lọc.",
+    "assignError": "Không giao được công việc."
+  },
+  "form": {
+    "title": "Tạo hạng mục công việc",
+    "projectSubtitle": "Dự án {{key}} · {{name}}",
+    "titleRequired": "Vui lòng nhập tiêu đề.",
+    "createError": "Không thể tạo hạng mục công việc.",
+    "titlePlaceholder": "Tóm tắt ngắn gọn nội dung công việc…",
+    "definitionOfDoneHint": "Định nghĩa hoàn thành: {{dod}}",
+    "descriptionPlaceholder": "Bối cảnh, tiêu chí nghiệm thu hoặc các bước tái hiện…",
+    "storyPointsPlaceholder": "vd. 3",
+    "estimatePlaceholder": "vd. 4",
+    "currentUser": "Người dùng hiện tại",
+    "inheritReporter": "Kế thừa người báo cáo từ hạng mục cha",
+    "creating": "Đang tạo…",
+    "submit": "Tạo hạng mục công việc"
+  },
+  "detail": {
+    "loading": "Đang tải hạng mục công việc…",
+    "notFound": "Không tìm thấy hạng mục công việc.",
+    "backToBoard": "Quay lại bảng",
+    "archivedBadge": "Đã lưu trữ",
+    "writeTab": "Soạn thảo",
+    "previewTab": "Xem trước",
+    "noDescription": "Chưa có mô tả.",
+    "descriptionPlaceholder": "Thêm bối cảnh, đặc tả hoặc tiêu chí nghiệm thu…",
+    "saveText": "Lưu nội dung",
+    "inheritedFrom": "Kế thừa từ {{key}}",
+    "inheritFromParent": "Kế thừa từ hạng mục cha",
+    "noLabels": "Dự án chưa có nhãn nào.",
+    "notices": {
+      "updated": "Đã cập nhật hạng mục công việc.",
+      "restored": "Đã khôi phục hạng mục công việc.",
+      "archived": "Đã lưu trữ hạng mục công việc.",
+      "childAdded": "Đã thêm hạng mục con.",
+      "linkAdded": "Đã thêm liên kết phụ thuộc.",
+      "timeLogged": "Đã ghi nhận thời gian.",
+      "timeLoggedToast": "Đã ghi nhận thời gian"
+    },
+    "errors": {
+      "update": "Không thể cập nhật hạng mục công việc.",
+      "status": "Không thể thay đổi trạng thái.",
+      "labels": "Không thể cập nhật nhãn.",
+      "archive": "Thao tác lưu trữ thất bại.",
+      "delete": "Xóa thất bại.",
+      "addChild": "Không thể thêm hạng mục con.",
+      "addLink": "Không thể thêm liên kết.",
+      "logTime": "Không thể ghi nhận thời gian."
+    },
+    "children": {
+      "heading": "Hạng mục con ({{count}})",
+      "empty": "Chưa có hạng mục con nào.",
+      "inputAria": "Tiêu đề hạng mục con mới",
+      "inputPlaceholder": "Thêm tiêu đề {{type}}…"
+    },
+    "links": {
+      "heading": "Liên kết & phụ thuộc ({{count}})",
+      "empty": "Chưa có hạng mục công việc liên kết.",
+      "removeAria": "Xóa liên kết",
+      "typeAria": "Loại liên kết",
+      "searchAria": "Tìm hạng mục công việc để liên kết",
+      "searchPlaceholder": "Tìm theo mã hoặc tiêu đề (tối thiểu 2 ký tự)…",
+      "submit": "Liên kết"
+    },
+    "timeLogs": {
+      "heading": "Ghi nhận thời gian",
+      "spentSummary": "Đã dùng {{spent}} giờ",
+      "spentWithEstimate": "Đã dùng {{spent}} giờ / ước lượng {{estimate}} giờ",
+      "hoursLabel": "Số giờ",
+      "hoursPlaceholder": "Số giờ",
+      "noteAria": "Ghi chú công việc",
+      "notePlaceholder": "Bạn đã làm gì?",
+      "submit": "Ghi nhận",
+      "empty": "Chưa có thời gian nào được ghi nhận.",
+      "hoursValue": "{{hours}} giờ",
+      "deleteAria": "Xóa bản ghi thời gian"
+    },
+    "reopenHistory": {
+      "heading": "Lịch sử mở lại ({{count}})",
+      "entry": "<actor>{{actor}}</actor> đã chuyển từ <from>{{from}}</from> sang <to>{{to}}</to>"
+    },
+    "meta": {
+      "category": "Nhóm trạng thái: {{category}}",
+      "created": "Ngày tạo: {{date}}",
+      "updated": "Cập nhật: {{date}}"
+    },
+    "edit": "Sửa",
+    "properties": "Thuộc tính"
+  },
+  "templates": {
+    "title": "Mẫu hạng mục công việc",
+    "description": "Tự động điền sẵn phần mô tả khi có người tạo hạng mục thuộc loại này.",
+    "typeLabel": "Loại hạng mục công việc",
+    "bodyLabel": "Nội dung mẫu Markdown",
+    "bodyPlaceholder": "## Bối cảnh\n\n## Tiêu chí nghiệm thu\n- [ ] ...",
+    "reset": "Đặt lại mẫu",
+    "save": "Lưu mẫu",
+    "saving": "Đang lưu…",
+    "saved": "Đã lưu mẫu {{type}}.",
+    "saveError": "Không thể lưu mẫu.",
+    "cleared": "Đã xóa mẫu {{type}}.",
+    "resetError": "Không thể đặt lại mẫu."
+  },
+  "assignAria": "Giao {{key}} cho"
+}
