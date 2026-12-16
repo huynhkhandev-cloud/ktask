@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+test-results/
+playwright-report/
+
+# Local only: legacy reference code, notes, scratch output
+base/
+mail.txt
+.claude/
+coverage-all/
+dist-ssr/
+/api/data/

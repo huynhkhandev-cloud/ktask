@@ -1,0 +1,29 @@
+{
+  "name": "ktask",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "api",
+    "app"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build:contracts": "npm run build -w @ktask/contracts",
+    "dev:api": "npm run build:contracts && npm run start:dev -w api",
+    "dev:app": "npm run build:contracts && npm run dev -w app",
+    "build": "npm run build:contracts && npm run build -w api -w app",
+    "lint": "npm run lint -w api -w app",
+    "typecheck": "npm run build:contracts && npm run typecheck -w api -w app",
+    "test": "npm run build:contracts && npm run test -w @ktask/contracts -w api -w app",
+    "test:e2e": "npm run build:contracts && npm run test:e2e -w api",
+    "check:deps": "depcruise api/src app/src packages/contracts/src --config .dependency-cruiser.cjs",
+    "check": "npm run lint && npm run typecheck && npm run check:deps && npm test && npm run build",
+    "test:browser": "npm run build:contracts && npm run test:browser -w app"
+  },
+  "devDependencies": {
+    "dependency-cruiser": "^18.9.1",
+    "typescript": "~6.0.3"
+  }
+}
