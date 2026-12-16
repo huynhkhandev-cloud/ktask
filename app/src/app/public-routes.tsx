@@ -1,3 +1,6 @@
+// Loaded with the main bundle so the prerendered pages are styled before any lazy chunk.
+import '../shared/ui/glass/glass.css'
+import '../features/marketing/marketing.css'
 import type { ComponentType } from 'react'
 import type { RouteObject } from 'react-router'
 

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Glass } from '../../../shared/ui/glass/glass'
+import { Glass } from './glass'
 
 export function MacWindow({
   title,

@@ -14,7 +14,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
-SHOTS = ROOT / "app/src/features/landing/assets"
+SHOTS = ROOT / "app/src/assets/screens"
 LUCIDE = ROOT / "node_modules/lucide-react/dist/esm/icons"
 
 W = 1200

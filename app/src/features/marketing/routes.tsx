@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router'
 import { Seo } from '../../seo/seo'
 import { MarketingLayout } from './components/marketing-layout'
 import { PageHero } from './components/page-hero'
+import { CTA_GLASS } from './components/styles'
 import { findPost } from './content/blog'
 import {
   BLOG_META,
@@ -30,7 +31,7 @@ function MissingPage() {
         title="Không tìm thấy trang này"
         lead="Đường dẫn có thể đã đổi hoặc không còn tồn tại."
         actions={
-          <Link to="/" className="inline-flex h-12 items-center rounded-full border border-line px-7 text-sm font-semibold hover:bg-surface-muted">
+          <Link to="/" className={CTA_GLASS}>
             Về trang chủ
           </Link>
         }

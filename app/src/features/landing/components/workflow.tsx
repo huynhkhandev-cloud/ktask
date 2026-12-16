@@ -1,10 +1,10 @@
 import { type MotionValue, motion, useReducedMotion, useScroll, useSpring, useTransform } from 'motion/react'
 import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import backlogShot from '../assets/backlog.jpg'
-import boardShot from '../assets/board.jpg'
-import dashboardShot from '../assets/dashboard.jpg'
-import { MacWindow } from './mac-window'
+import backlogShot from '../../../assets/screens/backlog.jpg'
+import boardShot from '../../../assets/screens/board.jpg'
+import dashboardShot from '../../../assets/screens/dashboard.jpg'
+import { MacWindow } from '../../../shared/ui/glass/mac-window'
 
 const STEPS = [
   { id: 'plan', image: backlogShot },

@@ -1,0 +1,69 @@
+/*
+ * Motion for the public content pages. CSS only, so the prerendered HTML is
+ * complete and readable before (and without) any script.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .mk-word {
+    display: inline-block;
+    animation: mk-condense 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .mk-rise {
+    animation: mk-condense 0.7s 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  /* Scroll-linked reveal; browsers without view timelines just show the block. */
+  @supports (animation-timeline: view()) {
+    .mk-reveal {
+      animation: mk-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+@keyframes mk-condense {
+  from {
+    opacity: 0;
+    translate: 0 32px;
+    filter: blur(12px);
+  }
+}
+@keyframes mk-reveal {
+  from {
+    opacity: 0;
+    translate: 0 60px;
+    scale: 0.94;
+  }
+}
+
+/* A slowly turning rim of brand light around the recommended plan. */
+@property --mk-rim-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+.mk-rim {
+  padding: 2px;
+  border-radius: 30px;
+  background: conic-gradient(from var(--mk-rim-angle), #ff4b0b, #ffb547, #2f7cf6, #14b8a6, #ff4b0b);
+  box-shadow: 0 18px 40px -18px rgb(255 75 11 / 0.6);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mk-rim {
+    animation: mk-rim 4s linear infinite;
+  }
+}
+@keyframes mk-rim {
+  to {
+    --mk-rim-angle: 360deg;
+  }
+}
+
+.mk-ghost {
+  color: transparent;
+  -webkit-text-stroke: 1.5px color-mix(in srgb, var(--text) 16%, transparent);
+}
+.mk-faq summary::-webkit-details-marker {
+  display: none;
+}
+.mk-faq[open] .mk-faq-icon {
+  rotate: 45deg;
+}

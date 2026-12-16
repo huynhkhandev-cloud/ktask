@@ -1,11 +1,11 @@
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from 'motion/react'
 import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import dashboardShot from '../assets/dashboard.jpg'
+import dashboardShot from '../../../assets/screens/dashboard.jpg'
 import { KworksBadge } from './kworks-badge'
 import { FloatingNotes } from './floating-notes'
 import { PrimaryLink } from '../../../shared/ui/glass/links'
-import { MacWindow } from './mac-window'
+import { MacWindow } from '../../../shared/ui/glass/mac-window'
 
 export function Hero({ signedIn }: { signedIn: boolean }) {
   const reduce = useReducedMotion()
