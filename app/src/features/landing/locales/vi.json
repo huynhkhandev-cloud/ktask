@@ -1,0 +1,106 @@
+{
+  "cta": {
+    "create": "Tạo tài khoản",
+    "open": "Mở Ktask",
+    "tour": "Xem cách hoạt động"
+  },
+  "hero": {
+    "title": "Giao đúng sprint bạn đã lên kế hoạch.",
+    "subtitle": "Backlog, bảng việc, kiểm thử và wiki trong một workspace, tiếng Việt hoặc tiếng Anh."
+  },
+  "windows": {
+    "dashboard": "Tổng quan",
+    "dashboardAlt": "Trang tổng quan Ktask với dự án đang chạy và việc được giao"
+  },
+  "workflow": {
+    "title": "Một sprint, từ ước lượng đầu tiên đến khi xong.",
+    "plan": {
+      "title": "Lên kế hoạch",
+      "body": "Ước lượng backlog, đặt mục tiêu sprint và chỉ nhận phần việc đội làm nổi.",
+      "alt": "Backlog của sprint với độ ưu tiên và story point"
+    },
+    "build": {
+      "title": "Thực hiện",
+      "body": "Kéo thả công việc trên bảng. Đồng đội thấy ngay từng thay đổi.",
+      "alt": "Bảng Kanban với thẻ ở các cột cần làm, đang làm và đang duyệt"
+    },
+    "follow": {
+      "title": "Theo dõi",
+      "body": "Đầu ngày, ai cũng biết việc nào của mình và việc gì tiếp theo.",
+      "alt": "Trang tổng quan cá nhân liệt kê việc gần đây"
+    }
+  },
+  "features": {
+    "title": "Mọi thứ đội cần giữ cạnh công việc.",
+    "tests": {
+      "title": "Quản lý kiểm thử",
+      "body": "Viết test case ngay cạnh story, chạy thử và mở bug từ kết quả thất bại."
+    },
+    "wiki": {
+      "title": "Wiki",
+      "body": "Quyết định và hướng dẫn vận hành nằm cạnh đúng dự án của chúng."
+    },
+    "reports": {
+      "title": "Truy vấn và báo cáo",
+      "body": "Lưu bộ lọc một lần, rồi biến nó thành biểu đồ hoặc bảng tính."
+    },
+    "metrics": {
+      "title": "Chỉ số và mục tiêu",
+      "body": "Tạo KPI từ công việc hoặc kết quả kiểm thử và thấy ngay khi lệch mục tiêu."
+    },
+    "automation": {
+      "title": "Tự động hoá và webhook",
+      "body": "Chuyển trạng thái, báo cho người liên quan và gọi dịch vụ của bạn khi công việc thay đổi."
+    },
+    "ai": {
+      "title": "Trợ lý AI",
+      "body": "Soạn tiêu chí nghiệm thu, tách epic hoặc tóm tắt sprint. Bạn xem lại trước khi lưu."
+    }
+  },
+  "agents": {
+    "title": "Trợ lý AI của bạn cũng làm được backlog.",
+    "body": "Máy chủ MCP tích hợp cấp cho trợ lý lập trình hơn 60 công cụ, giới hạn theo quyền bạn cho phép."
+  },
+  "closing": {
+    "title": "Mang sprint tiếp theo sang đây.",
+    "body": "Tạo tài khoản, rồi vào workspace của đội bằng lời mời."
+  },
+  "notes": {
+    "bug": {
+      "title": "PAY-3 chuyển sang Đang làm",
+      "body": "Làm tròn lệch trên hoá đơn tính theo tỉ lệ"
+    },
+    "review": {
+      "title": "PAY-2 chờ duyệt",
+      "body": "Kiểm tra chữ ký webhook"
+    },
+    "sprint": {
+      "title": "Sprint 14 đang chạy",
+      "body": "Đưa thanh toán VietQR lên môi trường thật"
+    },
+    "test": {
+      "title": "Test case bị lỗi",
+      "body": "Mở bug ngay từ kết quả chạy"
+    }
+  },
+  "manifesto": "Công việc, kiểm thử, tài liệu và chỉ số không còn nằm rải rác ở bốn nơi. Cả đội nhìn cùng một sprint, và ai cũng biết bước tiếp theo.",
+  "ecosystem": {
+    "badge": "Thuộc hệ sinh thái Kworks",
+    "title": "Ktask là một phần của hệ sinh thái Kworks.",
+    "body": "Kworks nối hai hành trình nghề nghiệp, của doanh nghiệp và của ứng viên. Ktask lo phần còn lại: nơi đội ngũ làm việc mỗi ngày.",
+    "visit": "Khám phá Kworks",
+    "here": "Bạn đang ở đây",
+    "jobs": {
+      "title": "Jobs",
+      "body": "Dành cho doanh nghiệp."
+    },
+    "ktask": {
+      "title": "Ktask",
+      "body": "Quản lý công việc cho đội phát triển."
+    },
+    "kjobs": {
+      "title": "Kjobs",
+      "body": "Dành cho ứng viên."
+    }
+  }
+}

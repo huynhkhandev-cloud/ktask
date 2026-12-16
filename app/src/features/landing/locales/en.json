@@ -1,0 +1,106 @@
+{
+  "cta": {
+    "create": "Create account",
+    "open": "Open Ktask",
+    "tour": "See how it works"
+  },
+  "hero": {
+    "title": "Ship the sprint you actually planned.",
+    "subtitle": "Backlog, board, tests and wiki in one workspace, in Vietnamese or English."
+  },
+  "windows": {
+    "dashboard": "Dashboard",
+    "dashboardAlt": "Ktask dashboard showing active projects and assigned tasks"
+  },
+  "workflow": {
+    "title": "One sprint, from first estimate to done.",
+    "plan": {
+      "title": "Plan",
+      "body": "Size the backlog, set a sprint goal and pull in only what the team can carry.",
+      "alt": "Sprint backlog with priorities and story points"
+    },
+    "build": {
+      "title": "Build",
+      "body": "Drag work across the board. Teammates see every move as it happens.",
+      "alt": "Kanban board with cards in To Do, In Progress and In Review"
+    },
+    "follow": {
+      "title": "Follow up",
+      "body": "Everyone starts the day knowing what is theirs and what is next.",
+      "alt": "Personal dashboard listing recent tasks"
+    }
+  },
+  "features": {
+    "title": "Everything the team keeps around the work.",
+    "tests": {
+      "title": "Test management",
+      "body": "Write test cases next to the story, run them, and open a bug from a failed result."
+    },
+    "wiki": {
+      "title": "Wiki",
+      "body": "Decisions and runbooks live beside the project they belong to."
+    },
+    "reports": {
+      "title": "Queries and reports",
+      "body": "Save a filter once, then turn it into a chart or a spreadsheet."
+    },
+    "metrics": {
+      "title": "Metrics and goals",
+      "body": "Define a KPI from work items or test results and see when it drifts off target."
+    },
+    "automation": {
+      "title": "Automation and webhooks",
+      "body": "Move items, notify people and call your own services when work changes."
+    },
+    "ai": {
+      "title": "AI assists",
+      "body": "Draft acceptance criteria, split an epic or summarize a sprint. You review before anything is saved."
+    }
+  },
+  "agents": {
+    "title": "Your agents can work the backlog too.",
+    "body": "The built-in MCP server gives coding assistants more than 60 tools, limited by the permissions you grant."
+  },
+  "closing": {
+    "title": "Bring your next sprint over.",
+    "body": "Create your account, then join your team's workspace by invitation."
+  },
+  "notes": {
+    "bug": {
+      "title": "PAY-3 moved to In Progress",
+      "body": "Rounding drifts on prorated invoices"
+    },
+    "review": {
+      "title": "PAY-2 is in review",
+      "body": "Verify webhook signatures"
+    },
+    "sprint": {
+      "title": "Sprint 14 is running",
+      "body": "VietQR checkout in production"
+    },
+    "test": {
+      "title": "A test case failed",
+      "body": "Open a bug straight from the run"
+    }
+  },
+  "manifesto": "Work, tests, docs and metrics stop living in four different places. The whole team looks at the same sprint, and everyone knows the next move.",
+  "ecosystem": {
+    "badge": "Part of the Kworks ecosystem",
+    "title": "Ktask is part of the Kworks ecosystem.",
+    "body": "Kworks connects two career journeys, for businesses and for candidates. Ktask covers what comes next: where teams do the work every day.",
+    "visit": "Explore Kworks",
+    "here": "You are here",
+    "jobs": {
+      "title": "Jobs",
+      "body": "For businesses."
+    },
+    "ktask": {
+      "title": "Ktask",
+      "body": "Work management for software teams."
+    },
+    "kjobs": {
+      "title": "Kjobs",
+      "body": "For candidates."
+    }
+  }
+}
