@@ -18,13 +18,14 @@ import { FormField, Input } from '../../../shared/ui/form-controls'
 import { SettingsCard } from '../../../shared/ui/settings-card'
 import { SETTINGS_LIST, SETTINGS_ROW } from '../../../shared/ui/settings-styles'
 import { authApi, authKeys } from '../api/auth-api'
+import { KauthMark } from './provider-button'
 import { describeUserAgent } from './describe-user-agent'
 
 const PROVIDER_NAMES = OAUTH_PROVIDER_LABELS
 const PROVIDER_TILES: Record<OAuthProvider, string> = {
   google: 'bg-[#4285f4]',
   github: 'bg-[#24292f]',
-  kauth: 'bg-[#d63a00]',
+  kauth: 'bg-[#09090b]',
 }
 
 export function SignInMethodsPanel() {
@@ -113,9 +114,13 @@ export function SignInMethodsPanel() {
                 key={provider}
                 className={SETTINGS_ROW}
               >
-                <span aria-hidden="true" className={`grid size-10 shrink-0 place-items-center rounded-xl text-base font-extrabold text-white ${PROVIDER_TILES[provider]}`}>
-                  {PROVIDER_NAMES[provider].charAt(0)}
-                </span>
+                {provider === 'kauth' ? (
+                  <KauthMark className="size-10 shrink-0" />
+                ) : (
+                  <span aria-hidden="true" className={`grid size-10 shrink-0 place-items-center rounded-xl text-base font-extrabold text-white ${PROVIDER_TILES[provider]}`}>
+                    {PROVIDER_NAMES[provider].charAt(0)}
+                  </span>
+                )}
                 <div className="min-w-0 flex-1">
                   <p className="text-sm font-extrabold">{PROVIDER_NAMES[provider]}</p>
                   <p className="text-xs text-text-muted">
