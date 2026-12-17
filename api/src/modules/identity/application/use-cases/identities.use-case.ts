@@ -39,6 +39,12 @@ export class IdentitiesUseCase {
     ) {
       providers.push('github');
     }
+    if (
+      this.config.get('KAUTH_CLIENT_ID', { infer: true }) &&
+      this.config.get('KAUTH_CLIENT_SECRET', { infer: true })
+    ) {
+      providers.push('kauth');
+    }
     return providers;
   }
 

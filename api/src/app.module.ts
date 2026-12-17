@@ -92,6 +92,19 @@ import { WorkspacesModule } from './modules/workspaces';
               ? github({ clientId, clientSecret })
               : undefined;
           }
+          if (name === 'kauth') {
+            const clientId = config.get('KAUTH_CLIENT_ID', { infer: true });
+            const clientSecret = config.get('KAUTH_CLIENT_SECRET', {
+              infer: true,
+            });
+            return clientId && clientSecret
+              ? {
+                  issuer: config.get('KAUTH_ISSUER', { infer: true }),
+                  clientId,
+                  clientSecret,
+                }
+              : undefined;
+          }
           return undefined;
         };
 

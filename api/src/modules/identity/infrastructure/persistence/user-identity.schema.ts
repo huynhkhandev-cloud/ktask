@@ -16,7 +16,7 @@ export const UserIdentitySchema = new Schema<UserIdentityDocument>(
   {
     _id: { type: String, required: true },
     user_id: { type: String, required: true },
-    provider: { type: String, enum: ['google', 'github'], required: true },
+    provider: { type: String, enum: ['google', 'github', 'kauth'], required: true },
     provider_user_id: { type: String, required: true },
     email: { type: String, default: null },
     linked_at: { type: Date, required: true },

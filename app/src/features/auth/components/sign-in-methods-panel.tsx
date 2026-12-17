@@ -2,6 +2,8 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import {
   type ChangePasswordInput,
   changePasswordSchema,
+  OAUTH_PROVIDER_LABELS,
+  OAUTH_PROVIDERS,
   type OAuthProvider,
 } from '@ktask/contracts'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
@@ -18,9 +20,11 @@ import { SETTINGS_LIST, SETTINGS_ROW } from '../../../shared/ui/settings-styles'
 import { authApi, authKeys } from '../api/auth-api'
 import { describeUserAgent } from './describe-user-agent'
 
-const PROVIDER_NAMES: Record<OAuthProvider, string> = {
-  google: 'Google',
-  github: 'GitHub',
+const PROVIDER_NAMES = OAUTH_PROVIDER_LABELS
+const PROVIDER_TILES: Record<OAuthProvider, string> = {
+  google: 'bg-[#4285f4]',
+  github: 'bg-[#24292f]',
+  kauth: 'bg-[#d63a00]',
 }
 
 export function SignInMethodsPanel() {
@@ -101,7 +105,7 @@ export function SignInMethodsPanel() {
         )}
 
         <div className={SETTINGS_LIST}>
-          {(['google', 'github'] as const).map((provider) => {
+          {OAUTH_PROVIDERS.map((provider) => {
             const match = linked.find((item) => item.provider === provider)
             const isConfigured = available.includes(provider)
             return (
@@ -109,7 +113,7 @@ export function SignInMethodsPanel() {
                 key={provider}
                 className={SETTINGS_ROW}
               >
-                <span aria-hidden="true" className={`grid size-10 shrink-0 place-items-center rounded-xl text-base font-extrabold text-white ${provider === 'google' ? 'bg-[#4285f4]' : 'bg-[#24292f]'}`}>
+                <span aria-hidden="true" className={`grid size-10 shrink-0 place-items-center rounded-xl text-base font-extrabold text-white ${PROVIDER_TILES[provider]}`}>
                   {PROVIDER_NAMES[provider].charAt(0)}
                 </span>
                 <div className="min-w-0 flex-1">

@@ -1,4 +1,5 @@
 import type { OAuthProvider } from '@ktask/contracts'
+import { KeyRound } from 'lucide-react'
 
 // The providers' own marks, which their sign-in guidelines ask buttons to show.
 function GoogleMark() {
@@ -20,9 +21,14 @@ function GithubMark() {
   )
 }
 
+function KauthMark() {
+  return <KeyRound className="size-5 text-[#d63a00]" strokeWidth={2} aria-hidden="true" />
+}
+
 const MARKS: Record<OAuthProvider, () => React.JSX.Element> = {
   google: GoogleMark,
   github: GithubMark,
+  kauth: KauthMark,
 }
 
 export function ProviderButton({

@@ -1,7 +1,12 @@
 import { z } from 'zod';
 
-export const OAUTH_PROVIDERS = ['google', 'github'] as const;
+export const OAUTH_PROVIDERS = ['google', 'github', 'kauth'] as const;
 export type OAuthProvider = (typeof OAUTH_PROVIDERS)[number];
+export const OAUTH_PROVIDER_LABELS: Record<OAuthProvider, string> = {
+  google: 'Google',
+  github: 'GitHub',
+  kauth: 'KAuth',
+};
 export const oauthProviderSchema = z.enum(OAUTH_PROVIDERS);
 
 export const RESERVED_USERNAMES = new Set([

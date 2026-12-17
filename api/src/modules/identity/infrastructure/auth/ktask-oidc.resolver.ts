@@ -6,7 +6,7 @@ import {
   type OidcProfile,
   type OidcResolveContext,
 } from '@nestjs/authentication';
-import type { OAuthProvider } from '@ktask/contracts';
+import { OAUTH_PROVIDERS, type OAuthProvider } from '@ktask/contracts';
 import { OAuthFlowUseCase } from '../../application/use-cases/oauth-flow.use-case';
 
 @Injectable()
@@ -24,7 +24,7 @@ export class KtaskOidcResolver extends OidcAccountResolver {
     _tokens: OAuthTokens,
     context: OidcResolveContext,
   ): Promise<{ id: string } | null> {
-    if (profile.provider !== 'google' && profile.provider !== 'github') {
+    if (!OAUTH_PROVIDERS.includes(profile.provider as OAuthProvider)) {
       return null;
     }
     return this.oauthFlow.resolveProfile(

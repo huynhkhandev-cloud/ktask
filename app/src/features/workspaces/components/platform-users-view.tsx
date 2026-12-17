@@ -1,7 +1,8 @@
-import type {
-  PlatformUserDto,
-  PlatformUserFilter,
-  SystemRole,
+import {
+  OAUTH_PROVIDER_LABELS,
+  type PlatformUserDto,
+  type PlatformUserFilter,
+  type SystemRole,
 } from '@ktask/contracts'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import {
@@ -380,7 +381,7 @@ export function PlatformUsersView() {
                             ? [t('platformUsers.authMethods.password')]
                             : []),
                           ...u.providers.map((p) =>
-                            p === 'google' ? 'Google' : 'GitHub',
+                            OAUTH_PROVIDER_LABELS[p],
                           ),
                         ].join(' · ') || '—'}
                       </span>

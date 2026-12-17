@@ -4,7 +4,7 @@ import {
   ERROR_CODES,
   type LoginInput,
   loginSchema,
-  type OAuthProvider,
+  OAUTH_PROVIDER_LABELS,
 } from '@ktask/contracts'
 import { Lock, UserRound } from 'lucide-react'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
@@ -25,10 +25,7 @@ const OAUTH_ERROR_KEYS: Record<string, string> = {
   account_inactive: 'oauthErrors.accountInactive',
 }
 
-const PROVIDER_LABELS: Record<OAuthProvider, string> = {
-  google: 'Google',
-  github: 'GitHub',
-}
+const PROVIDER_LABELS = OAUTH_PROVIDER_LABELS
 
 function safeReturnTo(raw: string | null): string {
   if (!raw || !raw.startsWith('/') || raw.startsWith('//')) return '/dashboard'
